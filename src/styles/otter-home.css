@@ -2527,6 +2527,12 @@ nav.svc-toc li::before{content:none}
 .cqc-widget-slot{margin-top:20px}
 .cqc-widget-slot:empty{display:none}
 .cqc-foot[hidden]{display:none}
+/* /cqc-rating — the five key questions in plain English */
+.cqc-qs{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:12px}
+.cqc-q{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:16px 20px}
+.cqc-q dt{display:flex;justify-content:space-between;gap:12px;font-weight:800;font-size:18px}
+.cqc-q dt .r-out{color:#3f7a00}
+.cqc-q dd{margin:6px 0 0;color:var(--muted);font-size:17px;line-height:1.55}
 /* CQC ratings panel: keep each rating and its star on one line on phones (2 Dec 2026) */
 .cqc-card .ov{flex-wrap:wrap;row-gap:2px}
 .cqc-card .ov b,.cqc-card li b{white-space:nowrap}

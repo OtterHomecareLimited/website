@@ -27,8 +27,8 @@ const faqSchema = town.faqs?.length
     }
   : null;
 ---
-{faqSchema && <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />}
 <SiteLayout title={town.title} description={town.description} ogImage={town.photo} breadcrumbLabel={town.name}>
+  {faqSchema && <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />}
   <header class="phero phero--photo"><div class="wrap">
     <div class="phero-text">
       <div class="crumb"><a href="/">Home</a> · <a href="/areas-we-cover">Areas We Cover</a> · {town.name}</div>
