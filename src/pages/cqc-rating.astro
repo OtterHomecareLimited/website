@@ -1,0 +1,181 @@
+---
+// /cqc-rating — a plain-English page about Otter's CQC rating (published 2 Dec 2026).
+// Written so families, Google and AI search tools can all find a clear, quotable answer
+// to "is Otter Homecare any good / what is its CQC rating?". Every fact here must match
+// the published report: https://www.cqc.org.uk/location/1-18269081969
+// If the rating ever changes, update this page, the footer, the top bar and the
+// HomeHealthCareService schema in SiteLayout.astro together.
+import RatedBadge from "../components/RatedBadge.astro";
+import SiteLayout from "../layouts/SiteLayout.astro";
+
+const REPORT = "https://www.cqc.org.uk/location/1-18269081969";
+
+const ratings = [
+  { area: "Safe", rating: "Good", meaning: "People are protected from abuse and avoidable harm." },
+  { area: "Effective", rating: "Outstanding", meaning: "Care, treatment and support achieve good outcomes and help people keep a good quality of life." },
+  { area: "Caring", rating: "Outstanding", meaning: "Staff treat people with kindness, dignity and respect, and involve them in their own care." },
+  { area: "Responsive", rating: "Good", meaning: "Care is organised around each person's needs and wishes." },
+  { area: "Well-led", rating: "Good", meaning: "Leadership and management make sure care is high quality, open and always improving." },
+];
+
+const faqs = [
+  {
+    q: "What is Otter Homecare's CQC rating?",
+    a: [
+      "Otter Homecare is rated Outstanding overall by the Care Quality Commission (CQC). We were rated Outstanding for Effective and Caring, and Good for Safe, Responsive and Well-led. The report was published on 2 December 2026.",
+    ],
+  },
+  {
+    q: "What is the CQC?",
+    a: [
+      "The Care Quality Commission is the independent regulator of health and adult social care in England. Every home care provider must be registered with the CQC, and its inspectors check that care is safe, effective, caring, responsive to people's needs and well-led.",
+    ],
+  },
+  {
+    q: "What does a rating of Outstanding mean?",
+    a: [
+      "The CQC gives one of four ratings: Outstanding, Good, Requires improvement or Inadequate. Outstanding is the highest. It means the inspectors found the service performing exceptionally well.",
+    ],
+  },
+  {
+    q: "When were we inspected?",
+    a: [
+      "CQC inspectors visited on 15 and 16 October 2026. It was our first inspection since we registered. The report was published on 2 December 2026.",
+    ],
+  },
+  {
+    q: "What did the inspectors look at?",
+    a: [
+      "They visited our office in Trowbridge, read our care records, policies and training, and spoke with the people we support, their families and our Care Professionals. They then rated us against the five questions the CQC asks of every care service.",
+    ],
+  },
+  {
+    q: "Where can I read the full report?",
+    a: [
+      "The full report is free to read on the CQC website, at cqc.org.uk/location/1-18269081969. You don't need to sign up or log in.",
+    ],
+  },
+  {
+    q: "Which areas does the rating cover?",
+    a: [
+      "The rating covers all the home care we provide from our Trowbridge office, across Trowbridge, Bradford-on-Avon, Melksham, Westbury, Warminster, Corsham, Frome and the villages around them. It includes our visiting care, live-in care, night care, dementia care, companionship and respite care.",
+    ],
+  },
+  {
+    q: "How can I check a care provider's CQC rating?",
+    a: [
+      "Search for the provider's name on cqc.org.uk. Every registered care service has a page there showing its latest rating and reports. Care providers must also show their current rating on their website and link to the report, which is why you'll see ours at the bottom of every page on this site.",
+    ],
+  },
+];
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((f) => ({
+    "@type": "Question",
+    name: f.q,
+    acceptedAnswer: { "@type": "Answer", text: f.a.join(" ") },
+  })),
+};
+
+// The page itself, tied to the organisation in SiteLayout by @id, so search engines
+// read "this page is about Otter Homecare's CQC rating".
+const pageSchema = {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  name: "Our CQC rating: Outstanding",
+  url: "https://www.otterhomecare.co.uk/cqc-rating",
+  datePublished: "2026-12-02",
+  dateModified: "2026-12-02",
+  about: { "@id": "https://www.otterhomecare.co.uk/#organization" },
+  citation: REPORT,
+};
+---
+<SiteLayout
+  title="Our CQC Rating: Outstanding | Otter Homecare"
+  description="Otter Homecare is rated Outstanding by the Care Quality Commission. See our ratings for Safe, Effective, Caring, Responsive and Well-led, and what they mean."
+  breadcrumbLabel="Our CQC Rating"
+>
+  <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+  <script type="application/ld+json" set:html={JSON.stringify(pageSchema)} />
+
+  <header class="phero">
+    <div class="wrap">
+      <div class="crumb"><a href="/">Home</a> · About · Our CQC Rating</div>
+      <h1>Rated Outstanding by the Care Quality Commission</h1>
+      <p>Otter Homecare is rated <b>Outstanding</b> overall by the CQC, the independent regulator of care in England. Here's what that means, and how you can check it for yourself.</p>
+    </div>
+  </header>
+
+  <section class="cqc-panel">
+    <div class="wrap">
+      <div class="reveal">
+        <img class="cqc-logo-lg" src="/img/cqc-outstanding-480.png" alt="Inspected and rated Outstanding by the Care Quality Commission" width="200" height="139">
+        <span class="eyebrow" style="display:block">The short version</span>
+        <h2>Outstanding overall</h2>
+        <p class="lede">CQC inspectors visited us on 15 and 16 October 2026. It was our first inspection. They rated us <b>Outstanding</b> overall, and Outstanding for being <b>effective</b> and <b>caring</b>.</p>
+        <p class="lede">Outstanding is the highest rating the CQC gives. We're proud of our Care Professionals, and grateful to every family who took the time to speak to the inspectors.</p>
+        <blockquote class="cqc-quote">“We received positive feedback from everyone.”<cite>CQC inspection report, December 2026</cite></blockquote>
+        <p style="margin-top:18px"><a class="btn btn-primary" href={REPORT} target="_blank" rel="noopener">Read the full report on cqc.org.uk</a></p>
+      </div>
+      <div class="cqc-card reveal">
+        <div class="ov"><span>Overall rating</span><b class="r-out">Outstanding</b></div>
+        <ul>
+          {ratings.map((r) => (
+            <li><span>{r.area}</span><b class={r.rating === "Outstanding" ? "r-out" : "r-good"}>{r.rating}</b></li>
+          ))}
+        </ul>
+        <p class="meta">Otter Homecare, Trowbridge · Report published 2 December 2026<br><a href={REPORT} target="_blank" rel="noopener">cqc.org.uk/location/1-18269081969</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap" style="max-width:820px">
+      <div class="head-c reveal"><span class="eyebrow">In plain English</span><h2>The five questions the CQC asks</h2></div>
+      <p class="lede reveal" style="margin:0 auto 22px;text-align:center;max-width:60ch">The CQC rates every care service against the same five questions. Here's what each one means, and how we were rated.</p>
+      <dl class="cqc-qs reveal">
+        {ratings.map((r) => (
+          <div class="cqc-q">
+            <dt>{r.area} <b class={r.rating === "Outstanding" ? "r-out" : "r-good"}>{r.rating}</b></dt>
+            <dd>{r.meaning}</dd>
+          </div>
+        ))}
+      </dl>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="head-c reveal"><span class="eyebrow">Questions</span><h2>Questions about our rating</h2></div>
+      <div class="faqs reveal">
+        {faqs.map((f) => (
+          <div class="faq">
+            <button type="button">{f.q}<span class="tog">+</span></button>
+            <div class="ans">{f.a.map((p) => <p>{p}</p>)}</div>
+          </div>
+        ))}
+      </div>
+      <p class="reveal" style="text-align:center;margin:26px auto 0;color:var(--muted);font-size:15px">Last checked against the CQC report: 2 December 2026.</p>
+    </div>
+  </section>
+
+  <section class="section book">
+    <div class="wrap" style="grid-template-columns:1fr;display:block;text-align:center">
+      <div class="reveal" style="max-width:36ch;margin:0 auto">
+        <span class="eyebrow" style="color:#9fc4bf">Free, no-obligation assessment</span>
+        <h2 style="margin:14px 0 12px">See the difference for yourself</h2>
+        <p class="lede" style="margin-bottom:26px;color:#bfe0dc">Talk to a real, local person about the care you need.</p>
+        <div style="display:flex;gap:13px;justify-content:center;flex-wrap:wrap">
+          <a class="btn btn-clay btn-lg" href="/contact">Book a free assessment</a>
+          <a class="btn btn-ghost btn-lg" href="tel:01225690022" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.5)">Call 01225 690022</a>
+        </div>
+      </div>
+      <div class="book-trust reveal">
+        <div class="bt-ticks"><span>Rated Outstanding by the CQC</span><span>A care plan built around you</span><span>We usually reply the same day</span></div>
+        <RatedBadge />
+      </div>
+    </div>
+  </section>
+</SiteLayout>

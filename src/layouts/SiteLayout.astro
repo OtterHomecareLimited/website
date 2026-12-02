@@ -66,6 +66,7 @@ const CRUMBS: Record<string, { name: string; parent?: string }> = {
   "/reviews": { name: "Reviews" },
   "/real-moments": { name: "Real Moments" },
   "/faqs": { name: "FAQs" },
+  "/cqc-rating": { name: "Our CQC Rating" },
   "/otter-cafe": { name: "Otter Café" },
   "/your-care": { name: "Your Care" },
   "/careers": { name: "Careers" },
@@ -205,7 +206,7 @@ const breadcrumbSchema = buildCrumbs();
       "@id": "https://www.otterhomecare.co.uk/#organization",
       "name": "Otter Homecare",
       "alternateName": "Otter Homecare Ltd",
-      "description": "Family-run, CQC-registered home care provider in Trowbridge offering visiting care, live-in care, overnight and 24-hour care, companionship, respite and dementia care across West Wiltshire and Somerset.",
+      "description": "Family-run home care provider in Trowbridge, rated Outstanding overall by the Care Quality Commission (CQC) in December 2026, offering visiting care, live-in care, overnight and 24-hour care, companionship, respite and dementia care across West Wiltshire and Somerset.",
       "image": ogImageUrl,
       "logo": "https://www.otterhomecare.co.uk/assets/apple-touch-icon.png",
       "telephone": "+441225690022",
@@ -237,9 +238,34 @@ const breadcrumbSchema = buildCrumbs();
         "24-hour care", "Companionship care", "Respite care", "Dementia care",
         "Parkinson's care", "Stroke recovery", "Palliative care"
       ],
+      // CQC rating, published 2 Dec 2026. schema.org has no dedicated "regulator rating"
+      // property, so it is stated three ways that search engines and AI tools all read:
+      // a plain-text award, a credential recognised by CQC (with the report link), and the
+      // CQC location ID. Keep in step with /cqc-rating and the footer if the rating changes.
+      "award": "Rated Outstanding overall by the Care Quality Commission (CQC), December 2026",
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "name": "CQC rating: Outstanding",
+        "description": "Rated Outstanding overall by the Care Quality Commission, the independent regulator of health and social care in England. Effective: Outstanding. Caring: Outstanding. Safe: Good. Responsive: Good. Well-led: Good. Report published 2 December 2026, following inspection on 15 and 16 October 2026.",
+        "credentialCategory": "Regulatory inspection rating",
+        "dateCreated": "2026-12-02",
+        "url": "https://www.cqc.org.uk/location/1-18269081969",
+        "recognizedBy": {
+          "@type": "GovernmentOrganization",
+          "name": "Care Quality Commission",
+          "alternateName": "CQC",
+          "url": "https://www.cqc.org.uk"
+        }
+      },
+      "identifier": [
+        { "@type": "PropertyValue", "propertyID": "CQC location ID", "value": "1-18269081969" },
+        { "@type": "PropertyValue", "propertyID": "CQC provider ID", "value": "1-16037123435" }
+      ],
+      "subjectOf": { "@type": "WebPage", "url": "https://www.otterhomecare.co.uk/cqc-rating", "name": "Our CQC rating: Outstanding" },
       "sameAs": [
         "https://www.facebook.com/otterhomecare",
         "https://www.cqc.org.uk/provider/1-16037123435",
+        "https://www.cqc.org.uk/location/1-18269081969",
         "https://www.nhs.uk/services/care-provider/otter-homecare-limited/1-18269081969",
         "https://www.homecare.co.uk/homecare/agency.cfm/id/65432251370"
       ]
@@ -247,6 +273,7 @@ const breadcrumbSchema = buildCrumbs();
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
+    <div class="cqc-bar">We've been rated <b>Outstanding</b> by the Care Quality Commission. <a href="https://www.cqc.org.uk/location/1-18269081969" target="_blank" rel="noopener">Read the report</a> <a href="/cqc-rating">What it means</a></div>
     <SiteNav />
     <main id="main"><slot /></main>
     <SiteFooter />

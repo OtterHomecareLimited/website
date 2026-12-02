@@ -119,7 +119,7 @@ export const services: Service[] = [
     name: "Visiting Care",
     title: "Visiting Care in Wiltshire & Somerset | Otter Homecare",
     description:
-      "Visiting care at home in Trowbridge, Melksham, Frome and nearby towns, from a daily call-in to several visits a day, with personal care and dementia support.",
+      "CQC Outstanding visiting care in Trowbridge, Melksham, Frome and nearby towns, from a daily call-in to several visits a day, with personal care and dementia support.",
     h1: "Visiting Care",
     subtitle: "Flexible visits, on your terms",
     heroImg: "ff72ba_3a8fe18215c24b3e9cb6884f0bf44228~mv2.jpg",
@@ -396,7 +396,7 @@ export const services: Service[] = [
     name: "Live-in Care",
     title: "Live-in Care in Wiltshire & Somerset | Otter Homecare",
     description:
-      "Live-in care at home across West Wiltshire and Frome. Round-the-clock, one-to-one support from a dedicated Care Professional, from £1,550 a week.",
+      "CQC Outstanding live-in care across West Wiltshire and Frome. Round-the-clock, one-to-one support from a dedicated Care Professional, from £1,550 a week.",
     h1: "Live-in Care",
     subtitle: "Round-the-clock support, comfort and peace of mind in the place you call home",
     heroImg: "live-in-who.jpg",

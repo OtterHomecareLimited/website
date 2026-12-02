@@ -12,6 +12,21 @@ const year = new Date().getFullYear();
       <p>Compassionate home care across Wiltshire &amp; Somerset.</p>
       <p style="margin-top:14px">Arlington House, 72 Fore Street,<br>Trowbridge, Wiltshire BA14 8HQ</p>
       <TTMark class="foot-mark" />
+      <!-- CQC rating (Regulation 20A: shown on every page). CQC's own widget loads here and keeps itself up to date.
+           If it hasn't drawn anything a few seconds after load (blocked, offline), our own badge is shown instead. -->
+      <div class="cqc-widget-slot" id="cqcWidget">
+        <script is:inline type="text/javascript" src="https://www.cqc.org.uk/sites/all/modules/custom/cqc_widget/widget.js?data-id=1-18269081969&data-host=https://www.cqc.org.uk&type=location"></script>
+      </div>
+      <a class="cqc-foot" id="cqcFallback" hidden href="https://www.cqc.org.uk/location/1-18269081969" target="_blank" rel="noopener"><img src="/img/cqc-outstanding-240.png" alt="Inspected and rated Outstanding by the Care Quality Commission" width="122" height="84"><span><b>CQC overall rating: Outstanding</b>Rated 2 December 2026<br>See the report on cqc.org.uk</span></a>
+      <script is:inline>
+        window.addEventListener("load", function () {
+          setTimeout(function () {
+            var slot = document.getElementById("cqcWidget");
+            var drawn = slot && Array.prototype.some.call(slot.children, function (el) { return el.tagName !== "SCRIPT"; });
+            if (!drawn) { var fb = document.getElementById("cqcFallback"); if (fb) fb.hidden = false; }
+          }, 3000);
+        });
+      </script>
     </div>
     <div>
       <h3>Our Care</h3>
@@ -33,6 +48,7 @@ const year = new Date().getFullYear();
       <a href="/areas-we-cover">Areas We Cover</a>
       <a href="/our-team">Meet the Team</a>
       <a href="/reviews">Reviews</a>
+      <a href="/cqc-rating">Our CQC Rating</a>
       <a href="/blog">Blog</a>
       <a href="/careers">Careers</a>
       <a href="/contact">Contact</a>

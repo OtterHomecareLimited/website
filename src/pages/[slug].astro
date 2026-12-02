@@ -27,13 +27,14 @@ const faqSchema = town.faqs?.length
     }
   : null;
 ---
-{faqSchema && <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />}
 <SiteLayout title={town.title} description={town.description} ogImage={town.photo} breadcrumbLabel={town.name}>
+  {faqSchema && <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />}
   <header class="phero phero--photo"><div class="wrap">
     <div class="phero-text">
       <div class="crumb"><a href="/">Home</a> · <a href="/areas-we-cover">Areas We Cover</a> · {town.name}</div>
       <h1>{town.h1}</h1>
       <p>{town.intro}</p>
+      <a class="cqc-pill cqc-pill--logo" href="https://www.cqc.org.uk/location/1-18269081969" target="_blank" rel="noopener" style="margin:6px 0 22px"><img src="/img/cqc-outstanding-240.png" alt="Inspected and rated Outstanding by the Care Quality Commission" width="96" height="67"><span><b>Rated Outstanding overall</b><small>Care Quality Commission, 2 December 2026</small></span></a>
       <PheroCta />
     </div>
     <div class="phero-media"><Photo src={town.photo} alt={`Otter Homecare Care Professionals supporting families in ${town.name}`} priority sizes="(max-width: 900px) 100vw, 520px" /></div>
@@ -53,6 +54,7 @@ const faqSchema = town.faqs?.length
     <div class="head-c reveal" style="margin-bottom:24px"><h2>Your local Otter team</h2></div>
     <div class="localtrust localtrust--solo reveal">
       <div class="lt-facts">
+        <div class="lt-fact"><span class="k">CQC rating</span><span class="v">Outstanding</span></div>
         <div class="lt-fact"><span class="k">homecare.co.uk</span><span class="v">{stats.homecare.score} / 10</span></div>
         <div class="lt-fact"><span class="k">Local office</span><span class="v sm">01225 690022</span></div>
         <div class="lt-fact"><span class="k">Based at</span><span class="v sm">Arlington House, 72 Fore Street, Trowbridge</span></div>

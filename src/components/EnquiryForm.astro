@@ -49,6 +49,7 @@ const f = (name: string) => `${id}-${name}`;
   <div class="field"><label for={f("msg")}>How can we help? <span class="opt">(optional)</span></label><textarea id={f("msg")} name="msg" placeholder="Tell us a little about what you're looking for…"></textarea></div>
   <Turnstile />
   <button class="btn btn-primary" type="submit">{button}</button>
+  <p class="form-cqc">Rated <a href="/cqc-rating">Outstanding by the Care Quality Commission</a>, December 2026</p>
   <p class="privacy">We'll only use your details to respond to your enquiry. See our <a href="/privacy" style="text-decoration:underline">privacy policy</a>.</p>
 </form>
 <div class="form-success" id={f("ok")}>
