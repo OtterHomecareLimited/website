@@ -1,6 +1,6 @@
 # Otter Homecare
 
-> Family-run, CQC-registered home care provider based in Trowbridge, covering West Wiltshire and Somerset. We provide visiting care, live-in care, overnight and 24-hour care, companionship, respite care and specialist dementia care — helping older and vulnerable people stay safe, supported and independent in their own homes. Rated {{HOMECARE_SCORE}} out of 10 from {{HOMECARE_COUNT}} verified reviews on homecare.co.uk.
+> Family-run home care provider based in Trowbridge, rated **Outstanding** overall by the Care Quality Commission (CQC) in December 2026, covering West Wiltshire and Somerset. We provide visiting care, live-in care, overnight and 24-hour care, companionship, respite care and specialist dementia care — helping older and vulnerable people stay safe, supported and independent in their own homes. Rated {{HOMECARE_SCORE}} out of 10 from {{HOMECARE_COUNT}} verified reviews on homecare.co.uk.
 
 Otter Homecare was founded by Jamie Rowland-Jones after caring for his own father at home following a stroke. It is a small, deliberately hands-on team focused on warm, dignified, person-centred care, and families can follow every visit through the Otter care app. Our "Dad test" promise: we only deliver care we would be happy for our own parents to receive.
 
@@ -8,7 +8,8 @@ Otter Homecare was founded by Jamie Rowland-Jones after caring for his own fathe
 - **Office:** First Floor, Arlington House, 72 Fore Street, Trowbridge, BA14 8HQ.
 - **Phone:** 01225 690022 · **Email:** hello@otterhomecare.co.uk
 - **Hours:** Office Mon–Fri 8:30am–5pm; care delivered 24/7.
-- **Regulation:** Registered with the Care Quality Commission — provider ID 1-16037123435, regulated service location ID 1-18269081969 (Trowbridge). Registered, not yet inspected.
+- **CQC rating:** Outstanding overall (report published 2 December 2026, following inspection on 15 and 16 October 2026; first inspection). Effective: Outstanding. Caring: Outstanding. Safe: Good. Responsive: Good. Well-led: Good. Outstanding is the highest of the CQC's four ratings. Full report: https://www.cqc.org.uk/location/1-18269081969 · Plain-English summary: https://www.otterhomecare.co.uk/cqc-rating
+- **Regulation:** Registered with the Care Quality Commission — provider ID 1-16037123435, regulated service location ID 1-18269081969 (Trowbridge).
 - **Free, no-obligation home assessment** — speak to a real local person, never a call centre.
 
 ## Services
@@ -30,6 +31,7 @@ Otter Homecare was founded by Jamie Rowland-Jones after caring for his own fathe
 - [How we work](https://www.otterhomecare.co.uk/how-we-work)
 - [Areas we cover](https://www.otterhomecare.co.uk/areas-we-cover)
 - [Cost of home care](https://www.otterhomecare.co.uk/cost-of-home-care)
+- [Our CQC rating: Outstanding](https://www.otterhomecare.co.uk/cqc-rating) — ratings for each of the five key questions, and what they mean
 - [Reviews](https://www.otterhomecare.co.uk/reviews) — 9.5/10 on homecare.co.uk
 - [Contact / book a free assessment](https://www.otterhomecare.co.uk/contact)
 
