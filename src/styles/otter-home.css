@@ -2527,3 +2527,8 @@ nav.svc-toc li::before{content:none}
 .cqc-widget-slot{margin-top:20px}
 .cqc-widget-slot:empty{display:none}
 .cqc-foot[hidden]{display:none}
+/* CQC ratings panel: keep each rating and its star on one line on phones (2 Dec 2026) */
+.cqc-card .ov{flex-wrap:wrap;row-gap:2px}
+.cqc-card .ov b,.cqc-card li b{white-space:nowrap}
+@media(max-width:420px){.cqc-card{padding:20px 18px}.cqc-card .ov b{font-size:22px}}
+@media(max-width:860px){.cqc-panel .wrap{grid-template-columns:minmax(0,1fr)}.cqc-panel .btn{white-space:normal;text-align:center}}
