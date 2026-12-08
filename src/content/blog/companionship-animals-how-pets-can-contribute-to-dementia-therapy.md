@@ -1,5 +1,6 @@
 ---
 title: "Companionship Animals: How Pets can Contribute to Dementia Therapy"
+seoTitle: "How Pets Can Help People with Dementia | Otter Homecare"
 description: "More and more people in the UK now own pets . Meanwhile, in recent years, the role of pets in care, particularly in the care of"
 pubDate: 2023-08-04
 category: "Dementia"

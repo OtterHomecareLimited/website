@@ -1,5 +1,6 @@
 ---
 title: "Perfect Score in Wiltshire Council Quality Assurance Framework Inspection"
+seoTitle: "Perfect Wiltshire Council Inspection Score | Otter Homecare"
 description: "We’re thrilled to share that Otter Homecare has achieved a 0 Risk Rating in our recent Quality Assurance Framework (QAF) inspection"
 pubDate: 2024-10-28
 category: "News"

@@ -33,6 +33,7 @@ const onContactPage = /^\/contact(\.html|\/)?$/.test(Astro.url.pathname); // bui
     <input class="talk-hp" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
       <input type="hidden" name="ts" value="" data-stamp />
     <Turnstile />
+    <p class="form-msg" id="talkMsg" role="alert" hidden></p>
     <button type="submit">Send message →</button>
   </form>
 
@@ -80,7 +81,11 @@ const onContactPage = /^\/contact(\.html|\/)?$/.test(Astro.url.pathname); // bui
       // Attach where this enquiry came from (ad-click ID / campaign / page) — see SiteLayout head.
       var data = Object.assign(Object.fromEntries(new FormData(form).entries()),
         typeof window.otterAdSource === "function" ? window.otterAdSource() : {});
-      if (!(data.phone || "").trim() && !(data.email || "").trim()) { alert("Please leave a phone number or an email so we can reach you."); return; }
+      // Problems show in the form itself (role="alert" reads them out), not as a browser pop-up.
+      var box = document.getElementById("talkMsg");
+      function say(msg, field) { box.textContent = msg; box.hidden = false; if (field) field.focus(); }
+      box.hidden = true;
+      if (!(data.phone || "").trim() && !(data.email || "").trim()) { say("Please leave a phone number or an email, so we can reach you.", form.elements.namedItem("phone")); return; }
       btn.disabled = true; btn.textContent = "Sending…";
       try {
         var res = await fetch("/api/contact", { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(data) });
@@ -90,8 +95,8 @@ const onContactPage = /^\/contact(\.html|\/)?$/.test(Astro.url.pathname); // bui
           var ok = document.getElementById("talkFormOk"); if (ok) ok.hidden = false;
           // Google Ads: count a successful send as a Contact conversion (cookieless — see SiteLayout head).
           if (typeof gtag === "function") gtag("event", "conversion", { send_to: "AW-11233030388/uXnICMDw5bwcEPThqewp" });
-        } else { btn.disabled = false; btn.textContent = label; alert(json.error || "Something went wrong — please call us on 01225 690022."); }
-      } catch (err) { btn.disabled = false; btn.textContent = label; alert("Something went wrong — please call us on 01225 690022."); }
+        } else { btn.disabled = false; btn.textContent = label; say(json.error || "Sorry, something went wrong and your message didn't send. Please call us on 01225 690022."); }
+      } catch (err) { btn.disabled = false; btn.textContent = label; say("Sorry, something went wrong and your message didn't send. Please call us on 01225 690022."); }
     });
   })();
 </script>

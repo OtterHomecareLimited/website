@@ -1,5 +1,6 @@
 ---
 title: "Top Homecare Technologies to Look Forward to in 2023"
+seoTitle: "Homecare Technologies to Watch in 2023 | Otter Homecare"
 description: "As we continue to embrace the digital age, technology's role in enhancing homecare services becomes increasingly vital. Here at Otter"
 pubDate: 2023-07-22
 category: "Technology"

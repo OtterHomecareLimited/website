@@ -63,6 +63,7 @@ const year = new Date().getFullYear();
         <Turnstile />
         <button type="submit">Subscribe</button>
       </form>
+      <p class="form-msg" id="newsMsg" role="alert" hidden></p>
       <p id="newsOk" style="display:none;margin-top:10px;color:#bcd6d2;font-weight:700">Thanks — we'll add you to the list.</p>
       <script is:inline>
         (function () {
@@ -70,7 +71,11 @@ const year = new Date().getFullYear();
           f.addEventListener("submit", async function (e) {
             e.preventDefault();
             var email = (f.querySelector("[name=email]") || {}).value || "";
-            if (!email) return;
+            var box = document.getElementById("newsMsg");
+            // Problems show under the form (role="alert" reads them out), not as a browser pop-up.
+            function say(msg) { box.textContent = msg; box.hidden = false; }
+            box.hidden = true;
+            if (!email.trim()) { say("Please add your email address."); f.querySelector("[name=email]").focus(); return; }
             var btn = f.querySelector("button"); btn.disabled = true; btn.textContent = "…";
             try {
               var r = await fetch("/api/contact", { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify({ name: "Newsletter subscriber", email: email, msg: "Newsletter signup (footer)", company: (f.querySelector("[name=company]") || {}).value || "",
@@ -78,8 +83,8 @@ const year = new Date().getFullYear();
                 "cf-turnstile-response": (f.querySelector("[name=cf-turnstile-response]") || {}).value || "" }) });
               var j = await r.json();
               if (r.ok && j.ok) { f.style.display = "none"; document.getElementById("newsOk").style.display = "block"; }
-              else { retry(); alert(j.error || "Something went wrong — please try again, or email hello@otterhomecare.co.uk."); }
-            } catch (_) { retry(); alert("Something went wrong — please try again, or email hello@otterhomecare.co.uk."); }
+              else { retry(); say(j.error || "Sorry, that didn't go through. Please try again, or email hello@otterhomecare.co.uk."); }
+            } catch (_) { retry(); say("Sorry, that didn't go through. Please try again, or email hello@otterhomecare.co.uk."); }
             // A used or expired token is single-use: reset the widget so the next click gets a fresh one.
             function retry() { btn.disabled = false; btn.textContent = "Subscribe"; try { var w = f.querySelector(".cf-turnstile"); if (w && window.turnstile) window.turnstile.reset(w); } catch (_) {} }
           });

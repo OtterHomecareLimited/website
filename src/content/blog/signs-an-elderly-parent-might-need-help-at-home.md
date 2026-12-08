@@ -1,5 +1,6 @@
 ---
 title: "7 gentle signs an elderly parent might need a little help at home"
+seoTitle: "7 Signs a Parent Might Need Help at Home | Otter Homecare"
 description: "The small, easy-to-miss signs that an older parent may need some support at home, and how to start that first conversation kindly."
 pubDate: 2026-07-03
 category: "Support for Families"

@@ -2559,3 +2559,50 @@ nav.svc-toc li::before{content:none}
 .ty-next h2{font-size:24px;margin-bottom:12px}
 .ty-next ol{padding-left:22px;margin:0 0 24px;display:grid;gap:8px}
 .cqc-note--top{margin:0 auto 32px}
+
+/* ============================================================
+   Small faults (Dec 2026 review, 8 Dec 2026)
+   ============================================================ */
+/* Talk to us bubble. On phones its "Talk to us" label was display:none, which
+   also took away the button's name, so a screen reader announced just "button".
+   The label is now clipped (still read out) rather than removed. The white label
+   on --clay was 3.9:1; --clay-d gives 5.5:1, and hover goes a step darker. */
+@media(max-width:1000px){
+  #talkToggle .fab-label{
+    display:block;position:absolute;width:1px;height:1px;margin:-1px;padding:0;
+    overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0;
+  }
+}
+#talkToggle{background:var(--clay-d)}
+#talkToggle:hover{background:#8E3F22}
+#talkToggle:focus-visible{box-shadow:0 0 0 6px var(--clay-d)}
+
+/* Contrast. Deep-gold eyebrows were 4.1:1 on the beige band (/dementia): one
+   step darker clears AA on beige, cream and white. Gold card copy on
+   /real-moments was 4.0:1, now 5.2:1. Family guides breadcrumb was 3.8:1 on
+   teal, now 5.3:1. */
+:root{--sun-text:#7A570A}
+.hh-card p{color:#4a3a14}
+.als-crumbs{color:rgba(255,255,255,.9)}
+.als-crumbs a{color:rgba(255,255,255,.9);text-decoration:underline;text-underline-offset:3px}
+
+/* Form messages shown inside the form instead of a browser pop-up. */
+.form-msg{margin:12px 0 0;padding:12px 14px;border-radius:12px;border:1px solid #B3261E;background:#FCEDEB;color:#8C1D18;font-size:15.5px;font-weight:600;line-height:1.45}
+.form-msg[hidden]{display:none}
+.form-msg a{color:inherit;text-decoration:underline}
+html.a11y-contrast .form-msg{background:#fff;color:#000;border:2px solid #000}
+
+/* Homepage rating panel on phones: the badge, one sentence and the five
+   ratings. The longer story is on /cqc-rating (linked). Home was 18.3 phone
+   screens long, two of them this panel. */
+.cqc-panel .cqc-more{display:inline-block;margin-left:16px;color:var(--teal-d);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:860px){
+  .cqc-panel .cqc-long,.cqc-panel .cqc-quote{display:none}
+  .cqc-panel .wrap{gap:20px;padding-top:32px;padding-bottom:32px}
+  .cqc-panel .cqc-logo-lg{width:120px;height:auto}
+  .cqc-panel h2{font-size:26px;margin:8px 0 10px}
+  .cqc-panel .cqc-cta{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+  .cqc-panel .cqc-more{margin-left:0}
+  .cqc-card li{padding:7px 0}
+  .cqc-card .meta{display:none}
+}

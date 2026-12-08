@@ -1,5 +1,6 @@
 ---
 title: "Creating a Safe Haven: Essential Home Safety Tips for Elderly Loved Ones"
+seoTitle: "Home Safety Tips for Elderly Loved Ones | Otter Homecare"
 description: "Caring for the elderly involves creating a safe, comfortable environment for them, especially at home. At Otter Homecare, your loved"
 pubDate: 2023-07-26
 category: "Wellbeing"
