@@ -474,6 +474,15 @@
   ],
   "base": "img/cond-stroke"
  },
+ "img/cqc-outstanding-480.png": {
+  "hash": "488ba3c4dcbe",
+  "width": 480,
+  "height": 333,
+  "widths": [
+   480
+  ],
+  "base": "img/cqc-outstanding-480"
+ },
  "img/dem-stay-yourself.jpg": {
   "hash": "a986ee3a4719",
   "width": 1600,

@@ -1,5 +1,6 @@
 ---
 title: "Announcing the Launch of Our Monthly Newsletter – Community Connect!"
+seoTitle: "Launching Our Community Connect Newsletter | Otter Homecare"
 description: "We are delighted to announce the release of our very first newsletter called Community Connect! Starting this month, our newsletter will"
 pubDate: 2024-06-07
 category: "Newsletter"

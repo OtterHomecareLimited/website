@@ -1,5 +1,6 @@
 ---
 title: "Stay Upright & Bright: Top Tips for Avoiding Falls"
+seoTitle: "Stay Upright & Bright: Avoiding Falls | Otter Homecare"
 description: "Falls can happen to anyone, but as we grow older, the stakes get higher. So finding ways of preventing falls in the first place can be"
 pubDate: 2024-02-29
 category: "Wellbeing"

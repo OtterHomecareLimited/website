@@ -1,5 +1,6 @@
 ---
 title: "Understanding Dementia: How Otter Homecare Provides Essential Support"
+seoTitle: "Understanding Dementia: How We Help | Otter Homecare"
 description: "Dementia presents a challenging landscape not only for those diagnosed but also for their loved ones. Otter Homecare is at the forefront"
 pubDate: 2023-06-01
 category: "Dementia"

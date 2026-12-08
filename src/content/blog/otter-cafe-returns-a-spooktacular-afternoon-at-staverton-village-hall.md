@@ -1,5 +1,6 @@
 ---
 title: "Otter Café Returns – A Spooktacular Afternoon at Staverton Village Hall"
+seoTitle: "Otter Café Returns: Halloween at Staverton | Otter Homecare"
 description: "On Thursday we hosted our second Otter Café at Staverton Village Hall in Trowbridge, Wiltshire – and what a wonderful afternoon it was!"
 pubDate: 2025-10-03
 category: "Community"

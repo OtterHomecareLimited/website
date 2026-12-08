@@ -48,6 +48,7 @@ const f = (name: string) => `${id}-${name}`;
   <div class="field"><label for={f("next")}>What would you like? <span class="opt">(optional)</span></label><select id={f("next")} name="next"><option value="" selected>Please choose…</option><option>A call to talk it through first</option><option>A free home assessment</option><option>Not sure yet</option></select></div>
   <div class="field"><label for={f("msg")}>How can we help? <span class="opt">(optional)</span></label><textarea id={f("msg")} name="msg" placeholder="Tell us a little about what you're looking for…"></textarea></div>
   <Turnstile />
+  <p class="form-msg" id={f("error")} role="alert" hidden></p>
   <button class="btn btn-primary" type="submit">{button}</button>
   <p class="form-cqc">Rated <a href="/cqc-rating">Outstanding by the Care Quality Commission</a>, December 2026</p>
   <p class="privacy">We'll only use your details to respond to your enquiry. See our <a href="/privacy" style="text-decoration:underline">privacy policy</a>.</p>
@@ -69,7 +70,19 @@ const f = (name: string) => `${id}-${name}`;
         e.preventDefault();
         const btn = form.querySelector('button[type="submit"]');
         const label = form.dataset.button;
-        const fail = (msg) => { btn.disabled = false; btn.textContent = label; alert(msg || "Something went wrong — please call us on 01225 690022."); };
+        // Problems show in the form itself (role="alert" reads them out), not as a browser pop-up.
+        const box = form.querySelector(".form-msg");
+        const say = (msg, field) => {
+          box.textContent = msg; box.hidden = false;
+          form.querySelectorAll("[aria-invalid]").forEach((el) => el.removeAttribute("aria-invalid"));
+          if (field) { field.setAttribute("aria-invalid", "true"); field.setAttribute("aria-describedby", box.id); field.focus(); }
+        };
+        const fail = (msg) => { btn.disabled = false; btn.textContent = label; say(msg || "Sorry, something went wrong and your message didn't send. Please try again, or call us on 01225 690022."); };
+        // Same rule as api/contact.js: a name, and a phone number or an email.
+        const nameEl = form.elements.namedItem("name"), phoneEl = form.elements.namedItem("phone"), emailEl = form.elements.namedItem("email");
+        if (!nameEl.value.trim()) { say("Please add your name, so we know who to ask for.", nameEl); return; }
+        if (!phoneEl.value.trim() && !emailEl.value.trim()) { say("Please add a phone number (or an email), so we can get back to you.", phoneEl); return; }
+        box.hidden = true;
         // Attach where this enquiry came from (ad-click ID / campaign / page) — see SiteLayout head.
         const data = Object.assign(Object.fromEntries(new FormData(form).entries()),
           typeof window.otterAdSource === "function" ? window.otterAdSource() : {});

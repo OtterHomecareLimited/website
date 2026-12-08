@@ -1,5 +1,6 @@
 ---
 title: "Otter Homecare Introduces its Raizer Fall Recovery Chair"
+seoTitle: "Our Raizer Fall Recovery Chair | Otter Homecare"
 description: "We're excited to share a significant milestone at Otter Homecare: the introduction of the Raizer Fall Recovery Chair, a leading solution"
 pubDate: 2024-02-16
 category: "Wellbeing"

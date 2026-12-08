@@ -1,5 +1,6 @@
 ---
 title: "Hope on the Horizon: New Alzheimer's Drug Donanemab Shows Promise in Slowing Down Disease"
+seoTitle: "Donanemab: New Hope for Alzheimer's | Otter Homecare"
 description: "Have you heard about the exciting new news in Alzheimer's disease research? Donanemab, a new disease-modifying drug is currently in the"
 pubDate: 2023-07-22
 category: "Dementia"
