@@ -21,8 +21,8 @@ export interface Town {
   // --- Optional depth blocks (added Aug 2026) -------------------------------
   // Rendered only when present, so towns can be deepened one at a time without
   // touching the template. Bodies may contain <b> and <br> — set:html.
-  // Trowbridge, Bradford-on-Avon, Westbury, Warminster and Corsham are done; Melksham and
-  // Frome still need Jamie's local detail before they can be written honestly.
+  // All seven towns have them. Melksham and Frome (Dec 2026) use public NHS and council facts
+  // and a general community block; swap in Jamie's local detail when he has it.
   localCare?: { headline: string; body: string };
   community?: { headline: string; body: string };
   funding?: { headline: string; body: string };
@@ -73,7 +73,7 @@ export const towns: Town[] = [
     name: "Bradford-on-Avon",
     title: "Home Care in Bradford-on-Avon | CQC Outstanding | Otter Homecare",
     description: "Home care in Bradford-on-Avon and nearby villages, rated Outstanding by the CQC. Visiting care, dementia support and live-in care. Call 01225 690022.",
-    h1: "Home care in Bradford-on-Avon",
+    h1: "Outstanding home care in Bradford-on-Avon",
     intro: "From the riverside town to the hillside villages, we provide compassionate home care across Bradford-on-Avon and nearby. Whether it's a daily visit, dementia support or full live-in care, our small local team helps your loved ones stay independent at home.",
     locHeadline: "Care from people who know Bradford-on-Avon",
     locBody: "Our Care Professionals know the area well — the steep lanes, the villages up the valley, and how to be there quickly when you need us. Local, familiar faces, every visit.",
@@ -110,7 +110,7 @@ export const towns: Town[] = [
     name: "Melksham",
     title: "Home Care in Melksham | CQC Outstanding | Otter Homecare",
     description: "Home care in Melksham and nearby villages, rated Outstanding by the CQC. Local visiting care, dementia support and live-in care. Call 01225 690022.",
-    h1: "Home care in Melksham",
+    h1: "Outstanding home care in Melksham",
     intro: "We provide warm, professional home care across Melksham and the surrounding villages — from a friendly daily visit to round-the-clock live-in support — so your loved ones can stay safe and comfortable in their own home.",
     locHeadline: "Care from people who know Melksham",
     locBody: "Our Care Professionals live locally and know Melksham and its villages well. That means familiar faces, quick response when it matters, and care that fits into the life and community your loved one already knows.",
@@ -118,6 +118,18 @@ export const towns: Town[] = [
     chips: ["Broughton Gifford","Whitley","Atworth","Shaw","Bowerhill","Beanacre","Seend","Seend Cleeve"],
     cardBlurb: "Supporting Melksham and the villages including Atworth, Shaw, Seend and Beanacre.",
     testimonial: { quote: "All home care should be as good as this, lovely carers, nothing too much trouble, they don't just do the basics, but will help out with anything…", author: "E S", role: "Client" },
+    localCare: {
+      headline: "Working with your GP and the hospital",
+      body: "Whether your relative is registered with <b>Giffords Primary Care Centre</b> on Spa Road or with <b>Spa Medical Centre</b> on Snowberry Lane, we speak to the surgery and to the district nurses directly. That way you aren't left carrying messages between people who ought to be talking to each other.<br><br>For anything serious it is usually the <b>RUH in Bath</b>. The nearest Minor Injury Units are at the new <b>Integrated Care Centre in Trowbridge</b> and at <b>Chippenham Community Hospital</b>. If your relative is on a ward now, we can come and assess them there, so care is ready for the day they get home rather than the week after.",
+    },
+    community: {
+      headline: "Getting out and about in Melksham",
+      body: "Good care isn't only what happens indoors. We can go with your relative into town for the shops or a coffee, to a club or group they already belong to, or to church on a Sunday, and stay with them while they're there. Keeping up the things that matter to someone is a big part of staying well at home.<br><br>Melksham is a short drive from our office in Trowbridge, so our managers and office team are close by. If something needs sorting, it gets sorted by people who know you, not a call centre.",
+    },
+    funding: {
+      headline: "Paying for care in Melksham",
+      body: "Melksham is in Wiltshire, so if you are asking for help with the cost it is <b>Wiltshire Council</b> you will be dealing with. We look after clients funded by the council, we accept Direct Payments, and we are happy to invoice the council directly.<br><br>We also publish our rates rather than asking you to ring for a number. Visiting care is from £36 an hour and live-in care from £1,550 a week, with no travel or call-out charge. The rate is the same in town as it is out at Seend or Atworth.",
+    },
     faqs: [
       { q: "How quickly can care start in Melksham?",
         a: "We can usually carry out the free assessment the same day you call, and have care in place within 48 hours. If it is more urgent than that, say so when you ring and we will tell you honestly what we can do." },
@@ -134,7 +146,7 @@ export const towns: Town[] = [
     name: "Westbury",
     title: "Home Care in Westbury | CQC Outstanding | Otter Homecare",
     description: "Home care in Westbury and nearby villages, rated Outstanding by the CQC. Local visiting care, dementia support and live-in care. Call 01225 690022.",
-    h1: "Home care in Westbury",
+    h1: "Outstanding home care in Westbury",
     intro: "Beneath the White Horse, we provide compassionate home care across Westbury and the surrounding villages. From daily visits to dementia and live-in care, our small local team helps your loved ones stay independent in the home they love.",
     locHeadline: "Care from people who know Westbury",
     locBody: "Our Care Professionals live locally and know Westbury and its villages — so you get familiar faces who can be with you quickly, and care that's genuinely part of the community.",
@@ -171,7 +183,7 @@ export const towns: Town[] = [
     name: "Frome",
     title: "Home Care in Frome | CQC Outstanding | Otter Homecare",
     description: "Home care in Frome and nearby villages, rated Outstanding by the CQC. Local visiting care, dementia support and live-in care. Call 01225 690022.",
-    h1: "Home care in Frome",
+    h1: "Outstanding home care in Frome",
     intro: "Frome is our Somerset town. We provide warm, professional home care across Frome and the surrounding villages, helping your loved ones stay safe, comfortable and independent at home — with the same small-team, one-to-one care we bring across the border in Wiltshire.",
     locHeadline: "Care from people who know Frome",
     locBody: "Our Care Professionals live locally and know Frome and its villages well — familiar faces who can reach you quickly, and care that fits naturally into community life.",
@@ -179,6 +191,18 @@ export const towns: Town[] = [
     chips: ["Beckington","Nunney","Mells","Rode","Norton St Philip","Woolverton","Tellisford","Chantry","Great Elm","Feltham"],
     cardBlurb: "Our Somerset town. Care across Frome and villages including Beckington, Rode and Norton St Philip.",
     testimonial: { quote: "I cannot recommend Otter Home Care highly enough: we used them to provide care for my elderly dad. Their level of care was excellent, the carers were always on time and were very attentive.", author: "Helen F", role: "Daughter of Client" },
+    localCare: {
+      headline: "Working with your GP and the hospital",
+      body: "Whether your relative is registered with <b>Frome Medical Practice</b> at the Frome Medical Centre on Enos Way or with a surgery in one of the villages, we speak to the surgery and to the community nurses directly, so you aren't left carrying messages between people who ought to be talking to each other.<br><br><b>Frome Community Hospital</b>, also on Enos Way, has an Urgent Treatment Centre open 8am to 8pm every day, and for anything more serious it is usually the <b>RUH in Bath</b>. If your relative is on a ward now, we can come and assess them there, so care is ready for the day they get home rather than the week after.",
+    },
+    community: {
+      headline: "Getting out and about in Frome",
+      body: "Good care isn't only what happens indoors. We can go with your relative into town for the shops or a coffee, to a club or group they already belong to, or to church on a Sunday, and stay with them while they're there. Keeping up the things that matter to someone is a big part of staying well at home.<br><br>Frome is just over the border from our office in Trowbridge, so our managers and office team are close by. If something needs sorting, it gets sorted by people who know you, not a call centre.",
+    },
+    funding: {
+      headline: "Paying for care in Frome",
+      body: "Frome is in Somerset, so if you are asking for help with the cost it is <b>Somerset Council</b> you will be dealing with, not Wiltshire. It is an easy one to get wrong when you live this close to the border, and we are happy to talk it through with you. We accept Direct Payments.<br><br>We also publish our rates rather than asking you to ring for a number. Visiting care is from £36 an hour and live-in care from £1,550 a week, with no travel or call-out charge. The rate is the same in town as it is out at Beckington or Nunney.",
+    },
     faqs: [
       { q: "How quickly can care start in Frome?",
         a: "We can usually carry out the free assessment the same day you call, and have care in place within 48 hours. If it is more urgent than that, say so when you ring and we will tell you honestly what we can do." },
@@ -195,7 +219,7 @@ export const towns: Town[] = [
     name: "Warminster",
     title: "Home Care in Warminster | CQC Outstanding | Otter Homecare",
     description: "Home care in Warminster and the Wylye Valley, rated Outstanding by the CQC. Visiting care, dementia support and live-in care. Call 01225 690022.",
-    h1: "Home care in Warminster",
+    h1: "Outstanding home care in Warminster",
     intro: "Warminster sits at the edge of Salisbury Plain, a short drive down the A350 from Westbury and Trowbridge, where the Care Professionals who look after our Warminster families live. We provide warm, professional home care across Warminster and the Wylye Valley villages, from a friendly daily visit to full live-in support, so your loved ones can stay safe and independent in the home they love.",
     locHeadline: "Care from people who know Warminster",
     locBody: "The Care Professionals who look after our Warminster families live in Westbury and Trowbridge, a short drive up the A350, and our Trowbridge office is twenty minutes away. That means we can be with you quickly, and we can send the same familiar faces each visit rather than whoever happens to be free. We know the town, from the Lake Pleasure Grounds to the Market Place, and the lanes out to <b>Sutton Veny</b>, <b>Heytesbury</b> and <b>Corsley</b>.",
@@ -247,7 +271,7 @@ export const towns: Town[] = [
     name: "Corsham",
     title: "Home Care in Corsham | CQC Outstanding | Otter Homecare",
     description: "Home care in Corsham, Box and the villages around, rated Outstanding by the CQC. Visiting care, dementia support and live-in care. Call 01225 690022.",
-    h1: "Home care in Corsham",
+    h1: "Outstanding home care in Corsham",
     intro: "Corsham is a few miles up the road from Melksham, where several of our Care Professionals live. We provide warm, professional home care across Corsham, Box and the villages around, from a friendly daily visit to full live-in support, so your loved ones can stay safe and independent in the home they love.",
     locHeadline: "Care from people who know Corsham",
     locBody: "The Care Professionals who look after our Corsham families are based in Melksham, about four miles away, and our Trowbridge office is twenty minutes down the road. We plan Corsham visits as a run of their own, so the same familiar faces come each time and nobody is squeezed in between calls somewhere else. We cover the town and the villages around it, from <b>Box</b> and <b>Rudloe</b> to <b>Neston</b>, <b>Gastard</b> and <b>Lacock</b>.",
