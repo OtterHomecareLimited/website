@@ -97,6 +97,136 @@
       "source": "/domestichelp",
       "destination": "/personal-care",
       "permanent": true
+    },
+    {
+      "source": "/copy-of-trowbridge",
+      "destination": "/trowbridge",
+      "permanent": true
+    },
+    {
+      "source": "/bradford-on-avon-home-care",
+      "destination": "/bradford-on-avon",
+      "permanent": true
+    },
+    {
+      "source": "/team",
+      "destination": "/our-team",
+      "permanent": true
+    },
+    {
+      "source": "/story",
+      "destination": "/our-story",
+      "permanent": true
+    },
+    {
+      "source": "/jobs",
+      "destination": "/careers",
+      "permanent": true
+    },
+    {
+      "source": "/apply-for-job",
+      "destination": "/careers",
+      "permanent": true
+    },
+    {
+      "source": "/benefits",
+      "destination": "/careers",
+      "permanent": true
+    },
+    {
+      "source": "/costofhomecare",
+      "destination": "/cost-of-home-care",
+      "permanent": true
+    },
+    {
+      "source": "/benefitsliveincare",
+      "destination": "/live-in-care",
+      "permanent": true
+    },
+    {
+      "source": "/respitecare",
+      "destination": "/respite-care",
+      "permanent": true
+    },
+    {
+      "source": "/dementiacare",
+      "destination": "/dementia",
+      "permanent": true
+    },
+    {
+      "source": "/conditionswecarefor",
+      "destination": "/conditions",
+      "permanent": true
+    },
+    {
+      "source": "/hospitaldischargecare",
+      "destination": "/care-services",
+      "permanent": true
+    },
+    {
+      "source": "/palliative-care",
+      "destination": "/care-services",
+      "permanent": true
+    },
+    {
+      "source": "/book-assessment",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/blank-21-1",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/privacy-policy",
+      "destination": "/privacy",
+      "permanent": true
+    },
+    {
+      "source": "/terms-and-conditions",
+      "destination": "/terms",
+      "permanent": true
+    },
+    {
+      "source": "/modern-slavery-act",
+      "destination": "/modern-slavery",
+      "permanent": true
+    },
+    {
+      "source": "/news",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/categories/:category",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/post/announcing-the-launch-of-our-monthly-newsletter-community-connect",
+      "destination": "/post/announcing-the-launch-of-our-monthly-newsletter-community-connect-1",
+      "permanent": true
+    },
+    {
+      "source": "/post/let-s-talk-about-frailty-it-s-not-just-getting-older",
+      "destination": "/post/let-s-talk-about-frailty-it-s-not-just-getting-older-1",
+      "permanent": true
+    },
+    {
+      "source": "/post/join-otter-homecare-at-the-shires-win-a-festive-christmas-hamper",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/post/community-connect-oct-2024",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/post/happy-easter-from-otter-homecare",
+      "destination": "/blog",
+      "permanent": true
     }
   ],
   "headers": [
