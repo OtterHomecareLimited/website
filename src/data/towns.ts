@@ -21,8 +21,8 @@ export interface Town {
   // --- Optional depth blocks (added Aug 2026) -------------------------------
   // Rendered only when present, so towns can be deepened one at a time without
   // touching the template. Bodies may contain <b> and <br> — set:html.
-  // Bradford-on-Avon, Westbury, Warminster and Corsham are done; the other three still need
-  // Jamie's local detail before they can be written honestly.
+  // Trowbridge, Bradford-on-Avon, Westbury, Warminster and Corsham are done; Melksham and
+  // Frome still need Jamie's local detail before they can be written honestly.
   localCare?: { headline: string; body: string };
   community?: { headline: string; body: string };
   funding?: { headline: string; body: string };
@@ -35,7 +35,7 @@ export const towns: Town[] = [
     name: "Trowbridge",
     title: "Home Care in Trowbridge | CQC Outstanding | Otter Homecare",
     description: "Home care in Trowbridge and nearby villages, rated Outstanding by the CQC. Local visiting care, dementia support and live-in care. Call 01225 690022.",
-    h1: "Home care in Trowbridge",
+    h1: "Outstanding home care in Trowbridge",
     intro: "Trowbridge is our home town — it's where our office is and where many of our team live. We provide warm, professional home care across Trowbridge and the surrounding villages, helping your loved ones stay safe, comfortable and independent in the home they love.",
     locHeadline: "Care from people who know Trowbridge",
     locBody: "Our Care Professionals live locally, so they're never far away. We know the town, the GP surgeries and the community — and we can be with you quickly when it matters. It's also where we host our <b>Otter Café</b> community get-togethers at Staverton Village Hall, over tea, cake and good company.",
@@ -43,6 +43,18 @@ export const towns: Town[] = [
     chips: ["Hilperton","Staverton","Southwick","North Bradley","Wingfield","West Ashton","Keevil","Semington","Steeple Ashton","Great Hinton","Littleton","Hoggington"],
     cardBlurb: "Our home town. Care across Trowbridge and the villages from Hilperton to Steeple Ashton.",
     testimonial: { quote: "She is such a gentle and caring soul and has been a godsend for my parents. We all really appreciate having Pam in our lives.", author: "Lyn E", role: "Daughter of Client" },
+    localCare: {
+      headline: "Working with your GP and the hospital",
+      body: "Whether your relative is registered with <b>Lovemead Group Practice</b> at Roundstone Surgery on Polebarn Road, or with <b>Trowbridge Health Centre</b> on Prospect Place, we speak to the surgery and to the district nurses directly. That way you aren't left carrying messages between people who ought to be talking to each other.<br><br>The Minor Injury Unit is now in the new <b>Integrated Care Centre at Hammersmith Fields</b>, open 8am to 8pm every day, and for anything more serious it is usually the <b>RUH in Bath</b>. If your relative is on a ward now, we can come and assess them there, so care is ready for the day they get home rather than the week after.",
+    },
+    community: {
+      headline: "Our office is on Fore Street",
+      body: "Trowbridge is where Otter is based. Our office is on the first floor of <b>Arlington House, 72 Fore Street</b>, in the middle of town. It is the office the Care Quality Commission inspected in October 2026 before rating us <b>Outstanding</b>, and when you ring 01225 690022 it is where the phone is answered: a friendly voice, not a call centre.<br><br>We like being part of the town, not just working in it. We host the <a href=\"/otter-cafe\">Otter Café</a> at village halls around Trowbridge, including <b>Staverton Village Hall</b>: free afternoons of tea, cake, music and company, open to clients, families, carers and neighbours. You may also have met us at our stall at the <b>Weavers Market</b> on Fore Street.",
+    },
+    funding: {
+      headline: "Paying for care in Trowbridge",
+      body: "Trowbridge is in Wiltshire, so if you are asking for help with the cost it is <b>Wiltshire Council</b> you will be dealing with. We look after clients funded by the council, we accept Direct Payments, and we are happy to invoice the council directly.<br><br>We also publish our rates rather than asking you to ring for a number. Visiting care is from £36 an hour and live-in care from £1,550 a week, with no travel or call-out charge. The rate is the same in the middle of town as it is out at Steeple Ashton or Keevil.",
+    },
     faqs: [
       { q: "How quickly can care start in Trowbridge?",
         a: "We can usually carry out the free assessment the same day you call, and have care in place within 48 hours. If it is more urgent than that, say so when you ring and we will tell you honestly what we can do." },
@@ -52,6 +64,8 @@ export const towns: Town[] = [
         a: "Yes, and it is something we do often. Where it helps, we will come and assess on the ward so that care is arranged before discharge day rather than after it." },
       { q: "Will the same carers come each time?",
         a: "That is the whole reason we stay small. You will have a regular team who know the routine, rather than whoever the rota throws up — and you will meet them before they start. When one of them is on holiday or off sick, cover comes from that same small team, and we tell you who is coming." },
+      { q: "Where is your office in Trowbridge?",
+        a: "We are on the first floor of Arlington House, 72 Fore Street, Trowbridge BA14 8HQ, in the town centre. It is where our office team and managers work, and it is the office the CQC inspected before rating us Outstanding." },
     ],
   },
   {
