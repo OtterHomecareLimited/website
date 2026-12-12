@@ -2559,3 +2559,11 @@ nav.svc-toc li::before{content:none}
 .ty-next h2{font-size:24px;margin-bottom:12px}
 .ty-next ol{padding-left:22px;margin:0 0 24px;display:grid;gap:8px}
 .cqc-note--top{margin:0 auto 32px}
+
+/* Outstanding celebration photos (Dec 2026): /cqc-rating, /our-team, /careers */
+.celebrate-photo{max-width:820px;margin:0 auto 32px}
+.celebrate-photo img{width:100%;height:auto;display:block;border-radius:var(--r-lg);box-shadow:var(--shadow)}
+.celebrate-photo figcaption{font-size:14px;color:var(--muted);text-align:center;margin-top:10px}
+.celebrate-photo--dark{margin:30px auto 0;max-width:640px}
+.celebrate-photo--dark figcaption{color:#cfe6e3}
+.prose blockquote{margin:18px 0;padding:4px 0 4px 18px;border-left:4px solid var(--sun,#d8a940);font-style:italic}
