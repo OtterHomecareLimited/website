@@ -474,6 +474,15 @@
   ],
   "base": "img/cond-stroke"
  },
+ "img/cqc-outstanding-480.png": {
+  "hash": "488ba3c4dcbe",
+  "width": 480,
+  "height": 333,
+  "widths": [
+   480
+  ],
+  "base": "img/cqc-outstanding-480"
+ },
  "img/dem-stay-yourself.jpg": {
   "hash": "a986ee3a4719",
   "width": 1600,
@@ -879,6 +888,60 @@
    768
   ],
   "base": "img/out-and-about"
+ },
+ "img/outstanding/outstanding-cake.jpg": {
+  "hash": "d38bddc88197",
+  "width": 1000,
+  "height": 1333,
+  "widths": [
+   480,
+   768
+  ],
+  "base": "img/outstanding/outstanding-cake"
+ },
+ "img/outstanding/outstanding-office.jpg": {
+  "hash": "8f40eb07f190",
+  "width": 1000,
+  "height": 1333,
+  "widths": [
+   480,
+   768
+  ],
+  "base": "img/outstanding/outstanding-office"
+ },
+ "img/outstanding/outstanding-party.jpg": {
+  "hash": "2b0577b7dcf9",
+  "width": 1600,
+  "height": 1644,
+  "widths": [
+   480,
+   768,
+   1200
+  ],
+  "base": "img/outstanding/outstanding-party"
+ },
+ "img/outstanding/outstanding-team-banner-wide.jpg": {
+  "hash": "f9c9726c8aec",
+  "width": 1800,
+  "height": 787,
+  "widths": [
+   480,
+   768,
+   1200,
+   1800
+  ],
+  "base": "img/outstanding/outstanding-team-banner-wide"
+ },
+ "img/outstanding/outstanding-team-banner.jpg": {
+  "hash": "50b80d84480e",
+  "width": 1600,
+  "height": 1067,
+  "widths": [
+   480,
+   768,
+   1200
+  ],
+  "base": "img/outstanding/outstanding-team-banner"
  },
  "img/personal-care-real.jpg": {
   "hash": "c966039a78f5",
