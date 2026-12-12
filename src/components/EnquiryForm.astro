@@ -55,7 +55,7 @@ const f = (name: string) => `${id}-${name}`;
 <div class="form-success" id={f("ok")}>
   <div class="tick">✓</div>
   <H>{successHeading}</H>
-  <p>{successText} If it's urgent, please call <strong>01225 690022</strong>.</p>
+  <p>{successText} If it's urgent, please call <strong>01225 690022</strong> (Mon–Fri, 8:30am–5pm). Outside those hours the line is kept for emergencies, so otherwise we'll be in touch on the next working day.</p>
 </div>
 
 <script is:inline>
@@ -69,7 +69,7 @@ const f = (name: string) => `${id}-${name}`;
         e.preventDefault();
         const btn = form.querySelector('button[type="submit"]');
         const label = form.dataset.button;
-        const fail = (msg) => { btn.disabled = false; btn.textContent = label; alert(msg || "Something went wrong — please call us on 01225 690022."); };
+        const fail = (msg) => { btn.disabled = false; btn.textContent = label; alert(msg || "Something went wrong. Please call us on 01225 690022."); };
         // Attach where this enquiry came from (ad-click ID / campaign / page) — see SiteLayout head.
         const data = Object.assign(Object.fromEntries(new FormData(form).entries()),
           typeof window.otterAdSource === "function" ? window.otterAdSource() : {});

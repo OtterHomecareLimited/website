@@ -84,7 +84,7 @@
     var readBtn = panel.querySelector('[data-a11y="read"]');
     function stopRead() { try { window.speechSynthesis.cancel(); } catch (e) {} if (readBtn) { readBtn.classList.remove("is-playing"); var l = readBtn.querySelector(".read-label"); if (l) l.textContent = "Read this page aloud"; } }
     function startRead() {
-      if (!("speechSynthesis" in window)) { alert("Sorry — read-aloud isn't supported in this browser."); return; }
+      if (!("speechSynthesis" in window)) { alert("Sorry, read-aloud isn't supported in this browser."); return; }
       var main = document.getElementById("main") || document.body;
       var text = (main.innerText || main.textContent || "").replace(/\s+/g, " ").trim().slice(0, 6000);
       var u = new SpeechSynthesisUtterance(text); u.rate = 0.95; u.lang = "en-GB"; u.onend = stopRead;

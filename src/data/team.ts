@@ -47,14 +47,14 @@ export const office: Person[] = [
     role: "Founder / Managing Director",
     photo: "/img/team-jamie.jpg",
     words:
-      "Jamie founded Otter Homecare after becoming the main carer for his father following a stroke. Twenty years living in Thailand — where caring for older loved ones at home is simply the way of life — shaped his belief in kinder, more personal care. He's currently completing a Level 5 Diploma in Health & Social Care and lives locally in Bradford-on-Avon.",
+      "Jamie founded Otter Homecare after becoming the main carer for his father following a stroke. Twenty years living in Thailand, where caring for older loved ones at home is simply the way of life, shaped his belief in kinder, more personal care. He's currently completing a Level 5 Diploma in Health & Social Care and lives locally in Bradford-on-Avon.",
   },
   {
     name: "Cherie",
     role: "Registered Manager",
     photo: "/img/team-cherie.jpg",
     words:
-      "Cherie has over a decade in the care sector, from Care Support Worker to Registered Manager. She's passionate about person-centred care and expert in compliance, quality assurance and developing her teams — fostering a culture of compassion and continuous improvement.",
+      "Cherie has over a decade in the care sector, from Care Support Worker to Registered Manager. She's passionate about person-centred care and expert in compliance, quality assurance and developing her teams, fostering a culture of compassion and continuous improvement.",
   },
   {
     name: "Maria",
@@ -68,7 +68,7 @@ export const office: Person[] = [
     role: "Care Supervisor",
     photo: "/img/team-brad.jpg",
     words:
-      "Brad joined us as a Care Supervisor, in a role that spans office and field — carrying out spot checks, client reviews and joining Care Professionals on visits. He brings many years of care experience and a passion for keeping our standards high for clients and staff alike. Before care, Brad was a chef — and he's already delighting the office with his culinary skills.",
+      "Brad joined us as a Care Supervisor, in a role that spans office and field, carrying out spot checks, client reviews and joining Care Professionals on visits. He brings many years of care experience and a passion for keeping our standards high for clients and staff alike. Before care, Brad was a chef, and he's already delighting the office with his culinary skills.",
   },
   {
     name: "Abbey",
@@ -124,7 +124,7 @@ export const careProfessionals: Person[] = [
       "I've been in care for 29 years. Sometimes I'm the only person a client sees all day, so I always turn up with a smile; one client even teases me: 'Do you have to be so cheerful?'",
   },
   {
-    name: "Codi",  // spelling confirmed by Jamie, 20 Aug 2026 — "i" at the end
+    name: "Codi",  // spelling confirmed by Jamie, 20 Aug 2026, "i" at the end
     role: "Senior Care Professional",
     area: "Westbury, Trowbridge, Melksham & Bradford-on-Avon",
     since: 2025,
@@ -136,7 +136,7 @@ export const careProfessionals: Person[] = [
       "I helped look after my nan when she was in her nineties — she couldn't afford care, so I went up three times a month myself. What I like most now is making new connections, and meeting such a wide variety of clients.",
   },
   {
-    name: "Zena",  // folder + photo both say "Zena"; Jamie typed "Xena" once — worth confirming
+    name: "Zena",  // folder + photo both say "Zena"; Jamie typed "Xena" once, worth confirming
     area: "Trowbridge, Bradford-on-Avon, Melksham & Westbury",
     since: 2026,
     photo: "/img/team-zena.jpg",
