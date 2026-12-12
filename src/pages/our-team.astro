@@ -8,7 +8,7 @@ import { office, careProfessionals, type Person } from "../data/team";
 // src/data/team.ts looks like the rest of the team with no markup changes.
 const label = (p: Person) => p.role ?? "Care Professional";
 const meta = (p: Person) =>
-  [p.area, p.since ? `With Otter since ${p.since}` : null].filter(Boolean).join("\u00A0· ");  // nbsp binds the dot to the preceding word — it can trail a line but never lead one
+  [p.area, p.since ? `With Otter since ${p.since}` : null].filter(Boolean).join("\u00A0· ");  // nbsp binds the dot to the preceding word. It can trail a line but never lead one
 ---
 <SiteLayout
   title="Meet the Otter Homecare Team | Wiltshire & Somerset"
@@ -17,7 +17,7 @@ const meta = (p: Person) =>
   <header class="phero"><div class="wrap">
     <div class="crumb"><a href="/">Home</a> · About · Meet the Team</div>
     <h1>Meet the team</h1>
-    <p>The friendly, familiar faces behind Otter — chosen not just for their skills, but for their kindness, empathy and the way they connect with people.</p>
+    <p>The friendly, familiar faces behind Otter, chosen not just for their skills, but for their kindness, empathy and the way they connect with people.</p>
   </div></header>
 
   <section class="section"><div class="wrap">
@@ -39,13 +39,13 @@ const meta = (p: Person) =>
 
   <section class="section cqc-said"><div class="wrap"><div class="cqc-note reveal"><div class="cqc-join"><span class="cqc-dot">★</span><span>This is the team the Care Quality Commission rated <b>Outstanding</b> in December 2026. <a href="/cqc-rating">What the rating means</a></span></div><blockquote class="cqc-quote">“Staff told us they felt listened to, respected and included in decisions that affected their roles.”<cite>CQC inspection report, December 2026</cite></blockquote></div></div></section>
 
-  {/* Renders only once there are real people in it — see src/data/team.ts. */}
+  {/* Renders only once there are real people in it. See src/data/team.ts. */}
   {careProfessionals.length > 0 && (
     <section class="section bg-sky"><div class="wrap">
       <div class="head-c reveal">
         <span class="eyebrow">The people at the door</span>
         <h2>Our Care Professionals</h2>
-        <p class="lede">The same few faces we promise — directly employed, DBS-checked, and trained by our own trainer before they ever visit alone.</p>
+        <p class="lede">The same few faces we promise, directly employed, DBS-checked, and trained by our own trainer before they ever visit alone.</p>
       </div>
       <div class="team-grid reveal">
         {careProfessionals.map((p) => (
@@ -67,7 +67,7 @@ const meta = (p: Person) =>
   )}
 
   <section class="section tmt"><div class="wrap" style="max-width:820px">
-    <div class="head-c reveal"><span class="eyebrow">One team</span><h2>We're one team — in the office and out on visits</h2></div>
+    <div class="head-c reveal"><span class="eyebrow">One team</span><h2>We're one team, in the office and out on visits</h2></div>
     <div class="video-embed reveal" data-yt="ZDio_v8d8G4" role="button" tabindex="0" aria-label="Play video: We're one team">
       <img src="/img/poster-one-team.jpg" onerror="this.onerror=null;this.src='https://img.youtube.com/vi/ZDio_v8d8G4/hqdefault.jpg'" alt="The Otter Homecare team" loading="lazy" />
       <span class="playbtn"><span></span></span>

@@ -12,7 +12,7 @@ export interface Town {
   h1: string;
   intro: string;
   locHeadline: string;     // "Care from people who know X"
-  locBody: string;         // may contain <b> — rendered with set:html
+  locBody: string;         // may contain <b>, rendered with set:html
   photo: string;           // /img/town-*.jpg
   chips: string[];         // surrounding villages
   cardBlurb: string;       // short blurb for the Areas hub card
@@ -36,9 +36,9 @@ export const towns: Town[] = [
     title: "Home Care in Trowbridge | CQC Outstanding | Otter Homecare",
     description: "Home care in Trowbridge and nearby villages, rated Outstanding by the CQC. Local visiting care, dementia support and live-in care. Call 01225 690022.",
     h1: "Outstanding home care in Trowbridge",
-    intro: "Trowbridge is our home town — it's where our office is and where many of our team live. We provide warm, professional home care across Trowbridge and the surrounding villages, helping your loved ones stay safe, comfortable and independent in the home they love.",
+    intro: "Trowbridge is our home town. It's where our office is and where many of our team live. We provide warm, professional home care across Trowbridge and the surrounding villages, helping your loved ones stay safe, comfortable and independent in the home they love.",
     locHeadline: "Care from people who know Trowbridge",
-    locBody: "Our Care Professionals live locally, so they're never far away. We know the town, the GP surgeries and the community — and we can be with you quickly when it matters. It's also where we host our <b>Otter Café</b> community get-togethers at Staverton Village Hall, over tea, cake and good company.",
+    locBody: "Our Care Professionals live locally, so they're never far away. We know the town, the GP surgeries and the community, and we can be with you quickly when it matters. It's also where we host our <b>Otter Café</b> community get-togethers at Staverton Village Hall, over tea, cake and good company.",
     photo: "/img/town-trowbridge.jpg",
     chips: ["Hilperton","Staverton","Southwick","North Bradley","Wingfield","West Ashton","Keevil","Semington","Steeple Ashton","Great Hinton","Littleton","Hoggington"],
     cardBlurb: "Our home town. Care across Trowbridge and the villages from Hilperton to Steeple Ashton.",
@@ -59,11 +59,11 @@ export const towns: Town[] = [
       { q: "How quickly can care start in Trowbridge?",
         a: "We can usually carry out the free assessment the same day you call, and have care in place within 48 hours. If it is more urgent than that, say so when you ring and we will tell you honestly what we can do." },
       { q: "Do you cover the villages around Trowbridge?",
-        a: "Yes — Hilperton, Staverton, Southwick, North Bradley, Wingfield, West Ashton, Keevil, Semington, Steeple Ashton, Great Hinton, Littleton and Hoggington, and the lanes between them. There is no extra charge for any of them, and no travel or call-out fee." },
+        a: "Yes, Hilperton, Staverton, Southwick, North Bradley, Wingfield, West Ashton, Keevil, Semington, Steeple Ashton, Great Hinton, Littleton and Hoggington, and the lanes between them. There is no extra charge for any of them, and no travel or call-out fee." },
       { q: "Can you help someone coming out of the RUH in Bath?",
         a: "Yes, and it is something we do often. Where it helps, we will come and assess on the ward so that care is arranged before discharge day rather than after it." },
       { q: "Will the same carers come each time?",
-        a: "That is the whole reason we stay small. You will have a regular team who know the routine, rather than whoever the rota throws up — and you will meet them before they start. When one of them is on holiday or off sick, cover comes from that same small team, and we tell you who is coming." },
+        a: "That is the whole reason we stay small. You will have a regular team who know the routine, rather than whoever the rota throws up, and you will meet them before they start. When one of them is on holiday or off sick, cover comes from that same small team, and we tell you who is coming." },
       { q: "Where is your office in Trowbridge?",
         a: "We are on the first floor of Arlington House, 72 Fore Street, Trowbridge BA14 8HQ, in the town centre. It is where our office team and managers work, and it is the office the CQC inspected before rating us Outstanding." },
     ],
@@ -76,7 +76,7 @@ export const towns: Town[] = [
     h1: "Outstanding home care in Bradford-on-Avon",
     intro: "From the riverside town to the hillside villages, we provide compassionate home care across Bradford-on-Avon and nearby. Whether it's a daily visit, dementia support or full live-in care, our small local team helps your loved ones stay independent at home.",
     locHeadline: "Care from people who know Bradford-on-Avon",
-    locBody: "Our Care Professionals know the area well — the steep lanes, the villages up the valley, and how to be there quickly when you need us. Local, familiar faces, every visit.",
+    locBody: "Our Care Professionals know the area well, the steep lanes, the villages up the valley, and how to be there quickly when you need us. Local, familiar faces, every visit.",
     photo: "/img/town-bradford-on-avon.jpg",
     chips: ["Winsley","Turleigh","Westwood","Avoncliff","Limpley Stoke","Monkton Farleigh","Iford"],
     cardBlurb: "Care across Bradford-on-Avon, Winsley, Westwood, Limpley Stoke and nearby.",
@@ -84,25 +84,25 @@ export const towns: Town[] = [
 
     localCare: {
       headline: "Working with your GP and the hospital",
-      body: "Most of the people we look after in Bradford-on-Avon are registered with the <b>Bradford-on-Avon &amp; Melksham Health Partnership</b> on Station Approach, <b>St Margaret's Surgery</b> on Bridge Street, or the branch surgery up at <b>Winsley</b>. Whichever is yours, we speak to them directly — and to the district nurses — so you are not left carrying messages between people who ought to be talking to each other.<br><br>We also help a good number of people home from the <b>RUH in Bath</b>. If that is where your relative is now, we can carry out the assessment on the ward rather than waiting for discharge day, so care is ready for the day they come home. We can do the same in a care home if someone is there for a short stay and wants to get back.",
+      body: "Most of the people we look after in Bradford-on-Avon are registered with the <b>Bradford-on-Avon &amp; Melksham Health Partnership</b> on Station Approach, <b>St Margaret's Surgery</b> on Bridge Street, or the branch surgery up at <b>Winsley</b>. Whichever is yours, we speak to them directly, and to the district nurses, so you are not left carrying messages between people who ought to be talking to each other.<br><br>We also help a good number of people home from the <b>RUH in Bath</b>. If that is where your relative is now, we can carry out the assessment on the ward rather than waiting for discharge day, so care is ready for the day they come home. We can do the same in a care home if someone is there for a short stay and wants to get back.",
     },
     community: {
       headline: "Not a patch we drive to",
-      body: "Jamie, who founded Otter, lives in Bradford-on-Avon, and two of our office team live here too. We currently look after around fifteen families in and around the town.<br><br>Being local shows up in what we actually do rather than what we say. We take clients to <b>Music for the Mind</b> at the Wiltshire Music Centre, and to Beyond Dementia activities at <b>Holy Trinity Church</b>. One lady gets to church every Sunday, because that is the most important hour of her week. And a fair amount of our time goes on coffee and a change of scene — <b>Hartley Farm</b>, Merkins, Flourish over at Farleigh Hungerford, or the gardens at <b>Iford Manor</b>.",
+      body: "Jamie, who founded Otter, lives in Bradford-on-Avon, and two of our office team live here too. We currently look after around fifteen families in and around the town.<br><br>Being local shows up in what we actually do rather than what we say. We take clients to <b>Music for the Mind</b> at the Wiltshire Music Centre, and to Beyond Dementia activities at <b>Holy Trinity Church</b>. One lady gets to church every Sunday, because that is the most important hour of her week. And a fair amount of our time goes on coffee and a change of scene, <b>Hartley Farm</b>, Merkins, Flourish over at Farleigh Hungerford, or the gardens at <b>Iford Manor</b>.",
     },
     funding: {
       headline: "Paying for care in Bradford-on-Avon",
-      body: "Bradford-on-Avon is in Wiltshire, so if you are asking for help with the cost it is <b>Wiltshire Council</b> you will be dealing with — worth knowing on this side of the county, where people often assume Somerset. We look after clients funded by the council, we accept Direct Payments, and we are happy to invoice the council directly.<br><br>We also publish our rates rather than asking you to ring for a number: visiting care from £36 an hour, live-in from £1,550 a week, with no travel or call-out charge. The rate is the same whether you are on Bridge Street or up at Monkton Farleigh.",
+      body: "Bradford-on-Avon is in Wiltshire, so if you are asking for help with the cost it is <b>Wiltshire Council</b> you will be dealing with, worth knowing on this side of the county, where people often assume Somerset. We look after clients funded by the council, we accept Direct Payments, and we are happy to invoice the council directly.<br><br>We also publish our rates rather than asking you to ring for a number: visiting care from £36 an hour, live-in from £1,550 a week, with no travel or call-out charge. The rate is the same whether you are on Bridge Street or up at Monkton Farleigh.",
     },
     faqs: [
       { q: "How quickly can care start in Bradford-on-Avon?",
         a: "We can usually carry out the free assessment the same day you call, and have care in place within 48 hours. If it is more urgent than that, say so when you ring and we will tell you honestly what we can do." },
       { q: "Do you cover the villages around Bradford-on-Avon?",
-        a: "Yes — Winsley, Turleigh, Westwood, Avoncliff, Limpley Stoke, Monkton Farleigh and Iford, and the lanes between them. There is no extra charge for any of them, and no travel or call-out fee." },
+        a: "Yes, Winsley, Turleigh, Westwood, Avoncliff, Limpley Stoke, Monkton Farleigh and Iford, and the lanes between them. There is no extra charge for any of them, and no travel or call-out fee." },
       { q: "Can you help someone coming out of the RUH in Bath?",
         a: "Yes, and it is something we do often. Where it helps, we will come and assess on the ward so that care is arranged before discharge day rather than after it." },
       { q: "Will the same carers come each time?",
-        a: "That is the whole reason we stay small. You will have a regular team who know the routine, rather than whoever the rota throws up — and you will meet them before they start. When one of them is on holiday or off sick, cover comes from that same small team, and we tell you who is coming." },
+        a: "That is the whole reason we stay small. You will have a regular team who know the routine, rather than whoever the rota throws up, and you will meet them before they start. When one of them is on holiday or off sick, cover comes from that same small team, and we tell you who is coming." },
     ],
   },
   {
@@ -111,7 +111,7 @@ export const towns: Town[] = [
     title: "Home Care in Melksham | CQC Outstanding | Otter Homecare",
     description: "Home care in Melksham and nearby villages, rated Outstanding by the CQC. Local visiting care, dementia support and live-in care. Call 01225 690022.",
     h1: "Outstanding home care in Melksham",
-    intro: "We provide warm, professional home care across Melksham and the surrounding villages — from a friendly daily visit to round-the-clock live-in support — so your loved ones can stay safe and comfortable in their own home.",
+    intro: "We provide warm, professional home care across Melksham and the surrounding villages, from a friendly daily visit to round-the-clock live-in support, so your loved ones can stay safe and comfortable in their own home.",
     locHeadline: "Care from people who know Melksham",
     locBody: "Our Care Professionals live locally and know Melksham and its villages well. That means familiar faces, quick response when it matters, and care that fits into the life and community your loved one already knows.",
     photo: "/img/town-melksham.jpg",
@@ -134,11 +134,11 @@ export const towns: Town[] = [
       { q: "How quickly can care start in Melksham?",
         a: "We can usually carry out the free assessment the same day you call, and have care in place within 48 hours. If it is more urgent than that, say so when you ring and we will tell you honestly what we can do." },
       { q: "Do you cover the villages around Melksham?",
-        a: "Yes — Broughton Gifford, Whitley, Atworth, Shaw, Bowerhill, Beanacre, Seend and Seend Cleeve, and the lanes between them. There is no extra charge for any of them, and no travel or call-out fee." },
+        a: "Yes, Broughton Gifford, Whitley, Atworth, Shaw, Bowerhill, Beanacre, Seend and Seend Cleeve, and the lanes between them. There is no extra charge for any of them, and no travel or call-out fee." },
       { q: "Can you help someone coming out of the RUH in Bath?",
         a: "Yes, and it is something we do often. Where it helps, we will come and assess on the ward so that care is arranged before discharge day rather than after it." },
       { q: "Will the same carers come each time?",
-        a: "That is the whole reason we stay small. You will have a regular team who know the routine, rather than whoever the rota throws up — and you will meet them before they start. When one of them is on holiday or off sick, cover comes from that same small team, and we tell you who is coming." },
+        a: "That is the whole reason we stay small. You will have a regular team who know the routine, rather than whoever the rota throws up, and you will meet them before they start. When one of them is on holiday or off sick, cover comes from that same small team, and we tell you who is coming." },
     ],
   },
   {
@@ -149,7 +149,7 @@ export const towns: Town[] = [
     h1: "Outstanding home care in Westbury",
     intro: "Beneath the White Horse, we provide compassionate home care across Westbury and the surrounding villages. From daily visits to dementia and live-in care, our small local team helps your loved ones stay independent in the home they love.",
     locHeadline: "Care from people who know Westbury",
-    locBody: "Our Care Professionals live locally and know Westbury and its villages — so you get familiar faces who can be with you quickly, and care that's genuinely part of the community.",
+    locBody: "Our Care Professionals live locally and know Westbury and its villages, so you get familiar faces who can be with you quickly, and care that's part of the community.",
     photo: "/img/town-westbury.jpg",
     chips: ["Dilton Marsh","Bratton","Edington","Heywood","Hawkeridge","Chapmanslade","Upton Scudamore"],
     cardBlurb: "Care in Westbury and the villages including Dilton Marsh, Bratton and Edington.",
@@ -157,11 +157,11 @@ export const towns: Town[] = [
 
     localCare: {
       headline: "Working with your GP and the hospital",
-      body: "Most of the people we look after in Westbury are registered with <b>Westbury Group Practice</b> at the White Horse Health Centre on Mane Way. We speak to the surgery and to the district nurses directly, so nobody is left relaying messages between people who ought to be talking to each other.<br><br>For anything more serious it is usually the <b>RUH in Bath</b>, with the Minor Injury Unit at Trowbridge closer to hand. We help a good number of people home from the RUH, and where it helps we will carry out the assessment on the ward so care is ready for the day they get back — or in a care home, if someone is there for a short stay and wants to come home.",
+      body: "Most of the people we look after in Westbury are registered with <b>Westbury Group Practice</b> at the White Horse Health Centre on Mane Way. We speak to the surgery and to the district nurses directly, so nobody is left relaying messages between people who ought to be talking to each other.<br><br>For anything more serious it is usually the <b>RUH in Bath</b>, with the Minor Injury Unit at Trowbridge closer to hand. We help a good number of people home from the RUH, and where it helps we will carry out the assessment on the ward so care is ready for the day they get back, or in a care home, if someone is there for a short stay and wants to come home.",
     },
     community: {
       headline: "Westbury people, not visitors",
-      body: "Several of our Care Professionals are from Westbury. This is their town — the school run, the shops, the people they already know — rather than a patch they drive out to. We look after a growing number of families here and in the villages around.<br><br>And we get out. We have taken clients up to the <b>White Horse</b> itself, which is not a small thing for someone who has looked at it from their window every day for fifty years and assumed those days were behind them.",
+      body: "Several of our Care Professionals are from Westbury. This is their town, the school run, the shops, the people they already know, rather than a patch they drive out to. We look after a growing number of families here and in the villages around.<br><br>And we get out. We have taken clients up to the <b>White Horse</b> itself, which is not a small thing for someone who has looked at it from their window every day for fifty years and assumed those days were behind them.",
     },
     funding: {
       headline: "Paying for care in Westbury",
@@ -171,7 +171,7 @@ export const towns: Town[] = [
       { q: "How quickly can care start in Westbury?",
         a: "We can usually carry out the free assessment the same day you call, and have care in place within 48 hours. If it is more urgent than that, say so when you ring and we will tell you honestly what we can do." },
       { q: "Do you cover the villages around Westbury?",
-        a: "Yes — Dilton Marsh, Bratton, Edington, Heywood, Hawkeridge, Chapmanslade and Upton Scudamore, and the lanes between them. There is no extra charge for any of them, and no travel or call-out fee." },
+        a: "Yes, Dilton Marsh, Bratton, Edington, Heywood, Hawkeridge, Chapmanslade and Upton Scudamore, and the lanes between them. There is no extra charge for any of them, and no travel or call-out fee." },
       { q: "Can you help someone coming out of the RUH in Bath?",
         a: "Yes, and it is something we do often. Where it helps, we will come and assess on the ward so that care is arranged before discharge day rather than after it." },
       { q: "Are your carers actually local to Westbury?",
@@ -184,9 +184,9 @@ export const towns: Town[] = [
     title: "Home Care in Frome | CQC Outstanding | Otter Homecare",
     description: "Home care in Frome and nearby villages, rated Outstanding by the CQC. Local visiting care, dementia support and live-in care. Call 01225 690022.",
     h1: "Outstanding home care in Frome",
-    intro: "Frome is our Somerset town. We provide warm, professional home care across Frome and the surrounding villages, helping your loved ones stay safe, comfortable and independent at home — with the same small-team, one-to-one care we bring across the border in Wiltshire.",
+    intro: "Frome is our Somerset town. We provide warm, professional home care across Frome and the surrounding villages, helping your loved ones stay safe, comfortable and independent at home, with the same small-team, one-to-one care we bring across the border in Wiltshire.",
     locHeadline: "Care from people who know Frome",
-    locBody: "Our Care Professionals live locally and know Frome and its villages well — familiar faces who can reach you quickly, and care that fits naturally into community life.",
+    locBody: "Our Care Professionals live locally and know Frome and its villages well, familiar faces who can reach you quickly, and care that fits naturally into community life.",
     photo: "/img/town-frome.jpg",
     chips: ["Beckington","Nunney","Mells","Rode","Norton St Philip","Woolverton","Tellisford","Chantry","Great Elm","Feltham"],
     cardBlurb: "Our Somerset town. Care across Frome and villages including Beckington, Rode and Norton St Philip.",
@@ -207,11 +207,11 @@ export const towns: Town[] = [
       { q: "How quickly can care start in Frome?",
         a: "We can usually carry out the free assessment the same day you call, and have care in place within 48 hours. If it is more urgent than that, say so when you ring and we will tell you honestly what we can do." },
       { q: "Do you cover the villages around Frome?",
-        a: "Yes — Beckington, Nunney, Mells, Rode, Norton St Philip, Woolverton, Tellisford, Chantry, Great Elm and Feltham, and the lanes between them. There is no extra charge for any of them, and no travel or call-out fee." },
+        a: "Yes, Beckington, Nunney, Mells, Rode, Norton St Philip, Woolverton, Tellisford, Chantry, Great Elm and Feltham, and the lanes between them. There is no extra charge for any of them, and no travel or call-out fee." },
       { q: "Can you help someone coming out of the RUH in Bath?",
         a: "Yes, and it is something we do often. Where it helps, we will come and assess on the ward so that care is arranged before discharge day rather than after it." },
       { q: "Will the same carers come each time?",
-        a: "That is the whole reason we stay small. You will have a regular team who know the routine, rather than whoever the rota throws up — and you will meet them before they start. When one of them is on holiday or off sick, cover comes from that same small team, and we tell you who is coming." },
+        a: "That is the whole reason we stay small. You will have a regular team who know the routine, rather than whoever the rota throws up, and you will meet them before they start. When one of them is on holiday or off sick, cover comes from that same small team, and we tell you who is coming." },
     ],
   },
   {
@@ -313,6 +313,6 @@ export const towns: Town[] = [
 export const helpCards = [
   { href: "/personal-care",  img: "/img/personal-care-real.jpg", title: "Personal Care",     blurb: "Washing, dressing, medication and everyday routines, always with dignity." },
   { href: "/companionship",  img: "/img/svc-companionship.jpg",  title: "Companionship",     blurb: "Friendly visits and good company that keep loneliness at bay." },
-  { href: "/dementia",       img: "/img/dem-stay-yourself.jpg",  title: "Dementia Care",     blurb: "Patient, familiar support that keeps someone safe at home — and themselves." },
+  { href: "/dementia",       img: "/img/dem-stay-yourself.jpg",  title: "Dementia Care",     blurb: "Patient, familiar support that keeps someone safe at home, and themselves." },
   { href: "/conditions",     img: "/img/svc-specialist.jpg",     title: "Specialist Support",blurb: "Stroke recovery, frailty, end-of-life and other conditions." },
 ];

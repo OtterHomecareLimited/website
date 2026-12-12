@@ -35,9 +35,9 @@ const faqs = [
   { q: "Would we have to sell the house to pay for a care home?",
     a: `Not immediately, and sometimes not at all. The value of the home is disregarded for the first ${funding.propertyDisregardWeeks} weeks, and a Deferred Payment Agreement lets the council pay and recover the money later instead of forcing a sale. If a partner still lives there, or a relative aged 60 or over or with a disability does, the home is disregarded entirely. What is true is that unless someone qualifying lives there, the property's value ultimately funds the care either way. For care at home it is never counted at all.` },
   { q: "Does Attendance Allowance stop in a care home?",
-    a: "It depends who is paying. GOV.UK says you cannot usually get Attendance Allowance if you live in a care home and your care is paid for by your local authority — but you can still claim it if you pay all your care home costs yourself. At home it is unaffected." },
+    a: "It depends who is paying. GOV.UK says you cannot usually get Attendance Allowance if you live in a care home and your care is paid for by your local authority, but you can still claim it if you pay all your care home costs yourself. At home it is unaffected." },
   { q: "Is home care always the better option?",
-    a: "No, and we will tell you when it is not. If someone cannot be kept safe at home, needs 24-hour nursing, or needs care we are not able to give, a care home is the right answer and we will say so — even though it costs us the work." },
+    a: "No, and we will tell you when it is not. If someone cannot be kept safe at home, needs 24-hour nursing, or needs care we are not able to give, a care home is the right answer and we will say so, even though it costs us the work." },
   { q: "What about a couple who both need care?",
     a: "This is where the gap is widest. Two care home places are two full fees. Two people at home are usually one package, priced at the upper end but still one package. On published local figures that difference runs to tens of thousands of pounds a year." },
   { q: "Can we start with a bit of help and see how it goes?",
@@ -55,7 +55,7 @@ const faqSchema = { "@context": "https://schema.org", "@type": "FAQPage",
   <header class="phero"><div class="wrap">
     <div class="crumb"><a href="/">Home</a> · <a href="/cost-of-home-care">Costs &amp; Funding</a> · Home care vs a care home</div>
     <h1>Home care or a care home?</h1>
-    <p>Most comparisons like this are written by someone who wants one answer. This one includes the cases where a care home is the better choice — because you will find those out anyway, and you should hear them from us first.</p>
+    <p>Most comparisons like this are written by someone who wants one answer. This one includes the cases where a care home is the better choice, because you will find those out anyway, and you should hear them from us first.</p>
     <PheroCta />
   </div></header>
 
@@ -66,8 +66,8 @@ const faqSchema = { "@context": "https://schema.org", "@type": "FAQPage",
     <div class="reveal" style="max-width:64ch;margin:0 auto">
       <p class="lede" style="margin-bottom:14px">Families almost always assume a care home is the cheaper option. On the published local numbers, it usually is not.</p>
       <p style="margin-bottom:14px">Care homes near us publish <strong>{gbp(careHomes.dementiaResidential.low)}–{gbp(careHomes.dementiaResidential.high)} a week</strong> for residential dementia care, per person. Live-in care from us is <strong>{gbp(liveInLow)}–{gbp(liveInHigh)} a week</strong> including the food allowance.</p>
-      <p style="margin-bottom:14px">So the honest headline is not "home care is cheaper". It is that <strong>the two cost about the same</strong> — which changes the question. If the money is roughly level, you are no longer choosing on price. You are choosing what the money buys.</p>
-      <p style="margin-bottom:14px">Visiting care is a different matter: at up to about six hours a day it stays well below the cost of a care home place. Beyond that, live-in usually makes more sense — it costs less than the same hours bought as visits and it covers the night too.</p>
+      <p style="margin-bottom:14px">So the honest headline is not "home care is cheaper". It is that <strong>the two cost about the same</strong>, which changes the question. If the money is roughly level, you are no longer choosing on price. You are choosing what the money buys.</p>
+      <p style="margin-bottom:14px">Visiting care is a different matter: at up to about six hours a day it stays well below the cost of a care home place. Beyond that, live-in usually makes more sense. It costs less than the same hours bought as visits and it covers the night too.</p>
     </div>
   </div></section>
 
@@ -75,7 +75,7 @@ const faqSchema = { "@context": "https://schema.org", "@type": "FAQPage",
   <section class="section bg-paper" id="calculator"><div class="wrap" style="max-width:900px">
   <div class="head-c reveal"><span class="eyebrow">Care calculator</span>
     <h2>What would each option cost?</h2>
-    <p class="lede">An estimate, not a quote — every family's situation differs, and a care home's fee depends on the room and the assessment.</p></div>
+    <p class="lede">An estimate, not a quote, every family's situation differs, and a care home's fee depends on the room and the assessment.</p></div>
 
   <div class="calc reveal" id="ccCalc">
 
@@ -88,9 +88,9 @@ const faqSchema = { "@context": "https://schema.org", "@type": "FAQPage",
         <option value="v4">Four visits a day (1 hour each)</option>
         <option value="sleep">Visits plus a sleeping night</option>
         <option value="wake">Visits plus a waking night</option>
-        <option value="liveA">Live-in care — lower dependency</option>
-        <option value="liveB">Live-in care — medium dependency</option>
-        <option value="liveC">Live-in care — higher dependency</option>
+        <option value="liveA">Live-in care, lower dependency</option>
+        <option value="liveB">Live-in care, medium dependency</option>
+        <option value="liveC">Live-in care, higher dependency</option>
       </select>
     </div>
 
@@ -106,8 +106,8 @@ const faqSchema = { "@context": "https://schema.org", "@type": "FAQPage",
         <p id="ccAALab">Attendance Allowance</p>
         <div class="calc-pills" role="radiogroup" aria-labelledby="ccAALab" id="ccAA">
           <button type="button" class="calc-pill" role="radio" aria-checked="true"  tabindex="0" data-aa="0">Not claiming</button>
-          <button type="button" class="calc-pill" role="radio" aria-checked="false" tabindex="-1" data-aa={funding.attendanceAllowance.lower}>Lower — £{funding.attendanceAllowance.lower.toFixed(2)}</button>
-          <button type="button" class="calc-pill" role="radio" aria-checked="false" tabindex="-1" data-aa={funding.attendanceAllowance.higher}>Higher — £{funding.attendanceAllowance.higher.toFixed(2)}</button>
+          <button type="button" class="calc-pill" role="radio" aria-checked="false" tabindex="-1" data-aa={funding.attendanceAllowance.lower}>Lower: £{funding.attendanceAllowance.lower.toFixed(2)}</button>
+          <button type="button" class="calc-pill" role="radio" aria-checked="false" tabindex="-1" data-aa={funding.attendanceAllowance.higher}>Higher: £{funding.attendanceAllowance.higher.toFixed(2)}</button>
         </div>
       </div>
     </div>
@@ -133,7 +133,7 @@ const faqSchema = { "@context": "https://schema.org", "@type": "FAQPage",
 
     <div class="calc-cross">
       <h3>Where visiting care stops being the cheaper option</h3>
-      <p>Visiting care costs about {gbp(perHourDay)} a week for every hour a day — roughly one hour per visit. It stays below both live-in care and a local care home until roughly six hours a day — after that, live-in usually costs less than the same hours bought as visits, and it covers the night.</p>
+      <p>Visiting care costs about {gbp(perHourDay)} a week for every hour a day, roughly one hour per visit. It stays below both live-in care and a local care home until roughly six hours a day. After that, live-in usually costs less than the same hours bought as visits, and it covers the night.</p>
 
     </div>
 
@@ -153,14 +153,14 @@ const faqSchema = { "@context": "https://schema.org", "@type": "FAQPage",
 
       <div class="buys">
         <span class="buys-ic"><img src="/assets/icons/team.svg" alt="" aria-hidden="true" width="26" height="26" loading="lazy" /></span>
-        <h3>One-to-one time — and this surprises people.</h3>
+        <h3>One-to-one time, and this surprises people.</h3>
         <p>Families often assume a care home means more attention, because there are more staff in the building. Several of our team have worked in both, including in management, and their experience is the opposite: homes are frequently short-staffed and carers move quickly between residents. At home, the carer's hour is yours. It can be spent going out.</p>
       </div>
 
       <div class="buys">
         <span class="buys-ic"><img src="/assets/icons/calendar.svg" alt="" aria-hidden="true" width="26" height="26" loading="lazy" /></span>
         <h3>Independence, in practice rather than in a brochure.</h3>
-        <p>A care home runs on a timetable — shower times and mealtimes are largely fixed. At home, someone gets up when they want to get up and eats when they are hungry. Person-centred care is much easier to deliver when the day still belongs to the person.</p>
+        <p>A care home runs on a timetable, shower times and mealtimes are largely fixed. At home, someone gets up when they want to get up and eats when they are hungry. Person-centred care is much easier to deliver when the day still belongs to the person.</p>
       </div>
 
       <div class="buys">
@@ -183,7 +183,7 @@ const faqSchema = { "@context": "https://schema.org", "@type": "FAQPage",
   <section class="section bg-sky"><div class="wrap" style="max-width:820px">
     <div class="head-c reveal"><span class="eyebrow">Being straight with you</span><h2>When a care home is the better answer</h2></div>
     <div class="reveal" style="max-width:64ch;margin:0 auto">
-      <p class="lede" style="margin-bottom:14px">There are situations where we will tell a family that a care home is the right choice, and we do tell them — even though it costs us the work.</p>
+      <p class="lede" style="margin-bottom:14px">There are situations where we will tell a family that a care home is the right choice, and we do tell them, even though it costs us the work.</p>
       <ul style="margin:0 0 14px 20px;display:flex;flex-direction:column;gap:8px">
         <li><strong>Safety we cannot manage.</strong> If someone cannot be kept safe at home, that outranks everything else on this page.</li>
         <li><strong>Twenty-four-hour nursing</strong>, or needs that require a clinical setting rather than a domestic one.</li>
@@ -199,7 +199,7 @@ const faqSchema = { "@context": "https://schema.org", "@type": "FAQPage",
     <div class="head-c reveal"><span class="eyebrow">Maybe worth knowing</span><h2>“Will the council pay?” has a different answer at each home</h2></div>
     <div class="reveal" style="max-width:64ch;margin:0 auto">
       <p style="margin-bottom:14px">Care homes choose which funding routes they accept, and they do not all accept the same ones. Of the local homes that publish this, some take council funding <em>only with a weekly top-up from the family</em>, and some do not take NHS Continuing Healthcare at all. Others accept every route.</p>
-      <p style="margin-bottom:14px">A top-up is not a one-off. It is a payment someone has to keep making, every week, for as long as the placement lasts — and families often discover the requirement late, once a place has been chosen and a move is underway.</p>
+      <p style="margin-bottom:14px">A top-up is not a one-off. It is a payment someone has to keep making, every week, for as long as the placement lasts, and families often discover the requirement late, once a place has been chosen and a move is underway.</p>
       <p style="color:var(--muted)">Ask the question before you fall in love with a home: <em>which funding routes do you accept, and if the council funds the place, what top-up would we be committing to?</em></p>
     </div>
   </div></section>
@@ -214,8 +214,8 @@ const faqSchema = { "@context": "https://schema.org", "@type": "FAQPage",
     <div class="reveal" style="max-width:64ch;margin:0 auto">
       <p class="lede" style="margin-bottom:15px">This is the part families are most often surprised by, and it can matter more than the weekly figures.</p>
       <p style="margin-bottom:14px"><strong>For care at home, the value of the home is never counted</strong> in the council's financial assessment. Age UK put it plainly: “Unless you're moving into a care home, this won't take into account the value of your property.”</p>
-      <p style="margin-bottom:14px"><strong>For a permanent care home place it is counted</strong> — though not straight away, and not always. It is disregarded for the first {funding.propertyDisregardWeeks} weeks. A Deferred Payment Agreement lets the council pay the fees and recover the money later, rather than forcing a sale. And it is disregarded entirely if a partner still lives there, or a relative aged 60 or over or with a disability does.</p>
-      <p style="margin-bottom:14px">Where nobody qualifying lives in the property, the practical position is that its value funds the care either way — by sale, or by a deferred payment repaid from the estate. What changes is the timing, and whether the house stays in the family in the meantime.</p>
+      <p style="margin-bottom:14px"><strong>For a permanent care home place it is counted</strong>, though not straight away, and not always. It is disregarded for the first {funding.propertyDisregardWeeks} weeks. A Deferred Payment Agreement lets the council pay the fees and recover the money later, rather than forcing a sale. And it is disregarded entirely if a partner still lives there, or a relative aged 60 or over or with a disability does.</p>
+      <p style="margin-bottom:14px">Where nobody qualifying lives in the property, the practical position is that its value funds the care either way, by sale, or by a deferred payment repaid from the estate. What changes is the timing, and whether the house stays in the family in the meantime.</p>
       <p class="calc-caveat">We are a care provider, not financial advisers, and we are not going to pretend otherwise. For your own situation, talk to <a href="https://www.ageuk.org.uk/information-advice/care/paying-for-care/" target="_blank" rel="noopener">Age UK</a> or an independent financial adviser who specialises in later-life care.</p>
     </div>
   </div></section>
@@ -225,7 +225,7 @@ const faqSchema = { "@context": "https://schema.org", "@type": "FAQPage",
     <div class="head-c reveal"><span class="eyebrow">One pattern we see</span><h2>Most people leave it later than they meant to</h2></div>
     <div class="reveal" style="max-width:64ch;margin:0 auto">
       <p style="margin-bottom:14px">Our team notice that people often decline quite quickly after moving into a home. We are careful about what we read into that, because the honest explanation is probably the simple one: people usually move at the point things have already started to slip. The decline was under way before the move.</p>
-      <p style="margin-bottom:14px">But it points at something useful. The families who do best are not the ones who choose correctly between two options in a crisis — they are the ones who got a bit of help in early, while there was still a choice to make calmly.</p>
+      <p style="margin-bottom:14px">But it points at something useful. The families who do best are not the ones who choose correctly between two options in a crisis. They are the ones who got a bit of help in early, while there was still a choice to make calmly.</p>
       <p style="color:var(--muted)">An hour a day, a few days a week, is often enough to hold a situation steady for a long time. It is a much easier decision than the one you are reading this page to make.</p>
     </div>
   </div></section>
@@ -244,7 +244,7 @@ const faqSchema = { "@context": "https://schema.org", "@type": "FAQPage",
     <div class="reveal" style="max-width:38ch;margin:0 auto">
       <span class="eyebrow" style="color:#9fc4bf">Free, no-obligation assessment</span>
       <h2 style="margin:14px 0 12px">Not sure which way to go?</h2>
-      <p class="lede" style="margin-bottom:26px;color:#bfe0dc">Tell us the situation and we'll give you a straight answer — including if that answer is a care home.</p>
+      <p class="lede" style="margin-bottom:26px;color:#bfe0dc">Tell us the situation and we'll give you a straight answer, including if that answer is a care home.</p>
       <div style="display:flex;gap:13px;justify-content:center;flex-wrap:wrap">
         <a class="btn btn-clay btn-lg" href="/contact">Book a free assessment</a>
         <a class="btn btn-ghost btn-lg" href="tel:01225690022" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.5)">Call 01225 690022</a>
@@ -292,8 +292,8 @@ const faqSchema = { "@context": "https://schema.org", "@type": "FAQPage",
 
       var home = r.cost, homeNotes = [r.note];
       if (people === 2) {
-        if (r.live) { home = otter.liveIn.C + otter.liveInFood; homeNotes.push("A couple is one live-in package, priced at the higher band — not two"); }
-        else { home = r.cost * 1.5; homeNotes.push("Two people at home is one visit package with longer visits, not two packages — shown here as a rough uplift"); }
+        if (r.live) { home = otter.liveIn.C + otter.liveInFood; homeNotes.push("A couple is one live-in package, priced at the higher band, not two"); }
+        else { home = r.cost * 1.5; homeNotes.push("Two people at home is one visit package with longer visits, not two packages, shown here as a rough uplift"); }
       }
       var chLow = careHomes.dementiaResidential.low * people;
       var chHigh = careHomes.dementiaResidential.high * people;
@@ -317,13 +317,13 @@ const faqSchema = { "@context": "https://schema.org", "@type": "FAQPage",
       var v, fwd = "";
       if (home < chLow) {
         v = "On these figures care at home is <strong>" + gbp(chLow - home) + " to " + gbp(chHigh - home) +
-            " a week less</strong> — around " + gbp((chLow - home) * 52) + " to " + gbp((chHigh - home) * 52) + " a year.";
+            " a week less</strong>, around " + gbp((chLow - home) * 52) + " to " + gbp((chHigh - home) * 52) + " a year.";
         if (r.hours) fwd = "That holds while the hours stay where they are. Past about six hours a day, live-in care usually costs less than the same hours bought as visits.";
       } else if (home > chHigh) {
         v = "On these figures care at home costs <strong>" + gbp(home - chHigh) + " to " + gbp(home - chLow) +
-            " a week more</strong>. At this level of support, live-in care is usually better value than buying the same hours as visits — and it covers the nights.";
+            " a week more</strong>. At this level of support, live-in care is usually better value than buying the same hours as visits, and it covers the nights.";
       } else {
-        v = "On these figures the two are <strong>about the same</strong>. Which means the decision is not really about money — it is about what the money buys.";
+        v = "On these figures the two are <strong>about the same</strong>. Which means the decision is not really about money. It is about what the money buys.";
       }
       el("ccVerdict").innerHTML = v +
         (fwd ? ' <span class="cv-soft">' + fwd + "</span>" : "") +

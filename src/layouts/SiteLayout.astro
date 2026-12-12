@@ -125,7 +125,7 @@ const breadcrumbSchema = buildCrumbs();
     <script is:inline>document.documentElement.classList.add("js");</script>
 
     <!-- Google Ads conversion measurement (gtag.js) in strict COOKIELESS mode: Consent Mode v2
-         defaults are all DENIED and there is no banner, so no cookies are ever set — that keeps
+         defaults are all DENIED and there is no banner, so no cookies are ever set. That keeps
          the /cookies "not a single cookie" promise true. Attribution relies on the ad-click ID
          in the landing URL (url_passthrough carries it across internal links) plus Google's
          aggregate modelling. Do NOT set ads_data_redaction: with ad_storage denied it strips that
@@ -150,7 +150,7 @@ const breadcrumbSchema = buildCrumbs();
     <!-- Enquiry provenance — reads only, STORES NOTHING. No cookie, no localStorage, no
          sessionStorage, so the /cookies "not a single cookie" promise is unaffected and no
          consent banner is needed. It works because url_passthrough (set above) keeps the
-         ad-click ID in the URL across internal links while ad_storage is denied — so the ID is
+         ad-click ID in the URL across internal links while ad_storage is denied, so the ID is
          still there in location.search when the visitor submits, even pages later. Read at
          submit time by the two contact forms (components/ContactLauncher.astro and
          pages/contact.astro) and the careers form, and emailed with the enquiry or application, so the team can tell a paid click
@@ -281,7 +281,7 @@ const breadcrumbSchema = buildCrumbs();
     <ContactLauncher />
 
     <!-- Sticky mobile action bar REMOVED (Jamie, 2026-07-26): it sat on top of
-         page content — the clay "Talk to us" launcher is the mobile contact
+         page content, the clay "Talk to us" launcher is the mobile contact
          affordance instead (un-hidden in otter-home.css). The .mbar CSS
          rules in otter-home.css are inert without this markup. -->
 

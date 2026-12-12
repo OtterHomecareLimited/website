@@ -7,7 +7,7 @@ draft: true
 
 The first few weeks are the ones with the most questions in them. Here are the answers families ask us for most often.
 
-None of it is compulsory reading. If you'd rather just ask a person, that's completely fine — and often quicker.
+None of it is compulsory reading. If you'd rather just ask a person, that's completely fine, and often quicker.
 
 <div class="als-callout">
   <div>
@@ -37,7 +37,7 @@ Some want to read every visit note the same evening. Others would far rather we 
 <div class="als-callout als-callout--sun">
   <div>
     <strong>Want the app? Just tell us.</strong>
-    <p>App access isn't set up automatically — you need to ask, and your relative (or their representative) needs to agree to it. Ring the office or mention it to whoever's next at the door, and we'll get it started.</p>
+    <p>App access isn't set up automatically. You need to ask, and your relative (or their representative) needs to agree to it. Ring the office or mention it to whoever's next at the door, and we'll get it started.</p>
   </div>
 </div>
 
@@ -70,13 +70,13 @@ It takes two short emails and usually about a day. It isn't instant, and that's 
 
 ### It isn't called Otter
 
-The app you need is called **Access Care Planning** — look for the red circle. Searching the app store for "Otter" won't find it.
+The app you need is called **Access Care Planning**. Look for the red circle. Searching the app store for "Otter" won't find it.
 
 It's the care system we use rather than something we built ourselves, so it carries their name, not ours. That trips up almost everyone, so if you've already gone hunting and given up, that's why.
 
 ### Finding your device ID
 
-Open the app and look at the very top of the login screen — there's a line of small text there. That's your **device ID**, and we can't register you without it. Screenshot that whole screen and email it over.
+Open the app and look at the very top of the login screen. There's a line of small text there. That's your **device ID**, and we can't register you without it. Screenshot that whole screen and email it over.
 
 <figure class="als-shot als-shot--single">
   <img src="/img/alongside/app-login.png" alt="The Access Care Planning login screen. A line of small text at the very top holds the device ID. Below the logo are three boxes: server, username and PIN.">
@@ -84,14 +84,14 @@ Open the app and look at the very top of the login screen — there's a line of 
 </figure>
 
 <div class="als-note">
-  <strong>Don't tap the red button.</strong> Newer versions show a red <em>"Login with your Access account"</em> button above the boxes. That one's for staff at other organisations — yours are the three boxes underneath.
+  <strong>Don't tap the red button.</strong> Newer versions show a red <em>"Login with your Access account"</em> button above the boxes. That one's for staff at other organisations. Yours are the three boxes underneath.
 </div>
 
 We never publish login details on this page. They only ever come to you directly, by email.
 
 ## The bit everyone gets stuck on
 
-Once you're logged in, **the app will look empty.** That's expected — nothing has gone wrong. You have to follow your relative's records before anything appears.
+Once you're logged in, **the app will look empty.** That's expected. Nothing has gone wrong. You have to follow your relative's records before anything appears.
 
 <div class="als-shots-3 als-wide">
   <figure class="als-shot">
@@ -115,7 +115,7 @@ Now you'll see everything. If you've logged in fine and the screen is still blan
 <div class="hc-grid als-grid-2">
   <div class="hc-card">
     <strong>Visits</strong>
-    <p>Every visit — when your Care Professional arrived and left, which tasks were done, and the notes they wrote afterwards. This is the part most families read day to day. It's written by the person who was actually there, in their own words.</p>
+    <p>Every visit: when your Care Professional arrived and left, which tasks were done, and the notes they wrote afterwards. This is the part most families read day to day. It's written by the person who was actually there, in their own words.</p>
   </div>
   <div class="hc-card">
     <strong>Case forms</strong>
@@ -123,7 +123,7 @@ Now you'll see everything. If you've logged in fine and the screen is still blan
   </div>
 </div>
 
-You'll have **view-only access** — you can see everything recorded, but not change it. If something looks wrong, tell us and we'll correct it properly, so there's a clear record of what changed and why.
+You'll have **view-only access**. You can see everything recorded, but not change it. If something looks wrong, tell us and we'll correct it properly, so there's a clear record of what changed and why.
 
 Access is set up for up to three people, chosen by your relative or their representative, and can be removed at any time by asking any of us. You don't need to give a reason.
 
@@ -145,26 +145,26 @@ Whoever picks up will know who you are. If they can't answer something there and
 
 This is the one that causes the most upset early on, so we'd rather explain it now than have it come as a surprise.
 
-If your relative can make their own decisions, then legally those decisions are **theirs** — including what gets shared with you, and what care they'll accept. Being their son or daughter doesn't by itself give you the right to decide for them. When we check with them first, that isn't us being obstructive. It's the law, and it exists to protect them.
+If your relative can make their own decisions, then legally those decisions are **theirs**, including what gets shared with you, and what care they'll accept. Being their son or daughter doesn't by itself give you the right to decide for them. When we check with them first, that isn't us being obstructive. It's the law, and it exists to protect them.
 
 It cuts both ways: the same rules mean nobody can make decisions about your relative without proper reason either.
 
 <div class="quizcard als-download">
   <img src="/img/alongside/mca-guide-cover.png" alt="Cover of Otter Homecare's two-page Mental Capacity Act guide for clients and families.">
   <div>
-    <h3>The Mental Capacity Act — a simple guide</h3>
+    <h3>The Mental Capacity Act: a simple guide</h3>
     <p>Our own two-page guide, written for clients and families. The five principles, the three misunderstandings we hear most, and what we can and can't do. Print it and keep it with the care plan.</p>
   </div>
   <a class="btn btn-primary" href="/downloads/otter-mental-capacity-act-guide.pdf" download>Download (PDF)</a>
 </div>
 
-There's also a longer, plain-English version on our blog: **[the Mental Capacity Act, explained simply](/post/mental-capacity-act)** — it covers the specific situations families run into most.
+There's also a longer, plain-English version on our blog: **[the Mental Capacity Act, explained simply](/post/mental-capacity-act)**. It covers the specific situations families run into most.
 
 If you hold Lasting Power of Attorney, tell us and send us a copy, and we'll record it.
 
 ## Money, and help beyond us
 
-Things families often don't realise they can claim. **None of these come to us** — we'd just rather you knew about them.
+Things families often don't realise they can claim. **None of these come to us**. We'd just rather you knew about them.
 
 <div class="hc-grid als-grid-4 als-wide">
   <div class="hc-card"><strong>Attendance Allowance</strong><p>For people over State Pension age who need help with personal care. Not means-tested, and savings don't count against it.</p></div>
@@ -173,7 +173,7 @@ Things families often don't realise they can claim. **None of these come to us**
   <div class="hc-card"><strong>Council Tax reductions</strong><p>Several apply, including where someone has a severe cognitive impairment.</p></div>
 </div>
 
-There's more going on locally than most people expect, too — day centres, memory cafés, carer support groups, befriending and community transport. Ask us and we'll point you at what's running near you.
+There's more going on locally than most people expect, too, day centres, memory cafés, carer support groups, befriending and community transport. Ask us and we'll point you at what's running near you.
 
 For what our own care costs, see [the cost of home care](/cost-of-home-care).
 
@@ -181,7 +181,7 @@ For what our own care costs, see [the cost of home care](/cost-of-home-care).
 
 Tell us. Early and small is far easier to put right than late and large.
 
-You won't cause trouble by raising something, and it will never affect the care your relative receives. If it's serious we'll come out and see you in person, including at weekends. And we'll tell you what changed as a result — that last part is the bit most people never get.
+You won't cause trouble by raising something, and it will never affect the care your relative receives. If it's serious we'll come out and see you in person, including at weekends. And we'll tell you what changed as a result. That last part is the bit most people never get.
 
 <div class="als-callout">
   <div>
