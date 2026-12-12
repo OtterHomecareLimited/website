@@ -69,7 +69,7 @@ const f = (name: string) => `${id}-${name}`;
         e.preventDefault();
         const btn = form.querySelector('button[type="submit"]');
         const label = form.dataset.button;
-        const fail = (msg) => { btn.disabled = false; btn.textContent = label; alert(msg || "Something went wrong — please call us on 01225 690022."); };
+        const fail = (msg) => { btn.disabled = false; btn.textContent = label; alert(msg || "Something went wrong. Please call us on 01225 690022."); };
         // Attach where this enquiry came from (ad-click ID / campaign / page) — see SiteLayout head.
         const data = Object.assign(Object.fromEntries(new FormData(form).entries()),
           typeof window.otterAdSource === "function" ? window.otterAdSource() : {});

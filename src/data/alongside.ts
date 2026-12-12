@@ -14,7 +14,7 @@ export interface Stage {
 export const stages: Stage[] = [
   {
     n: 1, href: "/family/before-we-start", icon: "door", title: "Before we start",
-    blurb: "Thinking about care for someone you love — raising it with them, what it costs, and an honest section on when you might not need us yet.",
+    blurb: "Thinking about care for someone you love, raising it with them, what it costs, and an honest section on when you might not need us yet.",
     short: "Raising it, what it costs, and when you might not need us yet.",
   },
   {
@@ -29,7 +29,7 @@ export const stages: Stage[] = [
   },
   {
     n: 4, href: "/family/when-things-change", icon: "signpost", title: "When things change",
-    blurb: "Getting more help, hospital stays and coming home, dementia progressing — and the honest conversation about what's next.",
+    blurb: "Getting more help, hospital stays and coming home, dementia progressing, and the honest conversation about what's next.",
     short: "More help, hospital stays, and the honest conversation about next.",
   },
   {
@@ -39,7 +39,7 @@ export const stages: Stage[] = [
   },
   {
     n: 6, href: "/family/the-last-part", icon: "window", title: "The last part",
-    blurb: "For families nearing the end. Here when you want it — there's no need to read it before you do.",
+    blurb: "For families nearing the end. Here when you want it. There's no need to read it before you do.",
     short: "For families nearing the end. Here when you want it.",
   },
 ];
