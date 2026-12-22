@@ -122,7 +122,7 @@ export const services: Service[] = [
       "CQC Outstanding visiting care in Trowbridge, Melksham, Frome and nearby towns, from a daily call-in to several visits a day, with personal care and dementia support.",
     h1: "Visiting Care",
     subtitle: "Flexible visits, on your terms",
-    heroImg: "ff72ba_3a8fe18215c24b3e9cb6884f0bf44228~mv2.jpg",
+    heroImg: "visiting-care.jpg",
     intro: [
       "Visiting care is what most people mean by home care: a Care Professional comes to the house, does what needs doing, and leaves things as you would want them. It is how almost everyone we look after is supported, from one friendly call-in a day to four visits from morning to bedtime.",
       "It is not a single service so much as the shape the care takes. What happens inside the visits is up to you: help washing and dressing, a hot meal, medication, an hour of company, or specialist support for dementia. Same familiar faces, built around the day you already have.",

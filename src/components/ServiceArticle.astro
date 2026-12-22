@@ -140,7 +140,7 @@ const quoteAfter = secs.length >= 2 ? Math.ceil(secs.length / 2) - 1 : -1;
   </section>
 
   {service.secondList && (
-    <section class="section trustwhy" id="who-for">
+    <section class="section bg-paper" id="who-for">
       <div class="wrap">
         <div class="head-c reveal"><h2>{service.secondListTitle}</h2></div>
         <div class="conds reveal">{service.secondList.map((i) => <span>{i}</span>)}</div>
@@ -149,11 +149,10 @@ const quoteAfter = secs.length >= 2 ? Math.ceil(secs.length / 2) - 1 : -1;
   )}
 
   {secs.map((sec, i) => (
-    <section class="section" id={sec.id}>
-      <div class="wrap" style="max-width:760px">
+    <section class="section svc-sec" id={sec.id}>
+      <div class="wrap">
+        <h2>{sec.h2}</h2>
         <div class="reveal">
-          {sec.eyebrow && <span class="eyebrow">{sec.eyebrow}</span>}
-          <h2 style="font-size:clamp(24px,3vw,32px);margin:8px 0 14px">{sec.h2}</h2>
           {sec.body && sec.body.map((p) => <p class="lede" style="max-width:none;margin-bottom:14px" set:html={p}></p>)}
           {sec.list && <ul class="svc-seclist">{sec.list.map((li) => <li>{li}</li>)}</ul>}
           {sec.isCost && (
@@ -175,9 +174,9 @@ const quoteAfter = secs.length >= 2 ? Math.ceil(secs.length / 2) - 1 : -1;
   ))}
 
   {service.faqs && service.faqs.length > 0 && (
-    <section class="section trustwhy" id="questions">
+    <section class="section bg-paper" id="questions">
       <div class="wrap">
-        <div class="head-c reveal"><span class="eyebrow">Good to know</span><h2>{service.name} questions</h2></div>
+        <div class="head-c reveal"><h2>{service.name} questions</h2></div>
         <div class="faqs reveal">
           {service.faqs.map((f) => (
             <div class="faq">
