@@ -2731,3 +2731,9 @@ html.a11y-contrast{--paper-warm:#FFFFFF}
 /* 22 Dec 2026: family guides folded into the Care App section as one line (the six-card guides section came off the homepage). */
 .app-guides{margin-top:22px;padding-top:18px;border-top:1px solid var(--line);font-size:16px;color:var(--muted);line-height:1.55;max-width:46ch}
 .app-guides a{color:var(--teal);font-weight:800}
+
+/* 22 Dec 2026: Jamie's own words from his voice note, in the founder section and above the homepage moments. */
+.founder-words{margin-top:14px;max-width:56ch}
+.founder-words p{font-family:"Spectral",serif;font-size:clamp(18px,1.6vw,20px);line-height:1.55;color:var(--head)}
+.founder-words p + p{margin-top:12px}
+.moments-by{margin-top:10px;font-size:15px;color:var(--muted)}
