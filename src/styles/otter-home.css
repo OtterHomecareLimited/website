@@ -2638,6 +2638,20 @@ html.a11y-contrast{--paper-warm:#FFFFFF}
 .hr-score{font-family:"Spectral",Georgia,serif;font-weight:600;font-size:36px;line-height:1;color:var(--teal);flex:none}
 @media(max-width:560px){.hero-ratings{grid-template-columns:1fr}.hero-ratings a+a{border-left:0;border-top:1px solid var(--line)}.hr-score{width:80px;text-align:center}}
 
+/* Phones (22 Dec 2026, Jamie): the photo comes straight after
+   the headline, so it shows on the first screen with the booking button under it.
+   Visual order only. The photo has no links, so tab order is unchanged. */
+@media(max-width:560px){
+  .hero .wrap{display:flex;flex-direction:column;align-items:stretch;gap:0}
+  .hero-copy,.hero-cta{display:contents}
+  .hero-media{order:1;margin-top:18px}
+  .hero-media .main{aspect-ratio:4/2.8}
+  .hero-cta .btn{order:2;margin-top:12px}
+  .hero-cta .btn-primary{margin-top:18px}
+  .hero .sub{order:3;margin-top:22px}
+  .hero-ratings{order:4}
+}
+
 /* One Outstanding moment, in place of the icon strip and the white panel */
 .cqc-hero{background:var(--teal-d);color:#fff}
 .cqc-hero .wrap{display:grid;grid-template-columns:1.4fr 1fr;grid-template-areas:"photo copy" "ratings ratings";align-items:center;column-gap:56px;row-gap:40px;padding-top:76px;padding-bottom:60px}
