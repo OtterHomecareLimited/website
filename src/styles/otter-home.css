@@ -2623,20 +2623,12 @@ html.a11y-contrast{--paper-warm:#FFFFFF}
 
 /* ============================================================
    Small refinements (22 Dec 2026). Same colours, fonts and layout;
-   more of Otter's own things (faces, logo figures, the kilt) and
+   more of Otter's own things (photos, logo figures, the kilt) and
    fewer repeated labels, icons and badges.
    ============================================================ */
 
-/* Hero: real faces in place of initials, both ratings in one card */
-.hero-faces{flex-basis:100%;display:flex;align-items:center;gap:14px;margin-top:18px;color:var(--ink)}
-.hf-row{display:flex;flex:none}
-.hf-row>span{width:58px;height:58px;border-radius:50%;overflow:hidden;border:2px solid var(--teal);background:var(--paper);display:block}
-.hf-row>span+span{margin-left:-12px}
-.hf-row img{width:100%;height:100%;object-fit:cover;object-position:50% 24%;transform:scale(1.55);transform-origin:50% 42%}
-.hero-faces b{display:block;font-size:16px;line-height:1.3}
-.hero-faces small{display:block;font-size:15px;color:var(--muted);line-height:1.4}
-.hero-faces:hover small{color:var(--teal-d);text-decoration:underline;text-underline-offset:3px}
-.hero-ratings{flex-basis:100%;display:grid;grid-template-columns:1.25fr 1fr;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);margin-top:8px}
+/* Hero: both ratings in one card, in place of the initials and the badge on the photo */
+.hero-ratings{flex-basis:100%;display:grid;grid-template-columns:1.25fr 1fr;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);margin-top:20px}
 .hero-ratings a{display:flex;align-items:center;gap:14px;padding:12px 16px;color:var(--ink)}
 .hero-ratings a+a{border-left:1px solid var(--line)}
 .hero-ratings img{width:80px;height:auto;flex:none}
@@ -2711,7 +2703,6 @@ footer::before{content:"";display:block;height:18px;background-color:#00849c;bac
   linear-gradient(90deg,rgba(15,79,96,.75) 0 22%,transparent 22% 100%),
   linear-gradient(transparent 44%,#bdb036 44% 56%,transparent 56%);background-size:42px 100%}
 html.a11y-contrast footer::before{display:none}
-@media(max-width:560px){.hf-row>span{width:50px;height:50px}.hero-faces{gap:12px}}
 
 /* Accessibility control: on wide screens it moves into the header too, as on
    phones and tablets, so it no longer sits over the CQC badge in the hero. */
