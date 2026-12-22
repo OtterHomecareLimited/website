@@ -49,7 +49,7 @@ export const towns: Town[] = [
     },
     community: {
       headline: "Our office is on Fore Street",
-      body: "Trowbridge is where Otter is based. Our office is on the first floor of <b>Arlington House, 72 Fore Street</b>, in the middle of town. It is the office the Care Quality Commission inspected in October 2026 before rating us <b>Outstanding</b>, and when you ring 01225 690022 it is where the phone is answered: a friendly voice, not a call centre.<br><br>We like being part of the town, not just working in it. We host the <a href=\"/otter-cafe\">Otter Café</a> at village halls around Trowbridge, including <b>Staverton Village Hall</b>: free afternoons of tea, cake, music and company, open to clients, families, carers and neighbours. You may also have met us at our stall at the <b>Weavers Market</b> on Fore Street.",
+      body: "Trowbridge is where Otter is based. Our office is on the first floor of <b>Arlington House, 72 Fore Street</b>, in the middle of town. It is the office the Care Quality Commission inspected in October 2026 before rating us <b>Outstanding</b>, and when you ring 01225 690022 it is where the phone is answered.<br><br>We like being part of the town. We host the <a href=\"/otter-cafe\">Otter Café</a> at village halls around Trowbridge, including <b>Staverton Village Hall</b>: free afternoons of tea, cake, music and company, open to clients, families, carers and neighbours. You may also have met us at our stall at the <b>Weavers Market</b> on Fore Street.",
     },
     funding: {
       headline: "Paying for care in Trowbridge",

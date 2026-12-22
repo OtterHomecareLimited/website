@@ -66,12 +66,12 @@ export const services: Service[] = [
         h2: "Nobody looks forward to needing this",
         body: [
           "Help with washing, dressing or the toilet is the part of care people put off longest, and often the part they're least willing to talk about. That reluctance is completely reasonable, and it's worth saying out loud rather than pretending otherwise.",
-          "What makes it bearable is not being cheerful about it. It's the same few people, every time, who already know how you like things done, so you're not explaining yourself to a stranger, and nobody is learning on you.",
+          "What helps most is seeing the same few people each time, who already know how you like things done. You're not explaining yourself to a stranger, and nobody is learning on you.",
         ],
       },
       {
         eyebrow: "How we work",
-        h2: "Dignity, in practice rather than in a brochure",
+        h2: "How we keep it dignified",
         body: [
           "Before anyone starts, our Registered Manager or a Care Supervisor visits to write the care plan with you, not just what help is needed, but how you want it done. Which side you prefer to be helped from, what you'd rather do yourself, what you'd rather nobody mentioned. It's recorded so it doesn't depend on anyone's memory.",
           "Every Care Professional is directly employed by us, DBS-checked, and trained by our own in-house trainer beyond the mandatory basics before they visit anyone alone. We are not an introductory agency passing you a name and a number.",
@@ -124,8 +124,8 @@ export const services: Service[] = [
     subtitle: "Flexible visits, on your terms",
     heroImg: "visiting-care.jpg",
     intro: [
-      "Visiting care is what most people mean by home care: a Care Professional comes to the house, does what needs doing, and leaves things as you would want them. It is how almost everyone we look after is supported, from one friendly call-in a day to four visits from morning to bedtime.",
-      "It is not a single service so much as the shape the care takes. What happens inside the visits is up to you: help washing and dressing, a hot meal, medication, an hour of company, or specialist support for dementia. Same familiar faces, built around the day you already have.",
+      "Visiting care is what most people mean by home care. One of our Care Professionals comes to the house at an agreed time, helps with whatever is needed, and goes on to their next visit. Almost everyone we look after has care this way, anything from one call a day to four, from first thing to bedtime.",
+      "What happens in the visit is up to you. It might be help washing and dressing, a hot meal, medication, an hour of company, or support with dementia. You'll see the same small group of people each time.",
     ],
     includedTitle: "What visiting care can include",
     included: [
@@ -134,7 +134,7 @@ export const services: Service[] = [
       "Support getting out to appointments and activities",
       "Companionship and a friendly chat",
       "Help around the home and with errands",
-      "The same familiar faces, every visit",
+      "A small team you get to know",
     ],
     // Verbatim from homecare.co.uk, already on /reviews (30 Sep 2025).
     testimonial: {
@@ -149,24 +149,21 @@ export const services: Service[] = [
     sections: [
       {
         eyebrow: "How it works",
-        h2: "Visits built around the day you already have",
+        h2: "Visits that fit around your day",
         body: [
-          "Visiting care is exactly what it sounds like: a Care Professional comes to the home for an agreed length of time, does what needs doing, and leaves things as you'd want them. It might be one call-in a day to help someone get up and dressed, or four visits from morning to bedtime.",
-          "What it isn't is a fixed package you have to fit into. We start from the day you already have (when you like to get up, when you eat, when your programmes are on) and put the visits around that. If mornings are the hard part and the rest of the day is fine, that's all you need to book.",
+          "We start with your day as it is now: when you like to get up, when you eat, when your programmes are on. Then we fit the visits around that. If mornings are the hard part and the rest of the day is fine, a morning visit may be all you need to book.",
         ],
       },
       {
         eyebrow: "Length and frequency",
         h2: "How long, and how often",
         body: [
-          "We offer 30-minute, 45-minute and one-hour visits, from once a week to several times a day. Most people start with more than they think they'll need and scale back, or start small and add as things change. Both are fine, and there's no notice penalty for adjusting.",
-          "If you're finding the nights harder than the days, <a href='/night-care'>overnight support</a> is a separate option, a sleeping night for occasional help, or a waking night for active care. And if visits stop being enough, <a href='/live-in-care'>live-in care</a> is the usual next step rather than a move into a home.",
+          "We offer 30-minute, 45-minute and one-hour visits, from once a week to several times a day. Some people start with more than they think they'll need and cut back. Others start small and add visits as things change. Both are fine.",
         ],
         list: [
           "30, 45 or 60-minute visits",
           "From weekly to several times a day",
           "Morning, lunchtime, teatime and bedtime calls",
-          "Sleeping or waking nights where they're needed",
           "Change the pattern as needs change, without penalty",
         ],
       },
@@ -177,7 +174,7 @@ export const services: Service[] = [
           "Families often ask which service they need. Usually the answer is that they need visiting care, and the question is really what the visits should do, which can change from month to month without the arrangement changing at all.",
           "<strong><a href='/personal-care'>Personal care</a></strong> is the hands-on side: washing, dressing, the bathroom, medication, meals. <strong><a href='/companionship'>Companionship</a></strong> is a visit whose job is the company itself, a cup of tea, a game of cards, a lift to the shops. Plenty of people have both, on different days.",
           "<strong><a href='/dementia'>Dementia care</a></strong> is visiting care delivered by people trained for it, with the patience and the familiarity that memory loss needs. <strong><a href='/respite-care'>Respite</a></strong> is the same visits arranged so a family carer can rest, travel or recover. Support for <strong><a href='/conditions'>other conditions</a></strong> works the same way.",
-          "You do not need to pick the right label before you ring. Describe the day you are dealing with and we will work out the shape with you.",
+          "You don't need to know the right name for it before you ring. Tell us what the day looks like at the moment and we'll work out what would help.",
         ],
       },
       {
@@ -185,8 +182,8 @@ export const services: Service[] = [
         h2: "Nights, and living in",
         body: [
           "Visiting care covers a great deal, but not everything. If the nights are the hard part (someone up and wandering, or a husband or wife lying awake listening), <a href='/night-care'>night care</a> puts someone in the house from evening to morning, either sleeping over or awake throughout.",
-          "And if visits are creeping up to the point where someone is needed most of the day, <a href='/live-in-care'>live-in care</a> is usually the next step rather than a move into a care home. It is often better value too: we will show you the arithmetic rather than keep adding visits.",
-          "Most families move along this line gradually, and plenty move back down it again once things settle. Nothing here is a one-way door.",
+          "And if visits are creeping up to the point where someone is needed most of the day, <a href='/live-in-care'>live-in care</a> is usually the next step, and for many families it means a care home isn't needed. Past a certain number of hours it often costs less than lots of visits, and we'll show you the sums.",
+          "Plenty of families add nights or live-in care for a while, after a hospital stay for example, and go back to visits once things settle.",
         ],
       },
       {
@@ -194,7 +191,7 @@ export const services: Service[] = [
         h2: "What visiting care costs",
         body: [
           "A one-hour weekday visit is £36, 45 minutes is £31.75 and 30 minutes is £27.50, with published rates for weekends and bank holidays too. There is no travel charge and no call-out fee anywhere we cover, and home care is VAT-exempt.",
-          "We publish the whole rate card rather than asking you to ring for a number, along with the four routes that might help pay for it, council funding, Attendance Allowance, self-funding and NHS Continuing Healthcare. It's all on our <a href='/cost-of-home-care'>costs and funding page</a>.",
+          "The full rate card is on our <a href='/cost-of-home-care'>costs and funding page</a>, along with the four ways care can be paid for: council funding, Attendance Allowance, self-funding and NHS Continuing Healthcare.",
         ],
       },
     ],
@@ -204,7 +201,7 @@ export const services: Service[] = [
       { q: "How quickly can visits start?",
         a: ["We can usually carry out the free home assessment the same day you call, and have care in place within 48 hours. If it's more urgent than that, tell us when you ring and we'll be straight with you about what we can do."] },
       { q: "Will it be the same Care Professional every time?",
-        a: ["That's the point of keeping the team small. You'll have a regular group who know your routine rather than whoever the rota produces, and you'll meet them before they start. Holidays and illness happen, but we'll tell you in advance rather than sending a stranger unannounced."] },
+        a: ["Mostly, yes. We keep the team small so you have a regular group who know your routine, and you'll meet them before they start. Holidays and illness happen, and if someone new is coming we'll tell you beforehand."] },
       { q: "Do you charge more for travel, or for weekends?",
         a: ["Never for travel, the rate is the same whether you're in the middle of Trowbridge or out in a village, and there's no call-out fee. Weekends and bank holidays do carry a higher rate, and every figure is published on the costs page so there are no surprises on the invoice."] },
       { q: "Can we change the visits later?",
@@ -278,7 +275,7 @@ export const services: Service[] = [
         h2: "The Otter Happy Hour",
         body: [
           "Every so often we put on an extra hour that nobody is billed for, the Otter Happy Hour. It exists to do the thing that never quite fits into a scheduled visit: a trip out to Longleat or a local farm, an afternoon with an old hobby, or simply going somewhere that matters to someone.",
-          "One lady asked to be taken up by the White Horse, to the spot where her husband's ashes had been scattered. Another had once helped at a local stable, so we took her back to see the horses. We pay for that time because care isn't only about safety and support. There are more of them on our <a href='/real-moments'>real moments page</a>.",
+          "One lady asked to be taken up by the White Horse, to the spot where her husband's ashes had been scattered. Another had once helped at a local stable, so we took her back to see the horses. We pay for that time ourselves. There are more of them on our <a href='/real-moments'>real moments page</a>.",
         ],
       },
       {
