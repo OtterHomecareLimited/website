@@ -2623,7 +2623,7 @@ html.a11y-contrast{--paper-warm:#FFFFFF}
 
 /* ============================================================
    Small refinements (22 Dec 2026). Same colours, fonts and layout;
-   more of Otter's own things (photos, logo figures, the kilt) and
+   more of Otter's own things (photos, logo figures) and
    fewer repeated labels, icons and badges.
    ============================================================ */
 
@@ -2696,13 +2696,6 @@ html.a11y-contrast{--paper-warm:#FFFFFF}
 }
 @media(min-width:561px){.svc-facts div:last-child:nth-child(odd){grid-column:1/-1}}
 
-/* The kilt's own check as the footer edge, in place of the gold line */
-footer{border-top:0;position:relative}
-footer::before{content:"";display:block;height:18px;background-color:#00849c;background-image:
-  linear-gradient(90deg,transparent 44%,#bdb036 44% 50%,transparent 50%),
-  linear-gradient(90deg,rgba(15,79,96,.75) 0 22%,transparent 22% 100%),
-  linear-gradient(transparent 44%,#bdb036 44% 56%,transparent 56%);background-size:42px 100%}
-html.a11y-contrast footer::before{display:none}
 
 /* Accessibility control: on wide screens it moves into the header too, as on
    phones and tablets, so it no longer sits over the CQC badge in the hero. */
