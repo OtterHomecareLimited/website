@@ -2727,3 +2727,7 @@ html.a11y-contrast{--paper-warm:#FFFFFF}
   #a11yPanel.open{transform:none}
   #a11yPanel::after{display:none}
 }
+
+/* 22 Dec 2026: family guides folded into the Care App section as one line (the six-card guides section came off the homepage). */
+.app-guides{margin-top:22px;padding-top:18px;border-top:1px solid var(--line);font-size:16px;color:var(--muted);line-height:1.55;max-width:46ch}
+.app-guides a{color:var(--teal);font-weight:800}
