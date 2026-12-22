@@ -27,6 +27,12 @@ const faqs = [
     ],
   },
   {
+    q: "Is the rating Outstanding overall, or only for some areas?",
+    a: [
+      "Overall. The CQC gives every service one overall rating as well as a rating for each of its five key questions. Otter's overall rating is Outstanding. Two of the key questions, Effective and Caring, were also rated Outstanding, and the other three were rated Good.",
+    ],
+  },
+  {
     q: "What is the CQC?",
     a: [
       "The Care Quality Commission is the independent regulator of health and adult social care in England. Every home care provider must be registered with the CQC, and its inspectors check that care is safe, effective, caring, responsive to people's needs and well-led.",
@@ -94,8 +100,8 @@ const pageSchema = {
 };
 ---
 <SiteLayout
-  title="Our CQC Rating: Outstanding | Otter Homecare"
-  description="Otter Homecare is rated Outstanding by the Care Quality Commission. See our ratings for Safe, Effective, Caring, Responsive and Well-led, and what they mean."
+  title="Our CQC Rating: Outstanding Overall | Otter Homecare"
+  description="Otter Homecare is rated Outstanding overall by the Care Quality Commission. See our five key question ratings and what they mean."
   breadcrumbLabel="Our CQC Rating"
 >
   <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
@@ -104,7 +110,7 @@ const pageSchema = {
   <header class="phero">
     <div class="wrap">
       <div class="crumb"><a href="/">Home</a> · About · Our CQC Rating</div>
-      <h1>Rated Outstanding by the Care Quality Commission</h1>
+      <h1>Rated Outstanding overall by the Care Quality Commission</h1>
       <p>Otter Homecare is rated <b>Outstanding</b> overall by the CQC, the independent regulator of care in England. Here's what that means, and how you can check it for yourself.</p>
     </div>
   </header>
