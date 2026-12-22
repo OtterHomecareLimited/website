@@ -2620,3 +2620,106 @@ html.a11y-contrast{--paper-warm:#FFFFFF}
 
 /* Our Story: the founder's account is body text, not an italic blockquote */
 .founder .founder-story{font-size:19px;line-height:1.65;color:var(--ink);margin:18px 0 22px;max-width:60ch}
+
+/* ============================================================
+   Small refinements (22 Dec 2026). Same colours, fonts and layout;
+   more of Otter's own things (faces, logo figures, the kilt) and
+   fewer repeated labels, icons and badges.
+   ============================================================ */
+
+/* Hero: real faces in place of initials, both ratings in one card */
+.hero-faces{flex-basis:100%;display:flex;align-items:center;gap:14px;margin-top:18px;color:var(--ink)}
+.hf-row{display:flex;flex:none}
+.hf-row>span{width:58px;height:58px;border-radius:50%;overflow:hidden;border:2px solid var(--teal);background:var(--paper);display:block}
+.hf-row>span+span{margin-left:-12px}
+.hf-row img{width:100%;height:100%;object-fit:cover;object-position:50% 24%;transform:scale(1.55);transform-origin:50% 42%}
+.hero-faces b{display:block;font-size:16px;line-height:1.3}
+.hero-faces small{display:block;font-size:15px;color:var(--muted);line-height:1.4}
+.hero-faces:hover small{color:var(--teal-d);text-decoration:underline;text-underline-offset:3px}
+.hero-ratings{flex-basis:100%;display:grid;grid-template-columns:1.25fr 1fr;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);margin-top:8px}
+.hero-ratings a{display:flex;align-items:center;gap:14px;padding:12px 16px;color:var(--ink)}
+.hero-ratings a+a{border-left:1px solid var(--line)}
+.hero-ratings img{width:80px;height:auto;flex:none}
+.hero-ratings b{display:block;font-size:16px;line-height:1.3}
+.hero-ratings small{display:block;font-size:14px;line-height:1.4;color:var(--muted)}
+.hero-ratings a:hover small{color:var(--teal-d);text-decoration:underline;text-underline-offset:3px}
+.hr-score{font-family:"Spectral",Georgia,serif;font-weight:600;font-size:36px;line-height:1;color:var(--teal);flex:none}
+@media(max-width:560px){.hero-ratings{grid-template-columns:1fr}.hero-ratings a+a{border-left:0;border-top:1px solid var(--line)}.hr-score{width:80px;text-align:center}}
+
+/* One Outstanding moment, in place of the icon strip and the white panel */
+.cqc-hero{background:var(--teal-d);color:#fff}
+.cqc-hero .wrap{display:grid;grid-template-columns:1.12fr 1fr;grid-template-areas:"photo copy" "photo ratings";column-gap:60px;row-gap:22px;padding-top:76px;padding-bottom:76px}
+.ch-photo{grid-area:photo;align-self:stretch;min-height:100%;border-radius:var(--r-lg);overflow:hidden}
+.ch-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.ch-copy{grid-area:copy}
+.ch-mark{width:74px;color:#fff;margin-bottom:14px}
+.cqc-hero h2{font-size:clamp(42px,5vw,66px);line-height:1;color:#fff}
+.ch-copy p{margin-top:16px;color:#dbeeeb;font-size:18px;max-width:50ch}
+.ch-copy blockquote{margin-top:18px;font-family:"Spectral",Georgia,serif;font-style:italic;font-size:24px;line-height:1.35;color:#fff}
+.ch-copy cite{display:block;font-family:"Hanken Grotesk",system-ui,sans-serif;font-style:normal;font-size:15px;color:#cfe2df;margin-top:4px}
+.ch-ratings{grid-area:ratings}
+.ch-ratings dl{border-top:1px solid rgba(255,255,255,.25)}
+.ch-ratings dl div{display:flex;justify-content:space-between;gap:16px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.25);font-size:17px}
+.ch-ratings dd{font-weight:700}
+.ch-ratings .out dd{color:var(--sun-on-dark)}
+.ch-ratings p{margin-top:14px;font-size:15.5px;color:#dbeeeb}
+.ch-ratings a{color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:900px){
+  .cqc-hero .wrap{grid-template-columns:minmax(0,1fr);grid-template-areas:"photo" "copy" "ratings";padding-top:0;padding-bottom:52px}
+  .ch-photo{margin:0 -28px;border-radius:0;aspect-ratio:3/2;min-height:0}
+  .ch-photo img{object-position:50% 45%}
+}
+
+/* Why families choose Otter: three plain points */
+.why-otter{padding:clamp(48px,4vw + 28px,80px) 0}
+.why-otter h2{font-size:clamp(28px,3vw,38px)}
+.why-otter ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:0 44px;margin-top:26px}
+.why-otter li{border-top:3px solid var(--sun);padding-top:16px}
+.why-otter h3{font-size:23px;margin-bottom:6px}
+.why-otter p{color:var(--muted);font-size:17px}
+@media(max-width:760px){.why-otter ul{grid-template-columns:1fr;gap:22px}}
+
+/* Ways we help: one card in three parts, with the logo figures */
+.supportscale .scale-row{gap:0;background:var(--paper);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden}
+.supportscale .scale{border:0;border-radius:0;padding:30px 30px 26px}
+.supportscale .scale+.scale{border-left:1px solid var(--line)}
+.supportscale .scale:hover{transform:none;box-shadow:none;background:var(--paper-warm)}
+.scale .sc-tt{width:64px;height:62px;margin-bottom:8px}
+@media(max-width:860px){
+  .supportscale .scale{grid-template-columns:56px 1fr;column-gap:18px;padding:22px 20px 20px}
+  .supportscale .scale+.scale{border-left:0;border-top:1px solid var(--line)}
+  .scale .sc-tt{grid-column:1;grid-row:1/4;width:56px;height:auto;margin:2px 0 0}
+}
+
+/* Service tiles: real photos, framed on the faces */
+.services .svc .img img{object-position:50% 28%}
+
+/* Service pages: headings on the left edge, text beside them; no empty sixth cell */
+.svc-sec h2{font-size:clamp(26px,3vw,34px);margin-bottom:14px}
+.svc-sec .lede{max-width:none;margin-bottom:14px}
+@media(min-width:900px){
+  .svc-sec .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);column-gap:56px}
+  .svc-sec{padding:44px 0}
+  .svc-sec .wrap{position:relative}
+}
+@media(min-width:561px){.svc-facts div:last-child:nth-child(odd){grid-column:1/-1}}
+
+/* The kilt's own check as the footer edge, in place of the gold line */
+footer{border-top:0;position:relative}
+footer::before{content:"";display:block;height:18px;background-color:#00849c;background-image:
+  linear-gradient(90deg,transparent 44%,#bdb036 44% 50%,transparent 50%),
+  linear-gradient(90deg,rgba(15,79,96,.75) 0 22%,transparent 22% 100%),
+  linear-gradient(transparent 44%,#bdb036 44% 56%,transparent 56%);background-size:42px 100%}
+html.a11y-contrast footer::before{display:none}
+@media(max-width:560px){.hf-row>span{width:50px;height:50px}.hero-faces{gap:12px}}
+
+/* Accessibility control: on wide screens it moves into the header too, as on
+   phones and tablets, so it no longer sits over the CQC badge in the hero. */
+@media(min-width:1340px){
+  nav .inner{max-width:1312px}
+  .nav-a11y{display:inline-flex}
+  #a11yToggle{display:none}
+  #a11yPanel{top:96px;bottom:auto;left:auto;right:max(28px,calc((100vw - 1312px)/2 + 28px));max-height:calc(100dvh - 116px);transform-origin:top right;transform:translateY(-10px) scale(.98)}
+  #a11yPanel.open{transform:none}
+  #a11yPanel::after{display:none}
+}
