@@ -2640,9 +2640,10 @@ html.a11y-contrast{--paper-warm:#FFFFFF}
 
 /* One Outstanding moment, in place of the icon strip and the white panel */
 .cqc-hero{background:var(--teal-d);color:#fff}
-.cqc-hero .wrap{display:grid;grid-template-columns:1.12fr 1fr;grid-template-areas:"photo copy" "photo ratings";column-gap:60px;row-gap:22px;padding-top:76px;padding-bottom:76px}
-.ch-photo{grid-area:photo;align-self:stretch;min-height:100%;border-radius:var(--r-lg);overflow:hidden}
-.ch-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.cqc-hero .wrap{display:grid;grid-template-columns:1.4fr 1fr;grid-template-areas:"photo copy" "ratings ratings";align-items:center;column-gap:56px;row-gap:40px;padding-top:76px;padding-bottom:60px}
+/* 7:5 keeps everyone in the team photo, edge to edge. A taller frame cuts people off. */
+.ch-photo{grid-area:photo;aspect-ratio:7/5;border-radius:var(--r-lg);overflow:hidden}
+.ch-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:60% 50%}
 .ch-copy{grid-area:copy}
 .ch-mark{width:74px;color:#fff;margin-bottom:14px}
 .cqc-hero h2{font-size:clamp(42px,5vw,66px);line-height:1;color:#fff}
@@ -2655,11 +2656,16 @@ html.a11y-contrast{--paper-warm:#FFFFFF}
 .ch-ratings dd{font-weight:700}
 .ch-ratings .out dd{color:var(--sun-on-dark)}
 .ch-ratings p{margin-top:14px;font-size:15.5px;color:#dbeeeb}
+@media(min-width:901px){
+  .ch-ratings dl{display:grid;grid-template-columns:repeat(5,1fr);border-bottom:1px solid rgba(255,255,255,.25)}
+  .ch-ratings dl div{display:block;padding:14px 0 14px 20px;border-bottom:0}
+  .ch-ratings dl div:first-child{padding-left:0}
+  .ch-ratings dl div+div{border-left:1px solid rgba(255,255,255,.25)}
+}
 .ch-ratings a{color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:900px){
-  .cqc-hero .wrap{grid-template-columns:minmax(0,1fr);grid-template-areas:"photo" "copy" "ratings";padding-top:0;padding-bottom:52px}
-  .ch-photo{margin:0 -28px;border-radius:0;aspect-ratio:3/2;min-height:0}
-  .ch-photo img{object-position:50% 45%}
+  .cqc-hero .wrap{grid-template-columns:minmax(0,1fr);grid-template-areas:"photo" "copy" "ratings";padding-top:0;padding-bottom:52px;row-gap:22px}
+  .ch-photo{margin:0 -28px;border-radius:0;aspect-ratio:3/2}
 }
 
 /* Why families choose Otter: three plain points */
