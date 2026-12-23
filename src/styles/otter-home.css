@@ -2737,3 +2737,11 @@ html.a11y-contrast{--paper-warm:#FFFFFF}
 .founder-words p{font-family:"Spectral",serif;font-size:clamp(18px,1.6vw,20px);line-height:1.55;color:var(--head)}
 .founder-words p + p{margin-top:12px}
 .moments-by{margin-top:10px;font-size:15px;color:var(--muted)}
+
+/* 22 Dec 2026: Outstanding top bar on one line on phones */
+.cqc-bar-short{display:none}
+@media (max-width:700px){
+  .cqc-bar{font-size:14px;padding:8px 12px}
+  .cqc-bar-long,.cqc-bar-more{display:none}
+  .cqc-bar-short{display:inline}
+}
