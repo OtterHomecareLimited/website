@@ -4,6 +4,10 @@
 // Content reconciled from the captured Wix copy + Otterly Outstanding deep-dive,
 // confirmed by Jamie 2026-06-07. Photos self-hosted in /public/img.
 
+import { otter, careHomes } from "./careCosts";
+
+const gbp = (n: number) => `£${n.toLocaleString("en-GB")}`;
+
 export interface Town {
   slug: string;
   name: string;            // display name
@@ -26,6 +30,9 @@ export interface Town {
   localCare?: { headline: string; body: string };
   community?: { headline: string; body: string };
   funding?: { headline: string; body: string };
+  // Live-in section (Dec 2026). Trowbridge only for now. Deliberately a section on
+  // the town page, never a separate live-in page per town (doorway-page risk).
+  liveIn?: { headline: string; body: string };
   faqs?: { q: string; a: string }[];
 }
 
@@ -55,9 +62,15 @@ export const towns: Town[] = [
       headline: "Paying for care in Trowbridge",
       body: "Trowbridge is in Wiltshire, so if you are asking for help with the cost it is <b>Wiltshire Council</b> you will be dealing with. We look after clients funded by the council, we accept Direct Payments, and we are happy to invoice the council directly.<br><br>We also publish our rates rather than asking you to ring for a number. Visiting care is from £36 an hour and live-in care from £1,550 a week, with no travel or call-out charge. The rate is the same in the middle of town as it is out at Steeple Ashton or Keevil.",
     },
+    liveIn: {
+      headline: "Live-in care in Trowbridge",
+      body: `If your relative needs someone there day and night, one of our Care Professionals can live in with them at home, in Trowbridge or in the villages from Hilperton to Steeple Ashton. They sleep in the house overnight, take a daily break that we cover, and get to know the routine, the neighbours and the way things are done.<br><br>For most families it is the alternative to a move into a care home. Care homes in Trowbridge publish <b>${gbp(careHomes.dementiaResidential.low)} to ${gbp(careHomes.dementiaResidential.high)} a week</b> for residential dementia care, per person. Live-in care with us is <b>${gbp(otter.liveIn.A + otter.liveInFood)} to ${gbp(otter.liveIn.C + otter.liveInFood)} a week</b>, including the food allowance, and a couple is one package rather than two places.<br><br>Live-in care is planned from our office on Fore Street, a few minutes away, so the people who set it up, arrange cover and check how it is going are close by. If your relative is on a ward at the RUH now, we can assess them there so live-in care is ready for the day they come home. It can usually start within 48 hours of the assessment, for as little as a week or for as long as it is needed.`,
+    },
     faqs: [
       { q: "How quickly can care start in Trowbridge?",
         a: "We can usually carry out the free assessment the same day you call, and have care in place within 48 hours. If it is more urgent than that, say so when you ring and we will tell you honestly what we can do." },
+      { q: "Do you provide live-in care in Trowbridge?",
+        a: `Yes. A Care Professional lives in the home and is there day and night, from ${gbp(otter.liveIn.A)} a week plus a ${gbp(otter.liveInFood)} food allowance. It is planned and supported from our office on Fore Street, and the rate is the same in town and in the villages. There is more on our live-in care page.` },
       { q: "Do you cover the villages around Trowbridge?",
         a: "Yes, Hilperton, Staverton, Southwick, North Bradley, Wingfield, West Ashton, Keevil, Semington, Steeple Ashton, Great Hinton, Littleton and Hoggington, and the lanes between them. There is no extra charge for any of them, and no travel or call-out fee." },
       { q: "Can you help someone coming out of the RUH in Bath?",

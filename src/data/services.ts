@@ -1,6 +1,11 @@
 // Service data — REAL content captured from the live Wix site (2026-06-06).
 // One template (ServiceArticle.astro) renders all of these.
 
+import { towns } from "./towns";
+import { otter, careHomes } from "./careCosts";
+
+const gbp = (n: number) => `£${n.toLocaleString("en-GB")}`;
+
 export interface Service {
   slug: string;
   name: string;
@@ -17,6 +22,7 @@ export interface Service {
   price?: string;
   note?: string;
   testimonial?: { quote: string; who: string };
+  whoComes?: string;                                 // key-facts "Who comes" line, when the default doesn't fit
   // Optional rich SEO content (currently only live-in-care). When absent the page
   // renders exactly as before, so the other service pages are unaffected.
   serviceType?: string;                              // schema.org Service.serviceType
@@ -391,16 +397,17 @@ export const services: Service[] = [
   {
     slug: "live-in-care",
     name: "Live-in Care",
-    title: "Live-in Care in Wiltshire & Somerset | Otter Homecare",
+    title: "Live-in Care in Wiltshire | CQC Outstanding | Otter Homecare",
     description:
-      "CQC Outstanding live-in care across West Wiltshire and Frome. Round-the-clock, one-to-one support from a dedicated Care Professional, from £1,550 a week.",
+      "Live-in care in Trowbridge, Melksham, Bradford-on-Avon, Frome and nearby, from a team rated Outstanding by the CQC. From £1,550 a week. Call 01225 690022.",
     h1: "Live-in Care",
     subtitle: "Round-the-clock support, comfort and peace of mind in the place you call home",
     heroImg: "live-in-who.jpg",
     intro: [
-      "Live-in care means a dedicated Care Professional lives in your home and is on hand through the day and night, so you or your loved one can stay in familiar surroundings with professional help always close by.",
+      "Otter Homecare provides live-in care across West Wiltshire and the Frome side of Somerset, from our office in Trowbridge. We were rated Outstanding overall by the Care Quality Commission in December 2026, and live-in care with us starts from £1,550 a week.",
+      "Live-in care means a dedicated Care Professional lives in your home and is on hand through the day and night, so you or your loved one can stay in familiar surroundings with help always close by.",
       "They sleep in your home overnight and take a daily break that we arrange cover for. If someone needs hands-on help several times a night, we add waking-night support. We'll be clear about that, and about the cost, at the assessment.",
-      "Whether you're recovering from illness, managing a long-term condition, or simply want to feel safe and supported at home, we're here to help.",
+      "Live-in care can usually start within 48 hours of the free assessment, and it can be for as little as a week, for respite or after a hospital stay, or for as long as it's needed.",
     ],
     includedTitle: "What we help with",
     included: [
@@ -418,6 +425,7 @@ export const services: Service[] = [
       "Recovering from a hospital stay, stroke or fall",
       "Living with dementia or a long-term condition",
       "Recently bereaved or seeking companionship",
+      "Couples who want to stay together at home",
       "An alternative to residential care",
     ],
     price: "Live-in care starts from £1,550 a week, plus a £50 weekly food allowance for your Care Professional. The weekly fee covers one Care Professional living in, on hand through the day and sleeping in overnight; regular waking-night help is priced separately. You'll get a personalised quote after a free assessment, and we can help you explore local authority funding or NHS continuing healthcare where applicable.",
@@ -426,36 +434,30 @@ export const services: Service[] = [
         "We have gone from thinking our mum would be going into a care home imminently, to having mum safe, supported and most of all happy in her own home now.",
       who: "Anna B · Family of a client, via Google",
     },
+    whoComes: "One or two regular Care Professionals, DBS-checked, with cover for breaks and holidays",
     serviceType: "Live-in care",
     areaServed: [
-      "Trowbridge", "Bradford-on-Avon", "Melksham", "Westbury", "Frome", "Warminster", "Corsham",
+      ...towns.map((t) => t.name),
       "West Wiltshire", "Somerset",
     ],
     priceFrom: { amount: 1550, unit: "WEEK" },
     sections: [
-      {
-        eyebrow: "The comparison families make",
-        h2: "Live-in care, or a care home?",
-        body: [
-          "Almost everyone weighing up live-in care is really weighing it against a care home, and almost everyone assumes the care home is cheaper. On the rates local homes publish, it usually is not. They are much closer than people expect, and for a couple they are not close at all.",
-          "We have set the two out side by side, with the local figures, the effect on the house and Attendance Allowance, and the situations where a care home is the better answer: <a href='/home-care-vs-care-home'>home care vs a care home</a>.",
-        ],
-      },
-      
       {
         eyebrow: "Around-the-clock care",
         h2: "How live-in care works",
         body: [
           "With live-in care, a dedicated Care Professional moves into the home and is there day and night, so there's always a familiar, capable person on hand. You provide a spare room, a £50 weekly food allowance covers their meals, and we take care of everything else.",
           "Most people have one or two regular Care Professionals who learn their routines, their likes and dislikes, and the way they want things done. We arrange cover for daily breaks, holidays and sickness from the same small team, so the support never stops and the faces stay familiar.",
+          "Our office team in Trowbridge plans the care with you, keeps the care plan up to date and is there on the phone in office hours. You can see how each day has gone in our Care App.",
         ],
       },
       {
-        eyebrow: "A reassuring alternative",
+        eyebrow: "The comparison families make",
         h2: "Live-in care or a care home?",
         body: [
-          "For many families, live-in care is the alternative to moving into a residential or nursing home. Instead of fitting around a care home's routines and shared staff, your loved one stays in their own home with one-to-one support shaped entirely around them.",
-          "It means keeping the garden, the pets, the neighbours and the familiar bedroom, and, for couples, staying together under the same roof rather than being separated. The comfort of home often does as much good as the care itself.",
+          "For many families, live-in care is the alternative to moving into a residential or nursing home. Instead of fitting around a care home's routines and shared staff, your loved one stays in their own home with one-to-one support shaped around them.",
+          `Most people assume the care home is cheaper. On the rates local homes publish, it usually isn't. Care homes near us publish ${gbp(careHomes.dementiaResidential.low)} to ${gbp(careHomes.dementiaResidential.high)} a week for residential dementia care, per person. Live-in care with us is ${gbp(otter.liveIn.A + otter.liveInFood)} to ${gbp(otter.liveIn.C + otter.liveInFood)} a week, food allowance included. For a couple, it's one live-in package rather than two places.`,
+          "We've set the two out side by side, with the local figures, the effect on the house and Attendance Allowance, and the situations where a care home is the better answer: <a href='/home-care-vs-care-home'>home care vs a care home</a>.",
         ],
         list: [
           "Stay in the home and community they know",
@@ -469,16 +471,21 @@ export const services: Service[] = [
         eyebrow: "Cost & funding",
         h2: "What live-in care costs",
         body: [
-          "Live-in care with Otter Homecare starts from £1,550 a week, plus a £50 weekly food allowance, with a personalised quote after a free home assessment. For couples, one live-in Care Professional can often support both of you, which can make it better value than two places in a care home.",
+          `We publish our live-in rates. The weekly fee depends on how much hands-on help is needed, and we agree the band with you at the free home assessment: ${gbp(otter.liveIn.A)} a week for lighter support and prompting, ${gbp(otter.liveIn.B)} for regular hands-on help, and ${gbp(otter.liveIn.C)} for frequent or more complex help. A ${gbp(otter.liveInFood)} weekly food allowance for your Care Professional sits on top. There are no travel or call-out charges.`,
+          "For couples, one live-in Care Professional can often support both of you. We price that as one package at the higher band, not two, which can make it much better value than two places in a care home.",
           "We'll talk you through any funding you may be entitled to, from local authority support and NHS Continuing Healthcare to Attendance Allowance, so you have the full picture before you decide. There's more on our <a href='/cost-of-home-care'>cost of home care</a> page.",
         ],
       },
       {
-        eyebrow: "Local, familiar faces",
+        eyebrow: "Where we provide live-in care",
         h2: "Live-in care across Wiltshire & Somerset",
         body: [
-          "We provide live-in care at home across West Wiltshire and into Somerset, with a local team who live a few minutes from the people they care for. If you're looking for live-in care in <a href='/trowbridge'>Trowbridge</a>, <a href='/bradford-on-avon'>Bradford-on-Avon</a>, <a href='/melksham'>Melksham</a>, <a href='/westbury'>Westbury</a>, <a href='/warminster'>Warminster</a>, <a href='/corsham'>Corsham</a> or <a href='/frome'>Frome</a>, and the villages around them, we'd love to help.",
+          "We provide live-in care in these towns and the villages around them. Wherever you are in our area, the rate is the same and the care is planned and supported by the same office team on Fore Street in Trowbridge.",
         ],
+        list: towns.map((t) => {
+          const href = t.slug === "trowbridge" ? "/trowbridge#live-in" : `/${t.slug}`;
+          return `<a href='${href}'>Live-in care in ${t.name}</a>, including ${t.chips.slice(0, 3).join(", ")} and nearby villages`;
+        }),
       },
     ],
     faqs: [
@@ -500,19 +507,35 @@ export const services: Service[] = [
       },
       {
         q: "How much does live-in care cost?",
-        a: ["Live-in care starts from £1,550 a week, with a personalised quote after a free home assessment. The exact cost depends on the level of support needed."],
+        a: [`Live-in care starts from ${gbp(otter.liveIn.A)} a week and goes up to ${gbp(otter.liveIn.C)} a week for frequent or more complex help, plus a ${gbp(otter.liveInFood)} weekly food allowance. You'll get a personalised quote after a free home assessment.`],
       },
       {
         q: "Is live-in care cheaper than a care home?",
-        a: ["It can be, especially for couples, where one live-in Care Professional can support both people for a single fee. We'll help you compare the real costs against residential care."],
+        a: [`Often, yes. Local care homes publish ${gbp(careHomes.dementiaResidential.low)} to ${gbp(careHomes.dementiaResidential.high)} a week for residential dementia care, and live-in care with us is ${gbp(otter.liveIn.A + otter.liveInFood)} to ${gbp(otter.liveIn.C + otter.liveInFood)} a week including the food allowance. For couples the difference is bigger, because one live-in Care Professional can support both people for a single fee.`],
+      },
+      {
+        q: "How quickly can live-in care start?",
+        a: ["Usually within 48 hours of the free home assessment, and we can often do the assessment the same day you call. If someone is coming out of hospital, we can assess them on the ward so live-in care is ready for the day they get home."],
+      },
+      {
+        q: "Can live-in care be short-term?",
+        a: ["Yes. The shortest live-in stay we offer is one week. Families use it for respite while a family carer has a break, after a hospital stay, or to try live-in care before deciding on something longer."],
+      },
+      {
+        q: "Can one live-in Care Professional look after a couple?",
+        a: ["Often, yes. We price it as one live-in package at the higher band, not two. If both of you need a lot of hands-on help, especially at night, we'll be honest at the assessment about whether one person is enough."],
       },
       {
         q: "Can live-in care support someone with dementia?",
         a: ["Yes. Continuity and familiar surroundings are especially valuable in dementia care, and our Care Professionals have advanced dementia training so day-to-day life stays as calm and settled as possible."],
       },
       {
+        q: "Is your live-in care rated by the CQC?",
+        a: ["Yes. The Care Quality Commission rated Otter Homecare Outstanding overall in December 2026, with Effective and Caring rated Outstanding. The rating covers our whole service, including live-in care, and you can read the report on the CQC website."],
+      },
+      {
         q: "Which areas do you cover for live-in care?",
-        a: ["We provide live-in care across West Wiltshire and Somerset, including Trowbridge, Bradford-on-Avon, Melksham, Westbury, Warminster, Corsham and Frome, and the surrounding villages."],
+        a: [`We provide live-in care across West Wiltshire and the Frome side of Somerset: ${towns.map((t) => t.name).join(", ").replace(/, ([^,]*)$/, " and $1")}, and the villages around them. Our office is in Trowbridge.`],
       },
     ],
   },
