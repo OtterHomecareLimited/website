@@ -527,7 +527,7 @@ export const services: Service[] = [
       },
       {
         q: "Can live-in care support someone with dementia?",
-        a: ["Yes. Continuity and familiar surroundings are especially valuable in dementia care, and our Care Professionals have advanced dementia training so day-to-day life stays as calm and settled as possible."],
+        a: ["Yes. Continuity and familiar surroundings are especially valuable in dementia care, and at the assessment we will talk you through the dementia experience of the Care Professionals we suggest. The aim is to keep day-to-day life as calm and settled as possible."],
       },
       {
         q: "Is your live-in care rated by the CQC?",
