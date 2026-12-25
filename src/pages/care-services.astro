@@ -1,6 +1,7 @@
 ---
+import PageEnd from "../components/PageEnd.astro";
 import Photo from "../components/Photo.astro";
-import RatedBadge from "../components/RatedBadge.astro";
+import TTMark from "../components/TTMark.astro";
 import SiteLayout from "../layouts/SiteLayout.astro";
 import stats from "../data/reviewStats.json";
 const img = (f: string) => `/img/${f}`;
@@ -26,25 +27,24 @@ const img = (f: string) => `/img/${f}`;
   <section class="section supportscale">
     <div class="wrap">
       <div class="head-c reveal">
-        <span class="eyebrow">Types of support</span>
         <h2>From a cup of tea to someone living in</h2>
         <p class="lede">Most families start with a few visits a week and add more when they need to. It's easy to change later.</p>
       </div>
       <div class="scale-row">
         <a class="scale reveal" href="/visiting-care">
-          <span class="sc-ic"><img src="/assets/icons/door.svg" alt="" loading="lazy" /></span>
+          <TTMark pose={95} class="sc-tt" />
           <b>We visit you</b>
           <p>From a friendly call-in once a day to several visits. Half an hour, or a good long stretch.</p>
           <span class="more">Visiting care →</span>
         </a>
         <a class="scale reveal" href="/night-care">
-          <span class="sc-ic"><img src="/assets/icons/window.svg" alt="" loading="lazy" /></span>
+          <TTMark pose={98} class="sc-tt" />
           <b>We stay the night</b>
           <p>Someone sleeping over who can be woken once or twice, or awake the whole night if that is what is needed.</p>
           <span class="more">Night care →</span>
         </a>
         <a class="scale reveal" href="/live-in-care">
-          <span class="sc-ic"><img src="/assets/icons/home.svg" alt="" loading="lazy" /></span>
+          <TTMark pose={99} class="sc-tt" />
           <b>We live in</b>
           <p>A Care Professional living alongside them, day and night, the alternative to a move into a care home.</p>
           <span class="more">Live-in care →</span>
@@ -56,13 +56,11 @@ const img = (f: string) => `/img/${f}`;
   <section class="section bg-paper" id="services">
     <div class="wrap">
       <div class="head-c reveal" style="margin-bottom:34px">
-        <span class="eyebrow">What we help with</span>
         <h2>From everyday help to specialist support</h2>
       </div>
       <div class="srow reveal">
-        <div class="srow-media"><Photo src="/img/personal-care-real.jpg" alt="An Otter Care Professional helping a client at home" priority sizes="(max-width: 900px) 100vw, 520px" /></div>
+        <div class="srow-media"><Photo src="/img/haircut.jpg" alt="An Otter Care Professional with a client after his haircut at home" priority sizes="(max-width: 900px) 100vw, 520px" /></div>
         <div>
-          <span class="eyebrow">Personal Care</span>
           <h2>The everyday things, done with dignity</h2>
           <p class="lede">Washing, dressing, the bathroom, medication and meals, the hands-on help that keeps someone comfortable in their own home.</p>
           <ul>
@@ -76,9 +74,8 @@ const img = (f: string) => `/img/${f}`;
       </div>
 
       <div class="srow flip reveal">
-        <div class="srow-media"><Photo src="/img/dem-stay-yourself.jpg" alt="An Otter Care Professional with a client living with dementia" sizes="(max-width: 900px) 100vw, 520px" /></div>
+        <div class="srow-media"><Photo src="/img/rm-horses.jpeg" alt="An Otter Care Professional and a client visiting the horses at a local stable" sizes="(max-width: 900px) 100vw, 520px" /></div>
         <div>
-          <span class="eyebrow">Dementia Care</span>
           <h2>Familiar faces, when memory is the hard part</h2>
           <p class="lede">Patient support from people trained for it, keeping someone safe at home, and keeping them themselves.</p>
           <ul>
@@ -92,9 +89,8 @@ const img = (f: string) => `/img/${f}`;
       </div>
 
       <div class="srow reveal">
-        <div class="srow-media"><Photo src="/img/specialist-support.jpg" alt="An Otter Care Professional giving specialist support to a client at home" sizes="(max-width: 900px) 100vw, 520px" /></div>
+        <div class="srow-media"><Photo src="/img/visiting-care.jpg" alt="An Otter Care Professional greeting a client in the garden" sizes="(max-width: 900px) 100vw, 520px" /></div>
         <div>
-          <span class="eyebrow">Condition-led care</span>
           <h2>A plan that changes as the condition does</h2>
           <p class="lede">Care plans built around specific conditions and tailored to change with your needs over time.</p>
           <ul>
@@ -110,7 +106,6 @@ const img = (f: string) => `/img/${f}`;
       <div class="srow flip reveal">
         <div class="srow-media"><Photo src="/img/ff72ba_82b85220c73d4bf3b00cc07f8605e8f0~mv2.jpg" alt="Companionship and a friendly chat" sizes="(max-width: 900px) 100vw, 520px" /></div>
         <div>
-          <span class="eyebrow">Companionship</span>
           <h2>A friendly face and good company</h2>
           <p class="lede">Sometimes the most valuable care is simply someone to share the day with.</p>
           <ul>
@@ -128,7 +123,6 @@ const img = (f: string) => `/img/${f}`;
   <section class="section trustwhy" id="conditions">
     <div class="wrap">
       <div class="head-c reveal">
-        <span class="eyebrow">Conditions we care for</span>
         <h2>If yours isn't listed, just ask</h2>
         <p class="lede">A few of the conditions our Care Professionals are experienced in supporting. The list isn't exhaustive and it isn't a test. Most families describe the day they are dealing with rather than a diagnosis.</p>
       </div>
@@ -149,13 +143,12 @@ const img = (f: string) => `/img/${f}`;
   <section class="section" id="trust-why">
     <div class="wrap">
       <div class="head-c reveal">
-        <span class="eyebrow">Care you can trust</span>
         <h2>Peace of mind, built in</h2>
       </div>
       <div class="trust3">
-        <div class="t3 reveal"><span class="ix">01</span><h3>Rated Outstanding by the CQC</h3><p>Fully registered and regulated by the Care Quality Commission, and <a href="/cqc-rating">rated Outstanding</a> in December 2026. Never an unregulated introductory agency.</p></div>
-        <div class="t3 reveal"><span class="ix">02</span><h3>Reviewed by the families themselves</h3><p>{stats.homecare.score} out of 10 on homecare.co.uk, from {stats.homecare.count} verified reviews, written by clients and their families, not testimonials we picked ourselves.</p></div>
-        <div class="t3 reveal"><span class="ix">03</span><h3>Our own, familiar faces</h3><p>Directly employed, DBS-checked and trained by us, the same small team, who get to know you and your routine.</p></div>
+        <div class="t3 reveal"><h3>Rated Outstanding by the CQC</h3><p>Fully registered and regulated by the Care Quality Commission, and <a href="/cqc-rating">rated Outstanding</a> in December 2026. Never an unregulated introductory agency.</p></div>
+        <div class="t3 reveal"><h3>Reviewed by the families themselves</h3><p>{stats.homecare.score} out of 10 on homecare.co.uk, from {stats.homecare.count} verified reviews, written by clients and their families, not testimonials we picked ourselves.</p></div>
+        <div class="t3 reveal"><h3>Our own, familiar faces</h3><p>Directly employed, DBS-checked and trained by us, the same small team, who get to know you and your routine.</p></div>
       </div>
     </div>
   </section>
@@ -163,7 +156,6 @@ const img = (f: string) => `/img/${f}`;
   <section class="section trustwhy" id="faqs">
     <div class="wrap">
       <div class="head-c reveal">
-        <span class="eyebrow">Good to know</span>
         <h2>Frequently asked questions</h2>
       </div>
       <div class="faqs reveal">
@@ -177,28 +169,12 @@ const img = (f: string) => `/img/${f}`;
     </div>
   </section>
 
-  <section class="section book" id="book-cta">
-    <div class="wrap" style="grid-template-columns:1fr;text-align:center;display:block">
-      <div class="reveal" style="max-width:36ch;margin:0 auto">
-        <span class="eyebrow" style="color:#9fc4bf">Free, no-obligation assessment</span>
-        <h2 style="margin:14px 0 12px">Let's find the right care, together</h2>
-        <p class="lede" style="margin-bottom:26px;color:#bfe0dc">You'll speak to our team in Trowbridge.</p>
-        <div style="display:flex;gap:13px;justify-content:center;flex-wrap:wrap">
-          <a class="btn btn-clay btn-lg" href="/contact">Book a free assessment</a>
-          <a class="btn btn-ghost btn-lg" href="tel:01225690022" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.5)">Call 01225 690022</a>
-        </div>
-      </div>
-      <div class="book-trust reveal">
-        <div class="bt-ticks"><span>Free, no-obligation home visit</span><span>A care plan built around you</span><span>We usually reply the same day</span></div>
-        <RatedBadge />
-      </div>
-    </div>
-  </section>
+  <PageEnd id="book-cta" />
 
   <section class="accred">
     <div class="wrap">
       <span class="lab">Regulated &amp; accredited</span>
-      <a href="https://www.cqc.org.uk/location/1-18269081969" target="_blank" rel="noopener"><img src={img("ff72ba_1dd84e5fdfa54621847dc493095a773f~mv2.jpg")} alt="Otter Homecare's Care Quality Commission profile" loading="lazy" /></a>
+      <a href="https://www.cqc.org.uk/location/1-18269081969" target="_blank" rel="noopener"><img src="/img/cqc-outstanding-240.png" alt="Inspected and rated Outstanding by the Care Quality Commission" loading="lazy" /></a>
       <a href="https://www.homecareassociation.org.uk" target="_blank" rel="noopener"><img src={img("ff72ba_91a56724044b4b7e9b3fcaf45212292b~mv2.png")} alt="Member of the Homecare Association" loading="lazy" /></a>
       <a class="round" href="https://www.wiltshirecarepartnership.org.uk" target="_blank" rel="noopener"><img src={img("wcp-associate-member.png")} alt="Associate member of Wiltshire Care Partnership" loading="lazy" /></a>
         <a class="wide" href="https://www.homecare.co.uk" target="_blank" rel="noopener"><img src={img("ff72ba_08d2912203b449fcb907fb6fa089403a~mv2.jpg")} alt="Reviewed on homecare.co.uk" loading="lazy" /></a>

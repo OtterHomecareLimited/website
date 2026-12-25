@@ -73,6 +73,17 @@ const onContactPage = /^\/contact(\.html|\/)?$/.test(Astro.url.pathname); // bui
     keepClearOfForms();
   }
 
+  // On phones and tablets the round button sat over text at most scroll positions. It now
+  // steps aside while someone reads down the page and returns as soon as they scroll up,
+  // get back to the top, or reach it with the keyboard (see .fab-reading in otter-home.css).
+  var lastY = window.scrollY;
+  window.addEventListener("scroll", function () {
+    var y = Math.max(0, window.scrollY);
+    if (Math.abs(y - lastY) < 8) return;
+    toggle.classList.toggle("fab-reading", y > lastY && y > 120 && panel.hasAttribute("hidden"));
+    lastY = y;
+  }, { passive: true });
+
     // Inline message form → same /api/contact handler as the Contact page (emails the team via Resend).
     var form = document.getElementById("talkForm");
     if (form) form.addEventListener("submit", async function (e) {

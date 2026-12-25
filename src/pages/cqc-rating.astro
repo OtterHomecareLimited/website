@@ -1,4 +1,5 @@
 ---
+import PageEnd from "../components/PageEnd.astro";
 // /cqc-rating — a plain-English page about Otter's CQC rating (published 2 Dec 2026).
 // Written so families, Google and AI search tools can all find a clear, quotable answer
 // to "is Otter Homecare any good / what is its CQC rating?". Every fact here must match
@@ -6,7 +7,6 @@
 // If the rating ever changes, update this page, the footer, the top bar and the
 // HomeHealthCareService schema in SiteLayout.astro together.
 import Photo from "../components/Photo.astro";
-import RatedBadge from "../components/RatedBadge.astro";
 import SiteLayout from "../layouts/SiteLayout.astro";
 import BlogLinks from "../components/BlogLinks.astro";
 import { pagePosts } from "../data/blogLinks";
@@ -121,7 +121,6 @@ const pageSchema = {
     <div class="wrap">
       <div class="reveal">
         <img class="cqc-logo-lg" src="/img/cqc-outstanding-480.png" alt="Inspected and rated Outstanding by the Care Quality Commission" width="200" height="139">
-        <span class="eyebrow" style="display:block">The short version</span>
         <h2>Outstanding overall</h2>
         <p class="lede">CQC inspectors visited us on 15 and 16 October 2026. It was our first inspection. They rated us <b>Outstanding</b> overall, and Outstanding for being <b>effective</b> and <b>caring</b>.</p>
         <p class="lede">Outstanding is the highest rating the CQC gives. We're proud of our Care Professionals, and grateful to every family who took the time to speak to the inspectors.</p>
@@ -146,7 +145,7 @@ const pageSchema = {
         <Photo src="/img/outstanding/outstanding-team-banner.jpg" alt="The Otter Homecare team cheering outside their Trowbridge office behind a banner reading CQC rating Outstanding, 2 December 2026" sizes="(max-width: 900px) 100vw, 820px" />
         <figcaption>Our team celebrating outside our office in Trowbridge, December 2026.</figcaption>
       </figure>
-      <div class="head-c reveal"><span class="eyebrow">In plain English</span><h2>The five questions the CQC asks</h2></div>
+      <div class="head-c reveal"><h2>The five questions the CQC asks</h2></div>
       <p class="lede reveal" style="margin:0 auto 22px;text-align:center;max-width:60ch">The CQC rates every care service against the same five questions. Here's what each one means, and how we were rated.</p>
       <dl class="cqc-qs reveal">
         {ratings.map((r) => (
@@ -161,7 +160,7 @@ const pageSchema = {
 
   <section class="section" style="padding-top:0">
     <div class="wrap">
-      <div class="head-c reveal"><span class="eyebrow">Questions</span><h2>Questions about our rating</h2></div>
+      <div class="head-c reveal"><h2>Questions about our rating</h2></div>
       <div class="faqs reveal">
         {faqs.map((f) => (
           <div class="faq">
@@ -175,21 +174,5 @@ const pageSchema = {
 </div>
   </section>
 
-  <section class="section book">
-    <div class="wrap" style="grid-template-columns:1fr;display:block;text-align:center">
-      <div class="reveal" style="max-width:36ch;margin:0 auto">
-        <span class="eyebrow" style="color:#9fc4bf">Free, no-obligation assessment</span>
-        <h2 style="margin:14px 0 12px">See the difference for yourself</h2>
-        <p class="lede" style="margin-bottom:26px;color:#bfe0dc">Talk to a real, local person about the care you need.</p>
-        <div style="display:flex;gap:13px;justify-content:center;flex-wrap:wrap">
-          <a class="btn btn-clay btn-lg" href="/contact">Book a free assessment</a>
-          <a class="btn btn-ghost btn-lg" href="tel:01225690022" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.5)">Call 01225 690022</a>
-        </div>
-      </div>
-      <div class="book-trust reveal">
-        <div class="bt-ticks"><span>Rated Outstanding by the CQC</span><span>A care plan built around you</span><span>We usually reply the same day</span></div>
-        <RatedBadge />
-      </div>
-    </div>
-  </section>
+  <PageEnd heading="See the difference for yourself" text="Talk to a real, local person about the care you need." />
 </SiteLayout>

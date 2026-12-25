@@ -1,8 +1,0 @@
----
-// The trust line used across the site: the CQC rating (links to /cqc-rating)
-// and the homecare.co.uk family score. If the CQC rating ever changes, change
-// it here too, in step with /cqc-rating and the footer.
-// Score comes from src/data/reviewStats.json so it can never go stale.
-import stats from "../data/reviewStats.json";
----
-<div class="bt-stars"><span class="s">★★★★★</span><span>Rated <a href="/cqc-rating"><b>Outstanding</b> overall by the CQC</a> · <b>{stats.homecare.score}</b> from families on homecare.co.uk</span></div>

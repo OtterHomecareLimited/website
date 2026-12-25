@@ -1,4 +1,5 @@
 ---
+import PageEnd from "../components/PageEnd.astro";
 // Home care vs a care home. Built 22 Aug 2026 from Jamie's answers plus published
 // local care home charges. Every figure comes from src/data/careCosts.ts.
 //
@@ -8,7 +9,6 @@
 // has begun, and that confound is stated rather than exploited.
 import SiteLayout from "../layouts/SiteLayout.astro";
 import PheroCta from "../components/PheroCta.astro";
-import RatedBadge from "../components/RatedBadge.astro";
 import { otter, careHomes, funding, checked } from "../data/careCosts";
 
 const liveInLow = otter.liveIn.A + otter.liveInFood;
@@ -240,21 +240,7 @@ const faqSchema = { "@context": "https://schema.org", "@type": "FAQPage",
     </div>
   </div></section>
 
-  <section class="section book"><div class="wrap" style="grid-template-columns:1fr;display:block;text-align:center">
-    <div class="reveal" style="max-width:38ch;margin:0 auto">
-      <span class="eyebrow" style="color:#9fc4bf">Free, no-obligation assessment</span>
-      <h2 style="margin:14px 0 12px">Not sure which way to go?</h2>
-      <p class="lede" style="margin-bottom:26px;color:#bfe0dc">Tell us the situation and we'll give you a straight answer, including if that answer is a care home.</p>
-      <div style="display:flex;gap:13px;justify-content:center;flex-wrap:wrap">
-        <a class="btn btn-clay btn-lg" href="/contact">Book a free assessment</a>
-        <a class="btn btn-ghost btn-lg" href="tel:01225690022" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.5)">Call 01225 690022</a>
-      </div>
-    </div>
-    <div class="book-trust reveal">
-      <div class="bt-ticks"><span>Free, no-obligation home visit</span><span>A care plan built around you</span><span>We usually reply the same day</span></div>
-      <RatedBadge />
-    </div>
-  </div></section>
+  <PageEnd heading="Not sure which way to go?" text="Tell us the situation and we'll give you a straight answer, including if that answer is a care home." />
 
 <script is:inline define:vars={{ otter, careHomes, perHourDay }}>
   (function () {
