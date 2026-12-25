@@ -1,5 +1,6 @@
 ---
 title: "Understanding Dementia: How Otter Homecare Provides Essential Support"
+seoTitle: "Understanding Dementia: How We Help | Otter Homecare"
 description: "What dementia can mean day to day for the person and their family, and how our carers help someone live well and safely in their own home."
 pubDate: 2023-06-01
 category: "Dementia"

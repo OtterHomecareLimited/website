@@ -1,5 +1,6 @@
 ---
 title: "Creating a Safe Haven: Essential Home Safety Tips for Elderly Loved Ones"
+seoTitle: "Home Safety Tips for Elderly Loved Ones | Otter Homecare"
 description: "Simple, practical ways to make an older person's home safer, room by room: handrails, bathroom and kitchen changes, clear paths and good lighting at night."
 pubDate: 2023-07-26
 category: "Wellbeing"

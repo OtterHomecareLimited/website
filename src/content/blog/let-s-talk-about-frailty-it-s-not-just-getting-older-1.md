@@ -1,5 +1,6 @@
 ---
 title: "Let's Talk About Frailty: It's Not Just Getting Older"
+seoTitle: "Frailty: It's Not Just Getting Older | Otter Homecare"
 description: "What frailty really means, the signs to look out for, and the everyday help that keeps an older person stronger and more independent at home."
 pubDate: 2024-03-21
 category: "Wellbeing"

@@ -1,5 +1,6 @@
 ---
 title: "Community Connect (The Otter Homecare Newsletter): Autumn 2025"
+seoTitle: "Community Connect Newsletter: Autumn 2025 | Otter Homecare"
 description: "Our autumn 2025 newsletter: Otter Stars, the Otter Café, our new Otter Happy Hour, a seasonal health tip, a team interview and care technology at home."
 pubDate: 2025-10-16
 category: "Newsletter"

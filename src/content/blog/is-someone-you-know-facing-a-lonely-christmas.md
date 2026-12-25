@@ -1,5 +1,6 @@
 ---
 title: "Is someone you know facing a lonely Christmas?"
+seoTitle: "Someone facing a lonely Christmas? | Otter Homecare"
 description: "Our 2023 Christmas companionship visits for people facing the festive season alone in Wiltshire and Somerset, and how we spent Christmas Day with a client."
 pubDate: 2023-10-31
 category: "Community"

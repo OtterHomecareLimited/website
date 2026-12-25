@@ -1,5 +1,6 @@
 ---
 title: "The Benefits of Personalised Care Plans: Why One-Size-Fits-All Doesn’t Work in Homecare"
+seoTitle: "Why Personalised Care Plans Matter | Otter Homecare"
 description: "Why every Otter client has a care plan built around them, what difference it makes day to day, and how we review it as needs change."
 pubDate: 2025-09-03
 category: "Care"

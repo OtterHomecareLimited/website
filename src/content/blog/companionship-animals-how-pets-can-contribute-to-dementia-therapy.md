@@ -1,5 +1,6 @@
 ---
 title: "Companionship Animals: How Pets can Contribute to Dementia Therapy"
+seoTitle: "How Pets Can Help People with Dementia | Otter Homecare"
 description: "How pets and animal-assisted therapy can help people living with dementia feel calmer and more connected, and what to think about before bringing a pet in."
 pubDate: 2023-08-04
 category: "Dementia"
