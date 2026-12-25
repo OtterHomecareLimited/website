@@ -1,5 +1,6 @@
 ---
 title: "Is someone you know facing a lonely Christmas?"
+seoTitle: "Someone facing a lonely Christmas? | Otter Homecare"
 description: "The festive season is fast approaching, and while many look forward to the joy and warmth of family gatherings, there are those in our"
 pubDate: 2023-10-31
 category: "Community"

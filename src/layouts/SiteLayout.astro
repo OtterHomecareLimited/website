@@ -17,6 +17,9 @@ interface Props {
   breadcrumbLabel?: string;
   /** Keeps the page out of search results (post-submission pages, etc.). */
   noindex?: boolean;
+  /** Extra properties for the site's one HomeHealthCareService block (e.g. the
+   *  reviews on /reviews), so a page never emits a second copy of the organisation. */
+  orgExtra?: Record<string, unknown>;
 }
 const {
   title,
@@ -24,6 +27,7 @@ const {
   ogImage = "/img/ff72ba_82b85220c73d4bf3b00cc07f8605e8f0~mv2.jpg",
   breadcrumbLabel,
   noindex = false,
+  orgExtra = {},
 } = Astro.props;
 const canonical = new URL(
   Astro.url.pathname.replace(/index\.html$/, "").replace(/\.html$/, "").replace(/\/$/, "") || "/",
@@ -268,7 +272,8 @@ const breadcrumbSchema = buildCrumbs();
         "https://www.cqc.org.uk/location/1-18269081969",
         "https://www.nhs.uk/services/care-provider/otter-homecare-limited/1-18269081969",
         "https://www.homecare.co.uk/homecare/agency.cfm/id/65432251370"
-      ]
+      ],
+      ...orgExtra
     })} />
   </head>
   <body>

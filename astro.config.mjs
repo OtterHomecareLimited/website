@@ -1,6 +1,7 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
+import rehypeBlogImages from './scripts/rehype-blog-images.mjs';
 
 // https://astro.build/config
 export default defineConfig({
@@ -25,6 +26,11 @@ export default defineConfig({
     // The link the office emails to families instead of the old PDF guide —
     // short enough to dictate over the phone. Keep it working forever.
     '/app': '/family/care-app',
+  },
+
+  // Blog post pictures: small AVIF/WebP versions, loaded as the reader scrolls.
+  markdown: {
+    rehypePlugins: [rehypeBlogImages],
   },
 
   build: {
