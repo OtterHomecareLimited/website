@@ -1,6 +1,6 @@
 ---
 title: "Perfect Score in Wiltshire Council Quality Assurance Framework Inspection"
-description: "We’re thrilled to share that Otter Homecare has achieved a 0 Risk Rating in our recent Quality Assurance Framework (QAF) inspection"
+description: "Otter Homecare scored a 0 risk rating, the best result possible, in Wiltshire Council's Quality Assurance Framework inspection of our care."
 pubDate: 2024-10-28
 category: "News"
 heroImage: "/img/blog/ff72ba_cfbd92f6167c4ed2b87eac3f54ae91b9.jpg"
@@ -22,4 +22,4 @@ A heartfelt thank you to our clients, families, and the entire Otter Homecare te
 
 *For more information about our services or to get in touch, feel free to *[*reach out*](/contact)*. We’re here to help and always happy to discuss how we can best support your needs.*
 
-#OtterHomecare #QualityHomeCare #WiltshireCare #ProudToCare #PersonCentredCare
+*Update, December 2026:* our first inspection by the Care Quality Commission rated Otter Homecare Outstanding overall. Read [what the CQC rating means](/cqc-rating).

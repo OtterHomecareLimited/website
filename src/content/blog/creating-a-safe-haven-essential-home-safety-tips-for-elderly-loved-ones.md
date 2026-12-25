@@ -1,6 +1,6 @@
 ---
 title: "Creating a Safe Haven: Essential Home Safety Tips for Elderly Loved Ones"
-description: "Caring for the elderly involves creating a safe, comfortable environment for them, especially at home. At Otter Homecare, your loved"
+description: "Simple, practical ways to make an older person's home safer, room by room: handrails, bathroom and kitchen changes, clear paths and good lighting at night."
 pubDate: 2023-07-26
 category: "Wellbeing"
 heroImage: "/img/blog/ff72ba_8947a5cae3f8442eac816002637a4890.jpg"
@@ -18,6 +18,4 @@ Caring for the elderly involves creating a safe, comfortable environment for the
 
 **Bedroom Safety:** Make sure the path from the bedroom to the bathroom is well lit at night. A bedside lamp with an easy-to-reach switch can be helpful.
 
-Remember, every situation is unique. If you have specific safety concerns or need personalised advice, don't hesitate to reach out to us. At Otter Homecare, we're passionate about making care kinder for both clients and those who do the caring.
-
-#OtterHomecare #ElderlyCare #HomeSafety #ElderSafety #Homecare
+Remember, every situation is unique. If you have specific safety concerns or need personalised advice, don't hesitate to [reach out to us](/contact). For more ideas, see our [tips for avoiding falls](/post/stay-upright-bright-top-tips-for-avoiding-falls). At Otter Homecare, we're passionate about making care kinder for both clients and those who do the caring.

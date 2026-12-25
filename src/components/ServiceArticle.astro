@@ -6,6 +6,8 @@ import { services } from "../data/services";
 import TTMark from "./TTMark.astro";
 import PheroCta from "./PheroCta.astro";
 import Photo from "./Photo.astro";
+import BlogLinks from "./BlogLinks.astro";
+import { pagePosts } from "../data/blogLinks";
 
 interface Props { service: Service }
 const { service } = Astro.props;
@@ -209,6 +211,7 @@ const quoteAfter = secs.length >= 2 ? Math.ceil(secs.length / 2) - 1 : -1;
           <a class="svc reveal" href={`/${o.slug}`}><div class="body"><h3>{o.name}</h3><p>{o.subtitle}</p><span class="more">Learn more →</span></div></a>
         ))}
       </div>
+      {pagePosts[`/${service.slug}`] && <BlogLinks slugs={pagePosts[`/${service.slug}`]} />}
     </div>
   </section>
 

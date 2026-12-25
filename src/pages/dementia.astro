@@ -1,6 +1,8 @@
 ---
 import Photo from "../components/Photo.astro";
 import SiteLayout from "../layouts/SiteLayout.astro";
+import BlogLinks from "../components/BlogLinks.astro";
+import { pagePosts } from "../data/blogLinks";
 import PheroCta from "../components/PheroCta.astro";
 import EnquiryForm from "../components/EnquiryForm.astro";
 ---
@@ -99,6 +101,7 @@ import EnquiryForm from "../components/EnquiryForm.astro";
 </div>
 <div class="srow-media"><Photo src="/img/personal-care-real.jpg" alt="An Otter Care Professional sharing a warm moment with a client" /></div>
 </div>
+<BlogLinks slugs={pagePosts["/dementia"]} />
 </div></section>
 
 <section class="section book" id="book"> <div class="wrap"> <div class="reveal"> <span class="eyebrow" style="color:#9fc4bf">Free, no-obligation assessment</span> <h2>Let's find the right care, together</h2> <p class="lede">Tell us a little about who needs support and we'll be in touch to arrange a free home visit, at a time that suits you.</p> <div class="reassure"> <div><span class="ic">✓</span> Free, no-obligation home visit</div> <div><span class="ic">✓</span> Our manager writes your care plan with you</div> <div><span class="ic">✓</span> We review it as things change</div> </div> <div class="callbox"> <small>Prefer to talk? Call us Mon–Fri, 8:30am–5pm</small> <a href="tel:01225690022">01225 690022</a> </div> </div> <div class="reveal"> <EnquiryForm id="bookForm" heading="Book a free assessment" hint="We usually reply the same day." button="Request my free assessment →" successHeading="Thank you. We've got it" successText="One of our local team will be in touch very soon to arrange your free visit." /> </div> </div> </section>

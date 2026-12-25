@@ -1,6 +1,6 @@
 ---
 title: "Let's Talk About Frailty: It's Not Just Getting Older"
-description: "When we talk about getting older, one word that comes up a lot is 'frailty.' You might have heard it before, but what does it actually"
+description: "What frailty really means, the signs to look out for, and the everyday help that keeps an older person stronger and more independent at home."
 pubDate: 2024-03-21
 category: "Wellbeing"
 heroImage: "/img/blog/ff72ba_b5ef4836659f418baeced3f71069ef3a.jpg"
@@ -46,4 +46,6 @@ At Otter Homecare, we know dealing with frailty can be a challenge. That's why w
 
 Fighting frailty is something we can all help with. Having friends, family, and people in your community who support you can make a big difference. Just a little bit of help or a quick check-in from someone can brighten your day and make things a bit easier.
 
-If you are in Wiltshire or Somerset and think you or a loved one could use a hand, or if you just want to learn more about frailty and what you can do, get in touch with us. We're here to chat and help out in any way we can.
+If you are in Wiltshire or Somerset and think you or a loved one could use a hand, or if you just want to learn more about frailty and what you can do, [get in touch with us](/contact). We're here to chat and help out in any way we can.
+
+Regular [visiting care](/visiting-care) can help with meals, getting about safely and keeping active. Our [tips for avoiding falls](/post/stay-upright-bright-top-tips-for-avoiding-falls) are a good next read.

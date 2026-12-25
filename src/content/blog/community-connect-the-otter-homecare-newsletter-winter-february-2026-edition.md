@@ -1,6 +1,6 @@
 ---
 title: "Community Connect (The Otter Homecare Newsletter): Winter / February 2026 Edition"
-description: "Our winter round-up — what families told us in this year's survey, what we are changing as a result, and where to find us in the community this season."
+description: "Our winter 2026 newsletter: what families told us in this year's survey, what we're changing as a result, and where to find us in the community."
 pubDate: 2026-02-15
 category: "Newsletter"
 heroImage: "/img/blog/ff72ba_8276c13817b9462fbeb8989ba14c69a0.jpg"

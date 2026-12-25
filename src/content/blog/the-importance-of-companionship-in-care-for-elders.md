@@ -1,6 +1,6 @@
 ---
 title: "The Importance of Companionship in Care for Elders"
-description: "Ageing often brings about many challenges, among them being loneliness and isolation. At Otter Homecare, we understand that companionship"
+description: "Why loneliness matters so much in later life, and how regular companionship visits help older people feel connected, cheerful and more like themselves."
 pubDate: 2023-06-15
 category: "Companionship"
 heroImage: "/img/ff72ba_a006c15eb20c4eb1b0930b2825f55912~mv2.jpg"
@@ -27,3 +27,5 @@ Our homecare service model allows our caregivers to take the time to truly get t
 At Otter Homecare, we believe that the power of companionship in elderly care cannot be underestimated. It has the potential to improve quality of life, boost emotional well-being, and even improve physical health. Our team is devoted to providing this essential aspect of care, ensuring that each individual feels seen, heard, and cared for. We understand that everyone has a story to tell, and we are here to listen.
 
 Companionship is just as important as medical care in elderly homecare services, and we're here to ensure it's given the attention it deserves.
+
+Find out more about [our companionship visits](/companionship), or how the [Otter Café](/otter-cafe) brings our clients together.

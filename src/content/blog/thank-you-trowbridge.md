@@ -1,6 +1,6 @@
 ---
 title: "Thank You, Trowbridge!"
-description: "Otter Homecare at the Weavers Market – Saturday 11th October 2025 Last weekend, on Saturday 11th October, Otter Homecare joined the"
+description: "Thank you to everyone who visited our stand at the Trowbridge Weavers Market on Fore Street in October 2025, from families to future carers."
 pubDate: 2025-10-13
 category: "Community"
 heroImage: "/img/blog/ff72ba_dfe182b8d8e04316a341d695e39da0b9.jpg"
@@ -18,6 +18,4 @@ We loved hearing stories from local families and care professionals who share ou
 
 Thank you again to everyone who stopped by. We’re already looking forward to taking part in more community events across Wiltshire and Somerset in the months ahead.
 
-#Trowbridge #WeaversMarket #OtterHomecare #CommunityCare #WiltshireEvents
-
-### **Otter Homecare at the Weavers Market – Saturday 11th October 2025**
+If you missed us and would like a chat about care, or about working with us, our office is in Trowbridge. You can read about [home care in Trowbridge](/trowbridge) or [our current jobs](/careers).

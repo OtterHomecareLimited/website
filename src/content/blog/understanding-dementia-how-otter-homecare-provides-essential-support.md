@@ -1,6 +1,6 @@
 ---
 title: "Understanding Dementia: How Otter Homecare Provides Essential Support"
-description: "Dementia presents a challenging landscape not only for those diagnosed but also for their loved ones. Otter Homecare is at the forefront"
+description: "What dementia can mean day to day for the person and their family, and how our carers help someone live well and safely in their own home."
 pubDate: 2023-06-01
 category: "Dementia"
 heroImage: "/img/cond-dementia.jpg"
@@ -29,3 +29,5 @@ Otter Homecare believes that each individual with dementia has unique needs, and
 **Conclusion**
 
 Understanding dementia is the first step towards providing effective care. Otter Homecare is committed to offering superior, tailored homecare services, enabling individuals with dementia to lead a fulfilling and comfortable life. Our approach ensures your loved ones receive the care they deserve, right in the comfort of their home.
+
+You can read more about [our dementia care at home](/dementia), including how we work with families, or download our plain-English guide to [the Mental Capacity Act](/post/mental-capacity-act).
