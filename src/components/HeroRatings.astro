@@ -1,0 +1,11 @@
+---
+// The ratings card: CQC badge and family score side by side. Used on the
+// homepage hero and, through PheroCta, on town, service, dementia and cost
+// pages. If the CQC rating ever changes, change it here too, in step with
+// RatedBadge, PageEnd, /cqc-rating and the footer.
+import stats from "../data/reviewStats.json";
+---
+<div class="hero-ratings">
+<a href="https://www.cqc.org.uk/location/1-18269081969" target="_blank" rel="noopener"><img src="/img/cqc-outstanding-240.png" alt="Inspected and rated Outstanding by the Care Quality Commission" width="96" height="67"><span><b>Rated Outstanding</b><small>2 December 2026<br>Read the report</small></span></a>
+<a href="/reviews"><span class="hr-score">{stats.homecare.score}</span><span><b>From families</b><small>{stats.homecare.count} reviews, homecare.co.uk</small></span></a>
+</div>

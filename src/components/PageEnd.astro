@@ -1,0 +1,47 @@
+---
+// The closing panel on most pages: one invitation, one photo, then the footer.
+// (Dec 2026 brand review. It used to be copied by hand into 23 pages.)
+// Not used where a page ends in its own form (home, /dementia, /contact).
+import Photo from "./Photo.astro";
+
+interface Props {
+  heading?: string;
+  text?: string;
+  ctaLabel?: string;
+  ctaHref?: string;
+  ticks?: string[];
+  /** false on the legal pages, where a family photo would be out of place */
+  photo?: boolean;
+  photoSrc?: string;
+  photoAlt?: string;
+  id?: string;
+}
+const {
+  heading = "Let's find the right care, together",
+  text = "You'll speak to our team in Trowbridge.",
+  ctaLabel = "Book a free assessment",
+  ctaHref = "/contact",
+  ticks = ["Free, no-obligation home visit", "We usually reply the same day"],
+  photo = true,
+  photoSrc = "/img/ff72ba_a006c15eb20c4eb1b0930b2825f55912~mv2.jpg",
+  photoAlt = "Jamie, our founder, having a cup of tea in the garden with his father",
+  id,
+} = Astro.props;
+---
+<section class:list={["section", "book", "page-end", !photo && "page-end--plain"]} id={id}>
+  <div class="wrap">
+    <div class="pe-copy reveal">
+      <h2>{heading}</h2>
+      <p class="lede">{text}</p>
+      <div class="pe-btns">
+        <a class="btn btn-clay btn-lg" href={ctaHref}>{ctaLabel}</a>
+        <a class="btn btn-ghost btn-lg" href="tel:01225690022">Call 01225 690022</a>
+      </div>
+      <ul class="pe-ticks">
+        {ticks.map((t) => <li>{t}</li>)}
+        <li>Rated <a href="/cqc-rating">Outstanding overall by the CQC</a></li>
+      </ul>
+    </div>
+    {photo && <div class="pe-photo"><Photo src={photoSrc} alt={photoAlt} sizes="(max-width: 900px) 320px, 460px" /></div>}
+  </div>
+</section>

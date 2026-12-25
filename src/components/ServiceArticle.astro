@@ -1,9 +1,8 @@
 ---
-import RatedBadge from "./RatedBadge.astro";
+import PageEnd from "./PageEnd.astro";
 import SiteLayout from "../layouts/SiteLayout.astro";
 import type { Service } from "../data/services";
 import { services } from "../data/services";
-import TTMark from "./TTMark.astro";
 import PheroCta from "./PheroCta.astro";
 import Photo from "./Photo.astro";
 
@@ -109,9 +108,11 @@ const quoteAfter = secs.length >= 2 ? Math.ceil(secs.length / 2) - 1 : -1;
 
   <section class="section">
     <div class="wrap">
-      <div class="srow srow--solo reveal">
-        <div>
+      <div class="svc-top reveal">
+        <div class="svc-lead">
           {service.intro.map((p) => <p class="lede" style="margin-bottom:14px">{p}</p>)}
+        </div>
+        <div class="svc-side">
           {service.slug !== "fall-recovery" && (<dl class="svc-facts">
             <div><dt>Cost</dt><dd>{fromLine ?? "Every rate is published"} · <a href="/cost-of-home-care">full rate card</a></dd></div>
             <div><dt>Who comes</dt><dd>{service.whoComes ?? "A small, familiar team, directly employed and DBS-checked"}</dd></div>
@@ -125,6 +126,8 @@ const quoteAfter = secs.length >= 2 ? Math.ceil(secs.length / 2) - 1 : -1;
               <ul>{toc.map((t) => <li><a href={`#${t.id}`}>{t.label}</a></li>)}</ul>
             </nav>
           )}
+        </div>
+        <div class="svc-rest">
           <h2 style="font-size:22px;margin:20px 0 8px">{service.includedTitle ?? "What's included"}</h2>
           <ul>{service.included.map((i) => <li>{i}</li>)}</ul>
           {service.price && (
@@ -212,21 +215,5 @@ const quoteAfter = secs.length >= 2 ? Math.ceil(secs.length / 2) - 1 : -1;
     </div>
   </section>
 
-  <section class="section book" id="book-cta">
-    <div class="wrap" style="grid-template-columns:1fr;display:block;text-align:center">
-      <div class="reveal" style="max-width:36ch;margin:0 auto">
-        <TTMark pose={97} animate class="book-mark" /><span class="eyebrow" style="color:#9fc4bf">Free, no-obligation assessment</span>
-        <h2 style="margin:14px 0 12px">Let's find the right care, together</h2>
-        <p class="lede" style="margin-bottom:26px;color:#bfe0dc">You'll speak to our team in Trowbridge.</p>
-        <div style="display:flex;gap:13px;justify-content:center;flex-wrap:wrap">
-          <a class="btn btn-clay btn-lg" href="/contact">Book a free assessment</a>
-          <a class="btn btn-ghost btn-lg" href="tel:01225690022" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.5)">Call 01225 690022</a>
-        </div>
-      </div>
-      <div class="book-trust reveal">
-        <div class="bt-ticks"><span>Free, no-obligation home visit</span><span>A care plan built around you</span><span>We usually reply the same day</span></div>
-        <RatedBadge />
-      </div>
-    </div>
-  </section>
+  <PageEnd id="book-cta" />
 </SiteLayout>

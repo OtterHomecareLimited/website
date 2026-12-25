@@ -2782,3 +2782,91 @@ html.a11y-contrast .form-msg{background:#fff;color:#000;border:2px solid #000}
    underline, so "home care vs a care home" and the town links on /live-in-care
    looked like plain text. Same treatment as .prose links. */
 .svc-sec .lede a,.svc-seclist a{color:var(--teal-d);text-decoration:underline;text-underline-offset:3px}
+
+/* ============================================================
+   Brand review (25 Dec 2026): town and service pages brought up to the
+   homepage, the arch and the holding hands used more widely, one page ending.
+   ============================================================ */
+/* The pale blue looked cold beside the cream and gold, so every surface that
+   used it now uses the homepage's warm white. */
+:root{--sky:#FCFAF5}
+html.a11y-contrast{--sky:#FFFFFF}
+.prose .mca-note{background:var(--teal-soft)}
+
+/* The homepage's arch, for every photo page top. It stands on the bottom edge
+   of the teal, like a doorway. */
+.phero-media{border-radius:999px 999px 0 0;aspect-ratio:1/1.02;max-width:470px;width:100%;justify-self:end;box-shadow:none}
+.phero--photo .wrap{align-items:end;padding-top:44px;padding-bottom:0}
+.phero--photo .phero-text{align-self:center;padding-bottom:44px}
+.phero-media img{object-position:50% 30%}
+.phero .hero-ratings{margin-top:24px;max-width:480px}
+@media(max-width:900px){
+  .phero--photo .wrap{padding-top:28px;padding-bottom:0}
+  .phero--photo .phero-text{padding-bottom:0}
+  .phero-media{max-width:330px;aspect-ratio:1/.86;justify-self:center}
+}
+
+/* Town pages: the local introduction beside a photo */
+.town-near .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center}
+.town-near h2{font-size:clamp(28px,3.4vw,44px);margin-bottom:14px}
+.town-near .lede{max-width:none}
+.tn-office{margin-top:18px;font-size:17px}
+.town-near .lt-villages{margin-top:18px}
+.tn-photo{margin:0}
+.tn-photo img{display:block;width:100%;height:auto;border-radius:var(--r-lg)}
+.tn-photo figcaption{margin-top:10px;font-size:15px;color:var(--muted)}
+.svc-sec.bg-paper + .svc-sec.bg-paper .wrap::before{content:"";position:absolute;left:28px;right:28px;top:-44px;height:1px;background:var(--line)}
+@media(max-width:900px){.town-near .wrap{grid-template-columns:minmax(0,1fr);gap:28px}}
+
+/* Service pages: key facts beside the introduction on wide screens. On phones
+   the order stays introduction, facts, contents, what's included. */
+.svc-top{max-width:780px}
+.svc-top ul{list-style:none;margin:16px 0 24px;display:flex;flex-direction:column;gap:9px}
+.svc-rest li{display:flex;gap:11px;font-size:17px;color:var(--ink)}
+.svc-rest li::before{content:"✓";color:var(--teal);font-weight:900;flex:none}
+@media(min-width:1000px){
+  .svc-top:has(.svc-facts){max-width:none;display:grid;grid-template-columns:minmax(0,1fr) 400px;grid-template-areas:"lead side" "rest side";grid-template-rows:auto 1fr;column-gap:72px}
+  .svc-lead{grid-area:lead}.svc-side{grid-area:side}.svc-rest{grid-area:rest}
+  .svc-side .svc-facts{grid-template-columns:minmax(0,1fr);margin-top:0}
+  .svc-side .svc-facts div{padding:16px 22px}
+}
+
+/* The end of each page */
+.page-end.section.book{padding:64px 0 0}
+.page-end .wrap{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:64px;align-items:end}
+.page-end .pe-copy{align-self:center;padding-bottom:64px}
+.page-end .pe-btns{display:flex;gap:13px;flex-wrap:wrap}
+.page-end .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.pe-ticks{list-style:none;margin:24px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px 22px}
+.pe-ticks li{font-size:15px;font-weight:600;color:#dcefec}
+.pe-ticks li::before{content:"\2713";color:var(--sun);font-weight:900;margin-right:7px}
+.pe-ticks a{text-decoration:underline;text-underline-offset:3px}
+.pe-photo{justify-self:end;width:100%;max-width:460px;aspect-ratio:1/.95;border-radius:999px 999px 0 0;overflow:hidden}
+.pe-photo img{display:block;width:100%;height:100%;object-fit:cover}
+.page-end--plain .wrap{grid-template-columns:minmax(0,1fr)}
+@media(max-width:900px){
+  .page-end .wrap{grid-template-columns:minmax(0,1fr);gap:4px}
+  .page-end .pe-copy{padding-bottom:26px}
+  .page-end--plain .pe-copy{padding-bottom:56px}
+  .page-end .pe-btns .btn{width:100%;justify-content:center}
+  .pe-ticks{flex-direction:column}
+  .pe-photo{max-width:320px;justify-self:center}
+}
+
+/* Our Story: the holding hands */
+.hands{background:var(--teal-d);color:#fff;text-align:center;padding:clamp(64px,7vw,96px) 0}
+.hands-mark{height:104px;width:auto;margin:0 auto 26px;color:#fff;display:block}
+.hands h2{font-size:clamp(32px,4.6vw,60px);line-height:1.12;color:#fff;max-width:22ch;margin:0 auto;text-wrap:balance}
+.hands p{font-size:20px;color:#cfe6e3;max-width:46ch;margin:20px auto 0}
+
+/* Talk to us steps aside while someone reads down the page (phones, tablets) */
+@media(max-width:1000px){
+  #talkToggle.fab-reading:not(:focus-visible){opacity:0;pointer-events:none;transform:translateY(24px)}
+}
+
+/* High contrast turns --sun black, which left dark text on a black button, and
+   black ticks, on the teal panels. White on dark there, and black on white
+   for the main button. */
+html.a11y-contrast .phero .btn-primary,html.a11y-contrast .phero .btn-clay,html.a11y-contrast .page-end .btn-clay,html.a11y-contrast footer button[type="submit"]{background:#fff;color:#000}
+html.a11y-contrast .page-end{background:#062A36}
+html.a11y-contrast .pe-ticks li::before,html.a11y-contrast .book .reassure .ic,html.a11y-contrast .cqc-bar b{color:#fff}

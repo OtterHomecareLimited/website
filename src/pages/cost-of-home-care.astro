@@ -1,5 +1,5 @@
 ---
-import RatedBadge from "../components/RatedBadge.astro";
+import PageEnd from "../components/PageEnd.astro";
 import SiteLayout from "../layouts/SiteLayout.astro";
 import PheroCta from "../components/PheroCta.astro";
 
@@ -22,7 +22,7 @@ const faqSchema = {
 <SiteLayout title="Home Care Costs in Wiltshire & Somerset | Otter Homecare" description="Our full home care rates, from £36 an hour for visits and £1,550 a week for live-in, plus the four funding routes that may help. No hidden fees.">
 <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
 <header class="phero"><div class="wrap"><div class="crumb"><a href="/">Home</a> · Costs & Funding</div><h1>Clear, honest pricing</h1><p>No hidden fees, no hard sell, an honest guide to what home care costs with Otter, and the funding that may help towards it.</p><PheroCta /></div></header>
-<section class="section"><div class="wrap"><div class="head-c reveal"><span class="eyebrow">Indicative rates</span><h2>What home care costs</h2><p class="lede">Final pricing depends on the support you need. You'll get a clear, personalised quote at your free assessment.</p></div><div class="rates reveal">
+<section class="section"><div class="wrap"><div class="head-c reveal"><h2>What home care costs</h2><p class="lede">Final pricing depends on the support you need. You'll get a clear, personalised quote at your free assessment.</p></div><div class="rates reveal">
 <div class="rate"><span class="rtag">Visiting Care</span><span class="from">from</span><div class="amt">£36<small>/ hour</small></div><p>Flexible visits for help with daily life.</p></div>
 <div class="rate"><span class="rtag">Live-in Care</span><span class="from">from</span><div class="amt">£1,550<small>/ week</small></div><p>Round-the-clock, one-to-one care in your own home.</p></div>
 <div class="rate"><span class="rtag">Free assessment</span><span class="from">always</span><div class="amt">£0</div><p>A no-obligation home visit and tailored care plan.</p></div>
@@ -54,15 +54,14 @@ const faqSchema = {
 <p class="lede reveal" style="max-width:62ch;margin:0 auto 6px;text-align:center">Not sure whether you'll pay for care yourself or get help from the council? As a rough guide: with <strong>savings and assets over £23,250</strong> you'll usually fund your own care; <strong>under £14,250</strong> the council should cover most or all of it; in between, you contribute on a sliding scale. Either way, asking your council for an assessment is free, and always worth doing.</p>
 <div class="funding reveal"><div class="fund"><h3>Local Authority funding</h3><p>After a free needs and means assessment, your council may fund some or all of your care. We support clients funded by both <strong>Wiltshire</strong> and <strong>Somerset</strong> councils.</p><a href="https://adults.wiltshire.gov.uk/Information/assessment-of-need" target="_blank" rel="noopener">Wiltshire, request an assessment →</a><a href="https://www.somerset.gov.uk/social-care-and-health/paying-for-your-care/" target="_blank" rel="noopener">Somerset, paying for your care →</a></div><div class="fund"><h3>Attendance Allowance</h3><p>A non-means-tested, tax-free benefit for those over State Pension age who need help with personal care, <strong>£76.70 or £114.60 a week</strong> depending on the level of help. Worth claiming even if you fund your own care.</p><a href="https://www.gov.uk/attendance-allowance" target="_blank" rel="noopener">Check eligibility →</a></div><div class="fund"><h3>Self-funding</h3><p>Many families pay privately for the flexibility and choice it brings. We keep pricing transparent, with no travel or call-out fees.</p></div><div class="fund"><h3>NHS Continuing Healthcare</h3><p>If care is needed mainly for health reasons, the NHS may fully fund it, whoever provides the care.</p><a href="https://www.nhs.uk/conditions/social-care-and-support-guide/money-work-and-benefits/nhs-continuing-healthcare/" target="_blank" rel="noopener">Read the NHS guide →</a></div></div>
 <p class="reveal" style="text-align:center;font-size:15px;color:var(--muted);margin:20px auto 0;max-width:60ch">Benefit rates and capital thresholds are correct as of June 2026 and reviewed each April. This is general guidance, not financial advice. Your council or an independent adviser can confirm what applies to you.</p></div></section>
-<section class="section trustwhy"><div class="wrap"><div class="head-c reveal"><span class="eyebrow">Good to know</span><h2>Costs &amp; funding questions</h2></div><div class="faqs reveal">{costFaqs.map((f) => (<div class="faq"><button type="button">{f.q}<span class="tog">+</span></button><div class="ans"><p>{f.a}</p></div></div>))}</div></div></section>
+<section class="section trustwhy"><div class="wrap"><div class="head-c reveal"><h2>Costs &amp; funding questions</h2></div><div class="faqs reveal">{costFaqs.map((f) => (<div class="faq"><button type="button">{f.q}<span class="tog">+</span></button><div class="ans"><p>{f.a}</p></div></div>))}</div></div></section>
 <section class="section bg-paper"><div class="wrap" style="max-width:820px">
-  <div class="head-c reveal"><span class="eyebrow">The comparison everyone makes</span>
-    <h2>Home care or a care home?</h2>
+  <div class="head-c reveal">    <h2>Home care or a care home?</h2>
     <p class="lede">Local homes publish £1,795–£1,920 a week for residential dementia care. Live-in care with us is £1,550–£1,800 a week, plus £50 a week towards your Care Professional's food, £1,600–£1,850 all in. We've set the two side by side honestly, including where a care home is the better answer.</p></div>
   <div class="reveal" style="text-align:center;margin-top:8px">
     <a class="btn btn-primary btn-lg" href="/home-care-vs-care-home">Compare the costs →</a>
   </div>
 </div></section>
 
-<section class="section book"><div class="wrap" style="grid-template-columns:1fr;display:block;text-align:center"><div class="reveal" style="max-width:36ch;margin:0 auto"><span class="eyebrow" style="color:#9fc4bf">Free, no-obligation assessment</span><h2 style="margin:14px 0 12px">Let's find the right care, together</h2><p class="lede" style="margin-bottom:26px;color:#bfe0dc">You'll speak to our team in Trowbridge.</p><div style="display:flex;gap:13px;justify-content:center;flex-wrap:wrap"><a class="btn btn-clay btn-lg" href="/contact">Book a free assessment</a><a class="btn btn-ghost btn-lg" href="tel:01225690022" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.5)">Call 01225 690022</a></div></div><div class="book-trust reveal"><div class="bt-ticks"><span>Free, no-obligation home visit</span><span>A care plan built around you</span><span>We usually reply the same day</span></div><RatedBadge /></div></div></section>
+<PageEnd />
 </SiteLayout>

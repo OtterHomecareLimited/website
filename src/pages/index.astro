@@ -3,6 +3,7 @@ import Photo from "../components/Photo.astro";
 import SiteLayout from "../layouts/SiteLayout.astro";
 import stats from "../data/reviewStats.json";
 import EnquiryForm from "../components/EnquiryForm.astro";
+import HeroRatings from "../components/HeroRatings.astro";
 import TTMark from "../components/TTMark.astro";
 import OtterKilt from "../components/OtterKilt.astro";
 ---
@@ -11,10 +12,7 @@ import OtterKilt from "../components/OtterKilt.astro";
   description="Home care rated Outstanding overall by the CQC, from a small local team in Trowbridge, Bradford-on-Avon, Melksham, Westbury, Warminster, Corsham and Frome."
 >
 <header class="hero" id="top"> <div class="wrap"> <div class="hero-copy"> <span class="eyebrow">Family-run home care in Trowbridge, West Wiltshire &amp; Somerset</span> <h1 style="margin-top:18px">We look after your loved ones</h1> <span class="hero-like">… <span class="hl-hand">like family</span></span> <p class="sub">Warm, flexible home care from a small, local team, from a friendly visit and a cup of tea to daily care, nights, or someone living in.</p> </div> <div class="hero-media arch"> <div class="main"><Photo src="/img/ff72ba_82b85220c73d4bf3b00cc07f8605e8f0~mv2.jpg" alt="An Otter Care Professional sharing a warm moment with a client in the garden" priority sizes="(max-width: 900px) 100vw, 560px" /></div> </div> <div class="hero-cta"> <a class="btn btn-primary btn-lg" href="/contact">Book a free assessment <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a> <a class="btn btn-ghost btn-lg" href="tel:01225690022"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>Call 01225 690022</a>
-<div class="hero-ratings">
-<a href="https://www.cqc.org.uk/location/1-18269081969" target="_blank" rel="noopener"><img src="/img/cqc-outstanding-240.png" alt="Inspected and rated Outstanding by the Care Quality Commission" width="96" height="67"><span><b>Rated Outstanding</b><small>2 December 2026<br>Read the report</small></span></a>
-<a href="/reviews"><span class="hr-score">{stats.homecare.score}</span><span><b>From families</b><small>{stats.homecare.count} reviews, homecare.co.uk</small></span></a>
-</div> </div> </div> </header>  <!-- One Outstanding moment (22 Dec 2026): the rating, the team and the five key questions in one band. -->
+<HeroRatings /> </div> </div> </header>  <!-- One Outstanding moment (22 Dec 2026): the rating, the team and the five key questions in one band. -->
 <section class="cqc-hero"><div class="wrap">
   <div class="ch-photo"><Photo src="/img/outstanding/outstanding-team-banner.jpg" alt="The Otter Homecare team celebrating outside the Trowbridge office with their CQC Outstanding banner" sizes="(max-width: 900px) 100vw, 680px" /></div>
   <div class="ch-copy">

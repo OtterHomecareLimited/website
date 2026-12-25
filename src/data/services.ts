@@ -43,7 +43,7 @@ export const services: Service[] = [
       "Professional personal care at home, supporting dignity, independence and daily needs. Trusted Care Professionals across Wiltshire and Somerset.",
     h1: "Personal Care",
     subtitle: "Dignified personal care that respects your independence",
-    heroImg: "ff72ba_8e19708f8dd7491cb1f934206e6b7fd2~mv2.jpg",
+    heroImg: "haircut.jpg",
     intro: [
       "We understand that accepting help with personal tasks can feel like a sensitive step. That's why our Care Professionals provide support with warmth, respect and calm reassurance, always protecting your dignity, privacy and independence.",
       "We focus on building trust, taking time to understand your preferences and routines so that every visit feels comfortable and personal. Whether you need daily support or just occasional help, our care adapts around you.",

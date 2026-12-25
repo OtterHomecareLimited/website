@@ -18,6 +18,7 @@ export interface Town {
   locHeadline: string;     // "Care from people who know X"
   locBody: string;         // may contain <b>, rendered with set:html
   photo: string;           // /img/town-*.jpg
+  localPhoto?: { src: string; alt: string; caption: string }; // beside the local intro; defaults to the team photo
   chips: string[];         // surrounding villages
   cardBlurb: string;       // short blurb for the Areas hub card
   testimonial: { quote: string; author: string; role: string };
@@ -47,6 +48,11 @@ export const towns: Town[] = [
     locHeadline: "Care from people who know Trowbridge",
     locBody: "Our Care Professionals live locally, so they're never far away. We know the town, the GP surgeries and the community, and we can be with you quickly when it matters. It's also where we host our <b>Otter Café</b> community get-togethers at Staverton Village Hall, over tea, cake and good company.",
     photo: "/img/town-trowbridge.jpg",
+    localPhoto: {
+      src: "/img/cafe-gathering.jpg",
+      alt: "Clients, families and the Otter team around the table at an Otter Café afternoon",
+      caption: "An afternoon at the Otter Café, Staverton Village Hall",
+    },
     chips: ["Hilperton","Staverton","Southwick","North Bradley","Wingfield","West Ashton","Keevil","Semington","Steeple Ashton","Great Hinton","Littleton","Hoggington"],
     cardBlurb: "Our home town. Care across Trowbridge and the villages from Hilperton to Steeple Ashton.",
     testimonial: { quote: "She is such a gentle and caring soul and has been a godsend for my parents. We all really appreciate having Pam in our lives.", author: "Lyn E", role: "Daughter of Client" },
@@ -324,8 +330,8 @@ export const towns: Town[] = [
 // three-rung support block further down each town page instead. Mirrors the
 // homepage grid (21 Aug 2026).
 export const helpCards = [
-  { href: "/personal-care",  img: "/img/personal-care-real.jpg", title: "Personal Care",     blurb: "Washing, dressing, medication and everyday routines, always with dignity." },
-  { href: "/companionship",  img: "/img/svc-companionship.jpg",  title: "Companionship",     blurb: "Friendly visits and good company that keep loneliness at bay." },
-  { href: "/dementia",       img: "/img/dem-stay-yourself.jpg",  title: "Dementia Care",     blurb: "Patient, familiar support that keeps someone safe at home, and themselves." },
-  { href: "/conditions",     img: "/img/svc-specialist.jpg",     title: "Specialist Support",blurb: "Stroke recovery, frailty, end-of-life and other conditions." },
+  { href: "/personal-care",  img: "/img/haircut.jpg", title: "Personal Care",     blurb: "Washing, dressing, medication and everyday routines, always with dignity." },
+  { href: "/companionship",  img: "/img/rm-sunday.png",  title: "Companionship",     blurb: "Friendly visits and good company that keep loneliness at bay." },
+  { href: "/dementia",       img: "/img/rm-horses.jpeg",  title: "Dementia Care",     blurb: "Patient, familiar support that keeps someone safe at home, and themselves." },
+  { href: "/conditions",     img: "/img/visiting-care.jpg",     title: "Specialist Support",blurb: "Stroke recovery, frailty, end-of-life and other conditions." },
 ];
