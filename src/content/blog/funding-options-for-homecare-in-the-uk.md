@@ -1,6 +1,6 @@
 ---
 title: "Funding Options for Homecare in the UK"
-description: "Navigating the financial landscape of homecare can be daunting, but it is crucial to understand that you have several options at your"
+description: "A plain guide to paying for home care in the UK: council funding, NHS Continuing Healthcare, Attendance Allowance, direct payments and paying privately."
 pubDate: 2023-06-08
 category: "Funding & Advice"
 heroImage: "/img/blog/ff72ba_20ee6671c5254b8f9b0a2bf8bf56586a.jpg"
@@ -32,6 +32,6 @@ If you're eligible for local authority funding, you can opt to receive direct pa
 
 Certain insurance policies, like long-term care insurance or immediate needs annuities, can cover homecare costs. It's crucial to talk with a financial advisor or insurance expert to understand these options fully.
 
-At Otter Homecare, we understand that financing homecare is a significant consideration for our clients. By providing a comprehensive overview of your funding options, we hope to alleviate some of your concerns. Remember, our team is here to help you navigate this process and find the best solution for your needs.
+At Otter Homecare, we understand that financing homecare is a significant consideration for our clients. By providing a comprehensive overview of your funding options, we hope to alleviate some of your concerns. Remember, our team is here to help you navigate this process and find the best solution for your needs. For our current prices and the help available, see [what home care costs](/cost-of-home-care).
 
 Always remember to seek advice from a financial advisor or your local authority to understand all the options available to you. Financing homecare shouldn't be a barrier to receiving the care you or your loved ones need.

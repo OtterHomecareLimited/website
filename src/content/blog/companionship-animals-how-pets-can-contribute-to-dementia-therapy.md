@@ -1,7 +1,7 @@
 ---
 title: "Companionship Animals: How Pets can Contribute to Dementia Therapy"
 seoTitle: "How Pets Can Help People with Dementia | Otter Homecare"
-description: "More and more people in the UK now own pets . Meanwhile, in recent years, the role of pets in care, particularly in the care of"
+description: "How pets and animal-assisted therapy can help people living with dementia feel calmer and more connected, and what to think about before bringing a pet in."
 pubDate: 2023-08-04
 category: "Dementia"
 heroImage: "/img/blog/ff72ba_9637294abe5249f0a4d8604df8130e8c.jpg"
@@ -45,6 +45,6 @@ Unlike other options such as residential care, our home care service ensures tha
 
 The question, "Can pets really help with dementia?" is met with a resounding yes. From scientific studies to personal experiences, the evidence shows that pets can play a vital role in enhancing the quality of life for individuals with dementia.
 
-At Otter Homecare, we are proud to bring innovative and compassionate home care approaches to communities throughout Wiltshire and Somerset. For more information on our services, please [contact us](/contact).
+At Otter Homecare, we are proud to bring innovative and compassionate home care approaches to communities throughout Wiltshire and Somerset. You can read more about [our dementia care at home](/dementia), or [contact us](/contact) for a chat.
 
 Note: Always consult with a healthcare provider for professional advice on dementia care and the suitability of Animal-Assisted Therapy for individual cases.

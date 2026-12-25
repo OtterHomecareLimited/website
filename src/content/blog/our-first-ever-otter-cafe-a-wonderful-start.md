@@ -1,7 +1,7 @@
 ---
 title: "Our First Ever Otter Café – A Wonderful Start! 🦦☕"
 seoTitle: "Our First Ever Otter Café | Otter Homecare"
-description: "This month, we were delighted to host our very first Otter Café at Staverton Village Hall – and what a special day it turned out to be"
+description: "Our first Otter Café at Staverton Village Hall: tea, cake and conversation for clients, families and neighbours, and why we started it."
 pubDate: 2025-09-09
 category: "Community"
 heroImage: "/img/blog/ff72ba_322babe881704510a9a2a7b7edf46edc.jpg"
