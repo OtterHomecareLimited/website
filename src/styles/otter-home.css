@@ -2776,3 +2776,9 @@ html.a11y-contrast{--paper-warm:#FFFFFF}
 .form-msg[hidden]{display:none}
 .form-msg a{color:inherit;text-decoration:underline}
 html.a11y-contrast .form-msg{background:#fff;color:#000;border:2px solid #000}
+
+/* ── 25 Dec 2026: links inside service-page sections ──────────────────────
+   Links in .svc-sec paragraphs and lists inherited the text colour with no
+   underline, so "home care vs a care home" and the town links on /live-in-care
+   looked like plain text. Same treatment as .prose links. */
+.svc-sec .lede a,.svc-seclist a{color:var(--teal-d);text-decoration:underline;text-underline-offset:3px}

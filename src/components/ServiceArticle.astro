@@ -114,7 +114,7 @@ const quoteAfter = secs.length >= 2 ? Math.ceil(secs.length / 2) - 1 : -1;
           {service.intro.map((p) => <p class="lede" style="margin-bottom:14px">{p}</p>)}
           {service.slug !== "fall-recovery" && (<dl class="svc-facts">
             <div><dt>Cost</dt><dd>{fromLine ?? "Every rate is published"} · <a href="/cost-of-home-care">full rate card</a></dd></div>
-            <div><dt>Who comes</dt><dd>A small, familiar team, directly employed and DBS-checked</dd></div>
+            <div><dt>Who comes</dt><dd>{service.whoComes ?? "A small, familiar team, directly employed and DBS-checked"}</dd></div>
             <div><dt>Getting started</dt><dd>A free home assessment, usually the same day you call</dd></div>
             <div><dt>CQC rating</dt><dd><b>Outstanding</b> overall, December 2026 · <a href="https://www.cqc.org.uk/location/1-18269081969" target="_blank" rel="noopener">read the CQC report</a></dd></div>
             <div><dt>Where</dt><dd>Trowbridge, Melksham, Frome and nearby towns · <a href="/areas-we-cover">areas we cover</a></dd></div>
@@ -154,7 +154,7 @@ const quoteAfter = secs.length >= 2 ? Math.ceil(secs.length / 2) - 1 : -1;
         <h2>{sec.h2}</h2>
         <div class="reveal">
           {sec.body && sec.body.map((p) => <p class="lede" style="max-width:none;margin-bottom:14px" set:html={p}></p>)}
-          {sec.list && <ul class="svc-seclist">{sec.list.map((li) => <li>{li}</li>)}</ul>}
+          {sec.list && <ul class="svc-seclist">{sec.list.map((li) => <li set:html={li}></li>)}</ul>}
           {sec.isCost && (
             <div class="svc-cta">
               <a class="btn btn-primary" href="/contact">Book a free assessment</a>
