@@ -109,6 +109,17 @@ const faqSchema = town.faqs?.length
     </div></section>
   )}
 
+  {town.liveIn && (
+    <section class="section tmt" id="live-in"><div class="wrap" style="max-width:760px">
+      <div class="reveal">
+        <span class="eyebrow">Day and night</span>
+        <h2 style="font-size:clamp(24px,3vw,32px);margin:8px 0 12px">{town.liveIn.headline}</h2>
+        <p class="lede" style="max-width:none" set:html={town.liveIn.body}></p>
+        <a class="btn btn-primary" href="/live-in-care" style="margin-top:16px">More about live-in care →</a>
+      </div>
+    </div></section>
+  )}
+
   <!-- Types of support, localised. Was a live-in-only cross-link; widened
        21 Aug 2026 so each town page carries the whole range rather than
        jumping straight to live-in. Keeps the geo-targeting and adds two more
