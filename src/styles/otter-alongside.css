@@ -26,8 +26,9 @@
 
 .als-wrap { max-width: var(--max-width); margin: 0 auto; padding: 0 var(--gutter); }
 
-.als-crumbs { padding-top: var(--space-4); font-size: 13.5px; color: rgba(255,255,255,.68); }
-.als-crumbs a { color: rgba(255,255,255,.75); text-decoration: none; }
+/* Brighter, and the link underlined so it stands out from the text (Dec 2026 contrast fix). */
+.als-crumbs { padding-top: var(--space-4); font-size: 13.5px; color: rgba(255,255,255,.9); }
+.als-crumbs a { color: rgba(255,255,255,.9); text-decoration: underline; text-underline-offset: 3px; }
 .als-crumbs a:hover { color: #fff; }
 .als-crumbs span { padding: 0 var(--space-2); }
 .als-crumbs .is-current { color: #fff; }

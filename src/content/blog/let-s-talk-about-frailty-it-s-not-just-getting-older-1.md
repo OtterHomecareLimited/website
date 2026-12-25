@@ -1,5 +1,6 @@
 ---
 title: "Let's Talk About Frailty: It's Not Just Getting Older"
+seoTitle: "Frailty: It's Not Just Getting Older | Otter Homecare"
 description: "When we talk about getting older, one word that comes up a lot is 'frailty.' You might have heard it before, but what does it actually"
 pubDate: 2024-03-21
 category: "Wellbeing"
