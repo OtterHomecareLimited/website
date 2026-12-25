@@ -2,6 +2,8 @@
 import PageEnd from "../../components/PageEnd.astro";
 import Photo from "../../components/Photo.astro";
 import SiteLayout from "../../layouts/SiteLayout.astro";
+import BlogLinks from "../../components/BlogLinks.astro";
+import { pagePosts } from "../../data/blogLinks";
 ---
 <SiteLayout title="The Mental Capacity Act, explained simply | Otter Homecare" description="A plain-English guide to the Mental Capacity Act: what it means for you or your loved one, and how we protect everyone's right to make their own decisions.">
 <header class="phero"><div class="wrap"><div class="crumb"><a href="/">Home</a> · <a href="/blog">Blog</a> · The Mental Capacity Act</div><h1 style="max-width:26ch">Your decisions, your way: the Mental Capacity Act, explained simply</h1></div></header><section class="section"><div class="wrap"><div class="post-hero-img reveal"><Photo src="/img/personal-care-real.jpg" alt="An Otter Care Professional and a client talking warmly at home" /></div><div class="prose">
@@ -34,6 +36,7 @@ import SiteLayout from "../../layouts/SiteLayout.astro";
 <p>You know your loved one best. Please <strong>share routines, preferences, strengths and triggers</strong>, tell us what's worked before, flag any risks, and join reviews and planning (with the client's agreement). Working together like this is what makes care feel seamless.</p>
 <h2>Questions are always welcome</h2>
 <p>None of this is meant to feel formal. It's simply care done with respect. If you'd ever like to talk it through, our founder Jamie is our MCA champion and is always happy to chat: <a href="tel:01225690022">01225 690022</a>.</p>
-</div></div></section>
+</div><BlogLinks slugs={pagePosts["/post/mental-capacity-act"]} />
+</div></section>
 <PageEnd />
 </SiteLayout>

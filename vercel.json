@@ -4,6 +4,36 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/post/new-otter-homecare-facebook-page",
+      "destination": "/our-story",
+      "permanent": true
+    },
+    {
+      "source": "/post/announcing-the-launch-of-our-monthly-newsletter-community-connect-1",
+      "destination": "/post/community-connect-the-otter-homecare-newsletter-winter-february-2026-edition",
+      "permanent": true
+    },
+    {
+      "source": "/post/top-homecare-technologies-to-look-forward-to-in-2023",
+      "destination": "/family/care-app",
+      "permanent": true
+    },
+    {
+      "source": "/post/hope-on-the-horizon-new-alzheimer-s-drug-donanemab-shows-promise-in-slowing-down-disease",
+      "destination": "/dementia",
+      "permanent": true
+    },
+    {
+      "source": "/post/move-more-live-longer",
+      "destination": "/post/stay-upright-bright-top-tips-for-avoiding-falls",
+      "permanent": true
+    },
+    {
+      "source": "/post/otter-homecare-s-christmas-day-visit",
+      "destination": "/post/is-someone-you-know-facing-a-lonely-christmas",
+      "permanent": true
+    },
+    {
       "source": "/gdprpolicy",
       "destination": "/privacy",
       "permanent": true
@@ -205,7 +235,7 @@
     },
     {
       "source": "/post/announcing-the-launch-of-our-monthly-newsletter-community-connect",
-      "destination": "/post/announcing-the-launch-of-our-monthly-newsletter-community-connect-1",
+      "destination": "/post/community-connect-the-otter-homecare-newsletter-winter-february-2026-edition",
       "permanent": true
     },
     {

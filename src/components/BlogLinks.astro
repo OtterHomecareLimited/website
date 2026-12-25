@@ -1,0 +1,40 @@
+---
+// A short list of blog posts (and optionally one main page), used under each
+// post and on the main pages that a post supports. Titles come from the posts
+// themselves, so renaming a post never leaves a stale link label here.
+// Slugs that don't match a live post are skipped, so a deleted post can't
+// leave a broken link behind.
+import { getCollection } from "astro:content";
+import { MCA } from "../data/blogLinks";
+
+interface Props {
+  slugs: string[];
+  heading?: string;
+  page?: { href: string; label: string };
+}
+const { slugs, heading = "From our blog", page } = Astro.props;
+
+const posts = await getCollection("blog", ({ data }) => !data.draft);
+const byId = new Map(posts.map((p) => [p.id, { href: `/post/${p.id}`, title: p.data.title }]));
+byId.set(MCA.slug, { href: MCA.href, title: MCA.title });
+const items = slugs.map((s) => byId.get(s)).filter(Boolean) as { href: string; title: string }[];
+---
+{items.length > 0 && (
+  <aside class="blog-links" aria-label={heading}>
+    <h2 class="bl-h">{heading}</h2>
+    <ul>
+      {items.map((i) => <li><a href={i.href}>{i.title}</a></li>)}
+    </ul>
+    {page && <p class="bl-page">Related reading: <a href={page.href}>{page.label}</a></p>}
+  </aside>
+)}
+
+<style>
+  .blog-links { max-width: 760px; margin: 40px auto 0; padding-top: 24px; border-top: 1px solid var(--line); }
+  .bl-h { font-size: 1.25rem; margin: 0 0 12px; }
+  .blog-links ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+  .blog-links li { padding-left: 1.1em; position: relative; line-height: 1.45; }
+  .blog-links li::before { content: "›"; position: absolute; left: 0; color: var(--teal); font-weight: 700; }
+  .blog-links a { color: var(--teal); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+  .bl-page { margin: 16px 0 0; }
+</style>

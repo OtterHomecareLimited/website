@@ -1,6 +1,8 @@
 ---
 import PageEnd from "../components/PageEnd.astro";
 import SiteLayout from "../layouts/SiteLayout.astro";
+import BlogLinks from "../components/BlogLinks.astro";
+import { pagePosts } from "../data/blogLinks";
 import PheroCta from "../components/PheroCta.astro";
 
 const costFaqs = [
@@ -61,6 +63,7 @@ const faqSchema = {
   <div class="reveal" style="text-align:center;margin-top:8px">
     <a class="btn btn-primary btn-lg" href="/home-care-vs-care-home">Compare the costs →</a>
   </div>
+<BlogLinks slugs={pagePosts["/cost-of-home-care"]} />
 </div></section>
 
 <PageEnd />

@@ -8,6 +8,8 @@ import PageEnd from "../components/PageEnd.astro";
 // HomeHealthCareService schema in SiteLayout.astro together.
 import Photo from "../components/Photo.astro";
 import SiteLayout from "../layouts/SiteLayout.astro";
+import BlogLinks from "../components/BlogLinks.astro";
+import { pagePosts } from "../data/blogLinks";
 
 const REPORT = "https://www.cqc.org.uk/location/1-18269081969";
 
@@ -168,7 +170,8 @@ const pageSchema = {
         ))}
       </div>
       <p class="reveal" style="text-align:center;margin:26px auto 0;color:var(--muted);font-size:15px">Last checked against the CQC report: 2 December 2026.</p>
-    </div>
+    <BlogLinks slugs={pagePosts["/cqc-rating"]} />
+</div>
   </section>
 
   <PageEnd heading="See the difference for yourself" text="Talk to a real, local person about the care you need." />

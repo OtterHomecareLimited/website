@@ -1,7 +1,7 @@
 ---
 title: "Otter Homecare Introduces its Raizer Fall Recovery Chair"
 seoTitle: "Our Raizer Fall Recovery Chair | Otter Homecare"
-description: "We're excited to share a significant milestone at Otter Homecare: the introduction of the Raizer Fall Recovery Chair, a leading solution"
+description: "Why we brought in the Raizer fall recovery chair, and how our trained team can help someone who has fallen at home get up safely, without a long wait."
 pubDate: 2024-02-16
 category: "Wellbeing"
 heroImage: "/img/blog/ff72ba_004eab301290495ba535de7f4c3a4504.jpg"
@@ -18,3 +18,5 @@ Enter the Raizer Fall Recovery Chair. This state-of-the-art device is a game-cha
 Our staff's extensive training on this innovative device ensures we can provide swift, safe, and compassionate assistance in moments that matter the most. It's not just about getting back up; it's about restoring confidence, independence, and peace of mind for our clients.
 
 At Otter Homecare, innovation is at the heart of what we do. With the introduction of the Raizer chair, we're not just adopting new technology; we're embracing a tool that promises to enhance the well-being and dignity of those we serve in Wiltshire and Somerset. We look forward to the positive impact this will have on our community and the potential to redefine care standards for those in need.
+
+You might also like our [tips for avoiding falls at home](/post/stay-upright-bright-top-tips-for-avoiding-falls).
