@@ -125,7 +125,7 @@ export const services: Service[] = [
     name: "Visiting Care",
     title: "Visiting Care in Wiltshire & Somerset | Otter Homecare",
     description:
-      "CQC Outstanding visiting care in Trowbridge, Melksham, Frome and nearby towns, from a daily call-in to several visits a day, with personal care and dementia support.",
+      "Visiting care in Trowbridge, Melksham, Frome and nearby, from a daily call-in to several visits a day, by a team rated Outstanding by the CQC.",
     h1: "Visiting Care",
     subtitle: "Flexible visits, on your terms",
     heroImg: "visiting-care.jpg",

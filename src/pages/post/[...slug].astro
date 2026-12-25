@@ -31,7 +31,7 @@ const postSchema = {
 };
 
 ---
-<SiteLayout title={`${post.data.title} | Otter Homecare`} description={post.data.description} ogImage={post.data.heroImage}>
+<SiteLayout title={post.data.seoTitle ?? `${post.data.title} | Otter Homecare`} description={post.data.description} ogImage={post.data.heroImage}>
 <script type="application/ld+json" set:html={JSON.stringify(postSchema)} />
   <header class="phero"><div class="wrap">
     <div class="crumb"><a href="/">Home</a> · <a href="/blog">Blog</a> · {post.data.category}</div>

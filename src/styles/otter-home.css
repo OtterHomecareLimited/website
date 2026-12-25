@@ -2746,6 +2746,37 @@ html.a11y-contrast{--paper-warm:#FFFFFF}
   .cqc-bar-short{display:inline}
 }
 
+/* ============================================================
+   Small faults (Dec 2026 review; brought up to date 25 Dec 2026)
+   ============================================================ */
+/* Talk to us bubble. On phones its "Talk to us" label was display:none, which
+   also took away the button's name, so a screen reader announced just "button".
+   The label is now clipped (still read out) rather than removed. The white label
+   on --clay was 3.9:1; --clay-d gives 5.5:1, and hover goes a step darker. */
+@media(max-width:1000px){
+  #talkToggle .fab-label{
+    display:block;position:absolute;width:1px;height:1px;margin:-1px;padding:0;
+    overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0;
+  }
+}
+#talkToggle{background:var(--clay-d)}
+#talkToggle:hover{background:#8E3F22}
+#talkToggle:focus-visible{box-shadow:0 0 0 6px var(--clay-d)}
+
+/* Contrast. Deep-gold eyebrows were 4.1:1 on the beige band (/dementia): one
+   step darker clears AA on beige, cream and white. (The family guides
+   breadcrumb fix is in otter-alongside.css.) The small grey labels in the
+   homepage care-app picture were 2.3 to 2.8:1. */
+:root{--sun-text:#7A570A}
+.pa-sec{color:#5d6a70}
+.pa-foot{color:#5d6a70}
+
+/* Form messages shown inside the form instead of a browser pop-up. */
+.form-msg{margin:12px 0 0;padding:12px 14px;border-radius:12px;border:1px solid #B3261E;background:#FCEDEB;color:#8C1D18;font-size:15.5px;font-weight:600;line-height:1.45}
+.form-msg[hidden]{display:none}
+.form-msg a{color:inherit;text-decoration:underline}
+html.a11y-contrast .form-msg{background:#fff;color:#000;border:2px solid #000}
+
 /* ── 25 Dec 2026: links inside service-page sections ──────────────────────
    Links in .svc-sec paragraphs and lists inherited the text colour with no
    underline, so "home care vs a care home" and the town links on /live-in-care

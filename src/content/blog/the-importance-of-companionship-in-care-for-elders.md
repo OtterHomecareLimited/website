@@ -1,5 +1,6 @@
 ---
 title: "The Importance of Companionship in Care for Elders"
+seoTitle: "Why Companionship Matters in Later Life | Otter Homecare"
 description: "Ageing often brings about many challenges, among them being loneliness and isolation. At Otter Homecare, we understand that companionship"
 pubDate: 2023-06-15
 category: "Companionship"

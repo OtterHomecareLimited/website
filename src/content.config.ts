@@ -7,6 +7,9 @@ const blog = defineCollection({
   loader: glob({ pattern: "**/*.md", base: "./src/content/blog" }),
   schema: z.object({
     title: z.string(),
+    // Optional shorter title for the browser tab and Google (aim for 60 characters
+    // or fewer, including "| Otter Homecare"). The page heading keeps `title`.
+    seoTitle: z.string().optional(),
     description: z.string(),
     pubDate: z.coerce.date(),
     category: z.string().default("News"),
