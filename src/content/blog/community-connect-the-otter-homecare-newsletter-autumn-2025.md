@@ -23,13 +23,9 @@ Jamie Rowland-Jones
 
 ## Introducing Otter Stars
 
-![A Care Professional in an Otter Homecare polo shirt holding her Otter Stars award](/img/blog/ff72ba_0e3a4c47d5c84e2fa9cdaaf87378cd67.jpg)
-
 We’re delighted to launch Otter Stars — our new way of celebrating the care, compassion, and teamwork shown by our Care Professionals.
 
 Rather than naming a single “Carer of the Month,” Otter Stars highlights multiple moments that stand out from acts of kindness and teamwork to positive feedback from clients and families.
-
-Dee (pictured right) was one of the first recipients of an Otter star for her amazing work to support our clients during the first week of October.
 
 If one of our Care Professionals has made a difference to you or your loved one, we’d love to hear about it. Your feedback helps us recognise and celebrate those who go the extra mile. Just call the office (01225 690022) or email us (hello@otterhomecare.co.uk)
 

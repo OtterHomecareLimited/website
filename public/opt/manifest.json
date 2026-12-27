@@ -91,17 +91,6 @@
   ],
   "base": "img/blog/ff72ba_0bac9616228a49c2b84b941073c096ba"
  },
- "img/blog/ff72ba_0e3a4c47d5c84e2fa9cdaaf87378cd67.jpg": {
-  "hash": "4efae5d2ab04",
-  "width": 1200,
-  "height": 675,
-  "widths": [
-   480,
-   768,
-   1200
-  ],
-  "base": "img/blog/ff72ba_0e3a4c47d5c84e2fa9cdaaf87378cd67"
- },
  "img/blog/ff72ba_0e84ae2becb14bffbf2876d8f308b060.jpg": {
   "hash": "a7be0ef01542",
   "width": 1200,
@@ -1136,16 +1125,6 @@
    768
   ],
   "base": "img/team-codi"
- },
- "img/team-dee.jpg": {
-  "hash": "6ddd0cb4b83a",
-  "width": 900,
-  "height": 1352,
-  "widths": [
-   480,
-   768
-  ],
-  "base": "img/team-dee"
  },
  "img/team-group.jpg": {
   "hash": "ba97dafa61b5",
