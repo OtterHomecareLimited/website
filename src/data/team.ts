@@ -109,21 +109,6 @@ export const careProfessionals: Person[] = [
       "I came into care because I was my daughter's carer first. One lady wouldn't let anyone shower her when I started; now it's two or three times a week, and that trust is what makes the job worthwhile.",
   },
   {
-    name: "Dee",
-    area: "Trowbridge, Bradford-on-Avon & Melksham",
-    since: 2025,
-    photo: "/img/team-dee.jpg",
-    // Her interview, edited to the same two-sentence arc as Bev's (a first
-    // version kept the interview's meander verbatim and read as fragments next
-    // to Bev's card). Facts and phrases are hers: the 29 years, being the only
-    // person a client sees, the smile, the tease. The reference to her son was
-    // removed at Jamie's request (18 Aug 2026) — don't reintroduce it.
-    // The teasing client stays ANONYMOUS — Jamie's explicit decision
-    // (18 Aug 2026). Do not name him in this or any future copy.
-    words:
-      "I've been in care for 29 years. Sometimes I'm the only person a client sees all day, so I always turn up with a smile; one client even teases me: 'Do you have to be so cheerful?'",
-  },
-  {
     name: "Codi",  // spelling confirmed by Jamie, 20 Aug 2026, "i" at the end
     role: "Senior Care Professional",
     area: "Westbury, Trowbridge, Melksham & Bradford-on-Avon",
